@@ -1,63 +1,278 @@
-import React, {useId, useRef, useState} from 'react';
-import {FiMenu, FiX, FiMail, FiGlobe, FiGrid, FiCompass, FiArrowUpRight, FiPhone} from 'react-icons/fi';
-import {FaWhatsapp, FaInstagram, FaLinkedinIn, FaBehance, FaTiktok, FaFacebookF, FaSnapchatGhost} from 'react-icons/fa';
+import React, {useEffect, useId, useRef, useState} from 'react';
+import {
+  FiMenu, FiX, FiMail, FiGlobe, FiGrid, FiCompass, FiArrowUpRight,
+  FiPhone, FiBriefcase, FiHome, FiLayers, FiChevronRight
+} from 'react-icons/fi';
+import {
+  FaWhatsapp, FaInstagram, FaLinkedinIn, FaBehance, FaTiktok, FaFacebookF, FaSnapchatGhost
+} from 'react-icons/fa';
 import company from './company.json';
-import {FiBriefcase, FiHome, FiLayers, FiChevronRight, FiUsers} from 'react-icons/fi';
 import logo from './assets/jedar.png';
 
 const networks = [
-  ['instagram','Instagram',FaInstagram], ['linkedin','LinkedIn',FaLinkedinIn],
-  ['behance','Behance',FaBehance], ['facebook','Facebook',FaFacebookF],
-  ['tiktok','TikTok',FaTiktok], ['snapchat','Snapchat',FaSnapchatGhost]
+  ['instagram', 'Instagram', FaInstagram],
+  ['linkedin', 'LinkedIn', FaLinkedinIn],
+  ['behance', 'Behance', FaBehance],
+  ['facebook', 'Facebook', FaFacebookF],
+  ['tiktok', 'TikTok', FaTiktok],
+  ['snapchat', 'Snapchat', FaSnapchatGhost]
 ];
 
-function Brand({name}) {
+export function Brand({name, onNavigate}) {
   const filter = useId().replace(/:/g, '');
-  return <a className="brand" href="#top" aria-label={name}>
-    <svg viewBox="198 598 1070 375" aria-hidden="true">
-      <defs><filter id={filter} colorInterpolationFilters="sRGB">
-        {/* The supplied artwork has an opaque black matte behind its white and gold lettering. */}
-        <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  1.5 0 0 0 0"/>
-      </filter></defs>
-      <image href={logo} width="1500" height="1500" filter={'url(#'+filter+')'}/>
-    </svg>
-  </a>;
+  return (
+    <a className="brand" href="#home" aria-label={name} onClick={(e) => {e.preventDefault(); onNavigate('home');}}>
+      <svg viewBox="198 598 1070 375" aria-hidden="true">
+        <defs>
+          <filter id={filter} colorInterpolationFilters="sRGB">
+            {/* Remove the opaque black matte behind Jedar's white and gold lettering. */}
+            <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  1.5 0 0 0 0" />
+          </filter>
+        </defs>
+        <image href={logo} width="1500" height="1500" filter={`url(#${filter})`} />
+      </svg>
+    </a>
+  );
 }
 
 function SocialLinks() {
-  return <div className="socials">{networks.map(([key,name,Icon])=>
-    <a key={key} aria-label={name} title={name} href={company.links[key]}><Icon aria-hidden="true"/></a>
-  )}</div>;
+  return (
+    <div className="socials">
+      {networks.map(([key, name, Icon]) => (
+        <a
+          key={key}
+          aria-label={name}
+          title={name}
+          href={company.links[key]}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <Icon aria-hidden="true" />
+        </a>
+      ))}
+    </div>
+  );
 }
 
-export function Header({ar,t,onLanguage}) {
+export function Header({ar, t, page, onNavigate, onLanguage}) {
   const dialog = useRef(null);
-  const [open,setOpen] = useState(false);
-  const items = [['#top',ar?'الرئيسية':'Home',FiHome],['#about',t.about,FiCompass],
-    ['#services',t.services,FiLayers],['#work',t.projects,FiGrid],['#partners',t.partners,FiUsers],['#careers',t.careers,FiBriefcase],
-    ['#contact',ar?'التواصل':'Contact',FiMail]];
-  return <header id="top"><div className="wrap bar">
-    <Brand name={t.brand}/>
-    <nav className="desktop-nav" aria-label={t.nav}>{items.map(([href,label])=><a key={href} href={href}>{label}</a>)}</nav>
-    <div className="tools"><a className="header-cta" href="#contact">{t.contact}<FiChevronRight/></a><button className="lang" onClick={onLanguage} lang={ar?'en':'ar'}><FiGlobe/>{ar?'English':'العربية'}</button>
-    <button className="menu-trigger" aria-label={ar?'فتح القائمة':'Open menu'} aria-haspopup="dialog" aria-expanded={open} aria-controls="site-menu" onClick={()=>{dialog.current.showModal();setOpen(true);}}><FiMenu/></button></div>
-  </div>
-  <dialog id="site-menu" ref={dialog} aria-labelledby="menu-heading" onClose={()=>setOpen(false)} onClick={e=>{if(e.target===dialog.current) dialog.current.close();}}>
-    <div className="drawer"><div className="drawer-top"><strong id="menu-heading">{ar?'القائمة':'Menu'}</strong>
-    <button autoFocus className="close" onClick={()=>dialog.current.close()} aria-label={ar?'إغلاق القائمة':'Close menu'}><FiX/></button></div>
-    <nav aria-label={t.nav}>{items.map(([href,label,Icon])=><a href={href} key={href} onClick={()=>dialog.current.close()}><Icon/>{label}<FiArrowUpRight/></a>)}</nav>
-    <div className="drawer-end"><a href={'mailto:'+company.email}>{company.email}</a><SocialLinks/></div></div>
-  </dialog></header>;
+  const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 36);
+    onScroll();
+    window.addEventListener('scroll', onScroll, {passive: true});
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  const items = [
+    ['home', ar ? 'الرئيسية' : 'Home', FiHome],
+    ['about', t.about, FiCompass],
+    ['services', t.services, FiLayers],
+    ['projects', t.projects, FiGrid],
+    ['careers', t.careers, FiBriefcase]
+  ];
+
+  const solid = page !== 'home' || scrolled;
+
+  const go = (target) => {
+    onNavigate(target);
+    if (dialog.current?.open) dialog.current.close();
+  };
+
+  return (
+    <header className={solid ? 'site-header is-solid' : 'site-header'}>
+      <div className="wrap bar">
+        <Brand name={t.brand} onNavigate={go} />
+        <nav className="desktop-nav" aria-label={t.nav}>
+          {items.map(([id, label]) => (
+            <a
+              key={id}
+              href={`#${id}`}
+              aria-current={page === id ? 'page' : undefined}
+              className={page === id ? 'is-active' : undefined}
+              onClick={(e) => {e.preventDefault(); go(id);}}
+            >
+              {label}
+            </a>
+          ))}
+        </nav>
+        <div className="tools">
+          <a
+            className="header-cta"
+            href="#contact"
+            onClick={(e) => {e.preventDefault(); go('contact');}}
+          >
+            {t.contact}
+            <FiChevronRight className="flip-rtl" />
+          </a>
+          <button
+            className="lang"
+            type="button"
+            onClick={onLanguage}
+            lang={ar ? 'en' : 'ar'}
+          >
+            <FiGlobe aria-hidden="true" />
+            {ar ? 'English' : 'العربية'}
+          </button>
+          <button
+            className="menu-trigger"
+            type="button"
+            aria-label={ar ? 'فتح القائمة' : 'Open menu'}
+            aria-haspopup="dialog"
+            aria-expanded={open}
+            aria-controls="site-menu"
+            onClick={() => {dialog.current?.showModal(); setOpen(true);}}
+          >
+            <FiMenu aria-hidden="true" />
+          </button>
+        </div>
+      </div>
+
+      <dialog
+        id="site-menu"
+        ref={dialog}
+        aria-labelledby="menu-heading"
+        onClose={() => setOpen(false)}
+        onClick={(e) => {if (e.target === dialog.current) dialog.current.close();}}
+      >
+        <div className="drawer">
+          <div className="drawer-top">
+            <strong id="menu-heading">{ar ? 'القائمة' : 'Menu'}</strong>
+            <button
+              className="close"
+              type="button"
+              onClick={() => dialog.current?.close()}
+              aria-label={ar ? 'إغلاق القائمة' : 'Close menu'}
+            >
+              <FiX aria-hidden="true" />
+            </button>
+          </div>
+          <nav aria-label={t.nav}>
+            {items.map(([id, label, Icon]) => (
+              <a
+                href={`#${id}`}
+                key={id}
+                aria-current={page === id ? 'page' : undefined}
+                onClick={(e) => {e.preventDefault(); go(id);}}
+              >
+                <Icon aria-hidden="true" />
+                {label}
+                <FiArrowUpRight className="flip-rtl" aria-hidden="true" />
+              </a>
+            ))}
+          </nav>
+          <div className="drawer-end">
+            <a href={`mailto:${company.email}`}>{company.email}</a>
+            <SocialLinks />
+          </div>
+        </div>
+      </dialog>
+    </header>
+  );
 }
 
-export function Footer({ar,t}) {
-  return <footer id="contact"><div className="wrap">
-    <div className="foot-body"><div><Brand name={t.brand}/><p>{ar?'جدار مكتب هندسي للتصميم المعماري والإنشائي والتنفيذ والإشراف.':'Jedar is an architecture and engineering practice offering design, construction and site supervision.'}</p><SocialLinks/></div>
-    <div className="directory"><h3>{ar?'المكتب':'Studio'}</h3><a href="#top">{ar?'الرئيسية':'Home'}</a><a href="#about">{t.about}</a><a href="#services">{t.services}</a><a href="#work">{t.projects}</a><a href="#partners">{t.partners}</a><a href="#careers">{t.careers}</a></div>
-    <div><h3>{ar?'عنوان المكتب':'Office address'}</h3><address>{ar?'مدينة دمياط الجديدة':'New Damietta City'}<br/>{ar?'محافظة دمياط، مصر':'Damietta Governorate, Egypt'}</address></div>
-    <div><h3>{t.contact}</h3><a className="foot-email" href={'mailto:'+company.email}>{company.email}</a>{company.contacts.map(c=><div className="contact-line" key={c.phone}>
-      <span>{c.country==='SA'?t.saudi:t.egypt}</span><a href={'tel:'+c.phone}><FiPhone/><bdi>{c.phone}</bdi></a>
-      <a href={c.whatsapp} aria-label={t.whatsapp+' '+c.phone}><FaWhatsapp/></a></div>)}</div></div>
-    <div className="foot-base">© {new Date().getFullYear()} {t.brand}. {ar?'جميع الحقوق محفوظة.':'All rights reserved.'}</div>
-  </div></footer>;
+export function CtaBanner({ar, onNavigate}) {
+  return (
+    <section className="wrap cta-wrap">
+      <div className="cta-banner">
+        <div>
+          <span className="kicker">{ar ? 'تواصل معنا' : 'Get in touch'}</span>
+          <h2>{ar ? 'لنبدأ الحديث عن مشروعك القادم' : 'Let’s talk about your next project'}</h2>
+          <p>
+            {ar
+              ? 'تصميم معماري وداخلي، تصميم إنشائي، وتنفيذ وإشراف هندسي متكامل في مصر والخليج.'
+              : 'Architecture, interiors, structural engineering, and turnkey supervision across Egypt and the Gulf.'}
+          </p>
+        </div>
+        <a
+          className="cta-btn"
+          href="#contact"
+          onClick={(e) => {e.preventDefault(); onNavigate('contact');}}
+        >
+          {ar ? 'اطلب استشارة' : 'Get in Touch'}
+          <FiChevronRight className="flip-rtl" aria-hidden="true" />
+        </a>
+      </div>
+    </section>
+  );
+}
+
+export function Footer({ar, t, onNavigate}) {
+  const i = ar ? 0 : 1;
+  return (
+    <footer id="footer">
+      <div className="wrap">
+        <div className="foot-body">
+          <div>
+            <Brand name={t.brand} onNavigate={onNavigate} />
+            <p>
+              {ar
+                ? 'جدار مكتب هندسي للتصميم المعماري والإنشائي والتنفيذ والإشراف في مصر والخليج.'
+                : 'Jedar is an architecture and engineering practice offering design, construction and site supervision.'}
+            </p>
+            <SocialLinks />
+          </div>
+          <div className="directory">
+            <h3>{ar ? 'المكتب' : 'Studio'}</h3>
+            {[
+              ['home', ar ? 'الرئيسية' : 'Home'],
+              ['about', t.about],
+              ['services', t.services],
+              ['projects', t.projects],
+              ['careers', t.careers],
+              ['contact', ar ? 'تواصل معنا' : 'Contact']
+            ].map(([id, label]) => (
+              <a
+                key={id}
+                href={`#${id}`}
+                onClick={(e) => {e.preventDefault(); onNavigate(id);}}
+              >
+                {label}
+              </a>
+            ))}
+          </div>
+          <div>
+            <h3>{ar ? 'فروع المكتب' : 'Offices'}</h3>
+            <ul className="foot-offices">
+              {company.offices.map((office) => (
+                <li key={office.id}>
+                  <strong>{office.name[i]}</strong>
+                  <span>{office.address[i]}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3>{t.contact}</h3>
+            <a className="foot-email" href={`mailto:${company.email}`}>
+              {company.email}
+            </a>
+            {company.offices.map((office) => (
+              <div className="contact-line" key={office.id}>
+                <span>{office.name[i]}</span>
+                <a href={`tel:${office.phone}`}>
+                  <FiPhone aria-hidden="true" />
+                  <bdi>{office.phone}</bdi>
+                </a>
+                <a
+                  href={office.whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${t.whatsapp} ${office.name[i]}`}
+                  title={`${t.whatsapp} ${office.name[i]}`}
+                >
+                  <FaWhatsapp aria-hidden="true" />
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="foot-base">
+          © {new Date().getFullYear()} {t.brand}. {ar ? 'جميع الحقوق محفوظة.' : 'All rights reserved.'}
+        </div>
+      </div>
+    </footer>
+  );
 }

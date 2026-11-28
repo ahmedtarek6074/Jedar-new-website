@@ -1,0 +1,26 @@
+{
+  "name": "Jedar - جدار للإنشاءات والعمارة",
+  "slogan": "Beyond Walls. We Build Identity.",
+  "intro": "جدار مكتب هندسي يقدّم خدمات التصميم والتنفيذ والإشراف في مصر والخليج العربي. يشمل عملنا التصميم المعماري والإنشائي، وتصميم المساحات الداخلية والواجهات واللاندسكيب، وأعمال الإنشاء والتشطيب.",
+  "email": "info@jedar-arch.com",
+  "links": {
+    "linktree": "https://linktr.ee/jedararch",
+    "linkedin": "https://www.linkedin.com/in/jedararch/",
+    "behance": "https://www.behance.net/jedararch",
+    "instagram": "https://www.instagram.com/jedar.eg/",
+    "facebook": "https://www.facebook.com/Jedar2/",
+    "tiktok": "https://www.tiktok.com/@jedararch",
+    "snapchat": "https://www.snapchat.com/@jedararch"
+  },
+  "contacts": [
+    { "country": "EG", "phone": "+201061729766", "whatsapp": "https://wa.me/201061729766" },
+    { "country": "EG", "phone": "+201101145040", "whatsapp": "https://wa.me/201101145040" },
+    { "country": "SA", "phone": "+966553959269", "whatsapp": "https://wa.me/966553959269" }
+  ],
+  "linkedinProjects": [
+    { "title": "تصميم واجهة خارجية", "location": "الرياض، السعودية", "year": 2024, "scope": "تصميم" },
+    { "title": "تصميم مساحة استقبال", "location": "دبي، الإمارات", "year": 2024, "scope": "تصميم داخلي" },
+    { "title": "تصميم غرفة نوم رئيسية", "location": "دبي، الإمارات", "year": 2024, "scope": "تصميم داخلي" },
+    { "title": "تصميم غرفة طعام", "location": "دبي، الإمارات", "year": 2024, "scope": "تصميم داخلي" }
+  ]
+}

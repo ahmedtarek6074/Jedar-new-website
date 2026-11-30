@@ -1,0 +1,28 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>طلبات جدار</title>
+<style>body{font:16px/1.7 system-ui;background:#f3f0ea;color:#1c211e;margin:auto;padding:4vw;max-width:960px}article{background:white;padding:1rem 1.5rem;margin-block:1rem;border-inline-start:4px solid #de963b}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}input,button,select{font:inherit;padding:.5rem}</style>
+<h1>طلبات جدار</h1><form id="auth" hidden><label>رمز دخول الإدارة <input type="password" autocomplete="current-password" required></label><button>دخول</button></form>
+<select aria-label="نوع الطلب"><option value="">كل الطلبات</option><option value="client">استفسارات العملاء</option><option value="career">طلبات التوظيف</option></select> <button id="refresh">تحديث</button><p role="status"></p><main></main>
+<script type="module">
+const q=s=>document.querySelector(s);let token='',rows=[];
+function show(){const main=q('main');main.replaceChildren();const filtered=rows.filter(r=>!q('select').value||q('select').value===r.type);q('[role=status]').textContent='عدد الطلبات المعروضة '+filtered.length;for(const r of filtered){const card=document.createElement('article'),heading=document.createElement('strong'),body=document.createElement('pre');heading.textContent=(r.type==='career'?'طلب توظيف':'استفسار عميل')+' · '+new Date(r.at).toLocaleString('ar-EG');body.textContent=r.text;body.dir='auto';card.append(heading,body);main.append(card)}}
+async function load(){try{const res=await fetch('/api/requests',{headers:token?{Authorization:'Bearer '+token}:{},cache:'no-store'});if(res.status===401){q('#auth').hidden=false;throw Error()}if(!res.ok)throw Error();rows=await res.json();q('#auth').hidden=true;show()}catch{rows=[];q('main').replaceChildren();q('[role=status]').textContent='تعذّر تحميل الطلبات. تحقق من رمز الدخول أو الاتصال.'}}
+q('#auth').onsubmit=e=>{e.preventDefault();token=q('input').value;q('input').value='';load()};q('select').onchange=show;q('#refresh').onclick=load;load();
+const button=document.createElement('button');
+button.textContent='تصدير CSV لـ Google Sheets';
+q('#refresh').after(button);
+button.onclick=()=>{
+  const safe=value=>{
+    let s=String(value??'');
+    if(/^[\s]*[=+@-]/.test(s))s="'"+s;
+    return '"'+s.replaceAll('"','""')+'"';
+  };
+  const field=(body,pattern)=>body.match(pattern)?.[1]?.trim()||'';
+  const table=[['رقم الطلب','تاريخ التسجيل','نوع الطلب','الاسم','الهاتف','التفاصيل']];
+  for(const r of rows.filter(r=>!q('select').value||q('select').value===r.type)){
+    table.push([r.id,r.at,r.type==='career'?'توظيف':'عميل',field(r.text,/^(?:Name|الاسم):\s*(.+)$/im),field(r.text,/^(?:Phone|الهاتف):\s*(.+)$/im),r.text]);
+  }
+  const blob=new Blob(['\uFEFF'+table.map(row=>row.map(safe).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'});
+  const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download='jedar-requests.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+};
+</script></html>
+

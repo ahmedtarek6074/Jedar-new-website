@@ -1,0 +1,7 @@
+export async function syncRequest(row) {
+  const url=process.env.CRM_SHEETS_WEBAPP_URL;
+  const secret=process.env.CRM_SHEETS_SECRET;
+  if(!secret || !/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(url || '')) throw Error('Google Sheets setup is incomplete');
+  const response=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({row,secret}),signal:AbortSignal.timeout(9500)});
+  if(!response.ok || (await response.json()).id!==row.id) throw Error('Google Sheets did not confirm the record');
+}

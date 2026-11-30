@@ -1,14 +1,23 @@
+import Workflow from './Workflow';
+import {recordThenOpen} from './requestHandoff';
 import React, {useEffect, useLayoutEffect, useRef, useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import company from './company.json';
+import {AboutPage, CareersHeader} from './StudioStories';
+import {CoordinationStudy} from './CoordinationStudy';
 import {Header, CtaBanner, Footer} from './Frame';
+import '@fontsource-variable/cairo';
+import '@fontsource-variable/plus-jakarta-sans';
 import {
-  FiChevronRight, FiArrowUpRight, FiMapPin, FiSliders, FiPenTool,
+  FiChevronRight, FiArrowDown, FiArrowUp, FiArrowUpRight, FiMapPin, FiSliders, FiPenTool,
   FiLayers, FiTool, FiMail, FiCheck, FiX, FiPhone, FiSend,
   FiHome, FiCompass, FiZap, FiBox, FiCpu, FiBriefcase, FiUploadCloud, FiFileText
 } from 'react-icons/fi';
 import {FaWhatsapp} from 'react-icons/fa';
 import './style.css';
+import './portfolio.css';
+import './refinements.css';
+import './services-nov.css';
 
 const PAGES = ['home', 'about', 'services', 'projects', 'careers', 'contact'];
 
@@ -24,7 +33,7 @@ const words = {
     nav: 'التنقل الرئيسي',
     all: 'الكل',
     filter: 'تصفية حسب البلد',
-    categoryFilter: 'تصفية حسب القطاع',
+    categoryFilter: 'نوع العمل',
     description: 'تقدّم جدار خدمات تصميم وهندسة متكاملة تشمل العمارة، التصميم الداخلي، اللاندسكيب، الهندسة الإنشائية والميكانيكية والكهربائية، وخدمات BIM.',
     whatsapp: 'واتساب',
     egypt: 'مصر',
@@ -42,7 +51,7 @@ const words = {
     nav: 'Main navigation',
     all: 'All',
     filter: 'Filter by country',
-    categoryFilter: 'Filter by sector',
+    categoryFilter: 'Type of work',
     description: 'Jedar provides integrated design and engineering services across architecture, interior design, landscape, structural, MEP, and BIM coordination.',
     whatsapp: 'WhatsApp',
     egypt: 'Egypt',
@@ -51,15 +60,25 @@ const words = {
   }
 };
 
+const portfolio = company.projects.filter(p => p.post || p.sourceUrl || p.archivePhoto || p.engineeringRecord);
+
+const marketFor = project => project.region || 'unknown';
+
 const regions = {
   EG: ['مصر', 'Egypt'],
   SA: ['السعودية', 'Saudi Arabia'],
   AE: ['الإمارات', 'UAE'],
   BH: ['البحرين', 'Bahrain'],
-  JO: ['الأردن', 'Jordan']
+  JO: ['الأردن', 'Jordan'],
+  QA: ['قطر', 'Qatar'],
+  KW: ['الكويت', 'Kuwait'],
+  OM: ['عُمان', 'Oman'],
+  IQ: ['العراق', 'Iraq'],
+  unknown: ['الموقع غير مذكور','Location unspecified']
 };
 
 const categories = {
+  workplace: ['مكاتب وإداري','Workplaces'],
   bim: ['BIM ورسومات تنفيذية', 'BIM & Shop Drawings'],
   mep: ['MEP و HVAC', 'MEP & HVAC'],
   fitout: ['تشطيبات Fit-Out', 'Fit-Out'],
@@ -105,19 +124,35 @@ function PageHero({kicker, title, lead, photo}) {
   );
 }
 
+function projectPlace(project, languageIndex) {
+  return [project.district?.[languageIndex], project.city?.[languageIndex], regions[project.region]?.[languageIndex]]
+    .filter(Boolean)
+    .join(languageIndex === 0 ? '، ' : ', ');
+}
+
+function isFitOut(project) { return project.category === 'fitout' || /fit[- ]?out/i.test(project.scope[1]); }
 function ProjectCard({p, ar, onSelect}) {
   const i = ar ? 0 : 1;
-  const place = [p.city?.[i], regions[p.region][i]].filter(Boolean).join(ar ? '، ' : ', ');
+  const place = projectPlace(p, i);
+  const img = photos[`./assets/${p.photo}`];
   return (
     <button
       type="button"
-      className="card"
+      className="card" data-fitout={isFitOut(p) || undefined}
+      aria-label={[p.name[i], place, p.scope[i]].filter(Boolean).join(ar ? '، ' : ', ')}
+      aria-haspopup="dialog"
       onClick={() => onSelect(p)}
-      aria-label={`${p.name[i]} · ${place}`}
     >
-      <img src={photos[`./assets/${p.photo}`]} alt="" loading="lazy" />
+      {img ? (
+        <img src={img} alt={p.alt?.[i] || [p.name[i], place].filter(Boolean).join(' — ')} loading="lazy" decoding="async" />
+      ) : (
+        <div className="card-placeholder" aria-hidden="true">
+          <span>{p.category === 'bim' ? 'BIM' : 'MEP'}</span>
+        </div>
+      )}
       <div className="detail">
-        <small><FiMapPin aria-hidden="true" />{place}</small>
+        {p.engineeringRecord && <small>{ar ? "صورة توضيحية" : "Illustrative image"}</small>}
+        {place && <small><FiMapPin aria-hidden="true" />{place}</small>}
         <h3>{p.name[i]}</h3>
         <span>{p.scope[i]}</span>
       </div>
@@ -140,7 +175,7 @@ function ProjectModal({project, ar, t, onClose, onInquire}) {
 
   if (!project) return <dialog ref={dialog} className="project-dialog" />;
 
-  const place = [project.city?.[i], regions[project.region][i]].filter(Boolean).join(ar ? '، ' : ', ');
+  const place = projectPlace(project, i);
 
   return (
     <dialog
@@ -159,17 +194,34 @@ function ProjectModal({project, ar, t, onClose, onInquire}) {
         >
           <FiX aria-hidden="true" />
         </button>
-        <div className="modal-media">
-          <img src={photos[`./assets/${project.photo}`]} alt={project.name[i]} />
-        </div>
+        {<div className="modal-media" data-fitout={isFitOut(project) || undefined}>
+          {photos[`./assets/${project.photo}`] ? (
+            <img src={photos[`./assets/${project.photo}`]} alt={project.alt?.[i] || project.name[i]} />
+          ) : (
+            <div className="card-placeholder modal-placeholder" aria-hidden="true">
+              <span>{project.name[i].charAt(0)}</span>
+              <small>{ar ? 'صورة قيد الإضافة' : 'Image coming soon'}</small>
+            </div>
+          )}
+        </div>}
         <div className="modal-body">
+          {project.engineeringRecord && <small>{ar ? "صورة توضيحية لنطاق العمل" : "Illustrative image of the project scope"}</small>}
           <span className="kicker">{categories[project.category][i]}</span>
           <h2 id="project-modal-title">{project.name[i]}</h2>
           <div className="modal-meta">
-            <span><FiMapPin aria-hidden="true" />{place}</span>
+            {place && <span><FiMapPin aria-hidden="true" />{place}</span>}
+            {Number.isFinite(project.areaSqm) && project.areaSqm > 0 && (
+              <span>{new Intl.NumberFormat(ar ? 'ar-EG' : 'en').format(project.areaSqm)} {ar ? 'م²' : 'm²'}</span>
+            )}
             <span><FiLayers aria-hidden="true" />{project.scope[i]}</span>
           </div>
           <p>{project.summary[i]}</p>
+          {project.photo==='hvac-equipment.jpg' && <a className="text-link" href="https://commons.wikimedia.org/wiki/File:130420-F-ZZ999-101_(15718415681),_rooftop_HVAC.jpg" target="_blank" rel="noopener noreferrer">{ar?'مصدر الصورة التوضيحية':'Reference photograph'} · Wikimedia Commons</a>}
+          {project.category === 'bim' && <section className="bim-refs"><h3>{ar ? 'نماذج مرجعية من Autodesk' : 'Autodesk reference models'}</h3>
+            {[
+              ['Revit','revit-example','https://help.autodesk.com/cloudhelp/2026/ENU/Revit-GetStarted/files/GUID-61EF2F22-3A1F-4317-B925-1E85F138BE88.htm'],
+              ['Navisworks · Clash Detective','navis-results','https://help.autodesk.com/cloudhelp/2026/ENU/Navisworks-Clash-Detective/files/GUID-FCC9E5E1-2717-48D2-8DBE-2055CF2DC61E.htm']
+            ].map(([name,file,url])=><figure key={file}><a href={'/bim/'+file+'.png'} target="_blank" rel="noopener noreferrer"><img loading="lazy" src={'/bim/'+file+'.png'} alt={name}/></a><figcaption><a href={url} target="_blank" rel="noopener noreferrer">{name} · Autodesk</a></figcaption></figure>)}</section>}
           <div className="modal-actions">
             <button
               type="button"
@@ -179,15 +231,17 @@ function ProjectModal({project, ar, t, onClose, onInquire}) {
               {ar ? 'اطلب مشروعاً مشابهاً' : 'Inquire About Similar Project'}
               <FiChevronRight className="flip-rtl" aria-hidden="true" />
             </button>
-            <a
-              className="btn-outline"
-              href={project.post ? `https://www.instagram.com/p/${project.post}/` : company.links.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {t.open}
-              <FiArrowUpRight className="flip-rtl" aria-hidden="true" />
-            </a>
+            {(project.sourceUrl || project.post) && (
+              <a
+                className="btn-outline"
+                href={project.sourceUrl || `https://www.instagram.com/p/${project.post}/`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {project.sourceUrl ? (ar ? 'شاهد العمل على Behance' : 'View on Behance') : t.open}
+                <FiArrowUpRight className="flip-rtl" aria-hidden="true" />
+              </a>
+            )}
           </div>
         </div>
       </div>
@@ -204,175 +258,140 @@ function formatFileList(fileList) {
   }));
 }
 
+function ServiceDirectory({ar, detailed = false, onSelect}) {
+  const i = ar ? 0 : 1;
+  return (
+    <ul className={`service-directory${detailed ? ' service-directory-full' : ''}`}>
+      {company.services.map((service) => {
+        const Icon = serviceIcons[service.icon] || FiLayers;
+        return (
+          <li key={service.id}>
+            <button type="button" className="service-entry" aria-haspopup="dialog" onClick={() => onSelect(service)}>
+              <Icon className="entry-icon" aria-hidden="true" />
+              <span className="entry-copy">
+                <strong>{service.title[i]}</strong>
+                {detailed && <span>{service.summary[i]}</span>}
+              </span>
+              <FiChevronRight className="entry-arrow flip-rtl" aria-hidden="true" />
+            </button>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
 function ServiceModal({service, ar, onClose}) {
   const dialog = useRef(null);
-  const i = ar ? 0 : 1;
-  const [name, setName] = useState('');
-  const [phone, setPhone] = useState('');
-  const [officeId, setOfficeId] = useState('new-cairo');
-  const [projectType, setProjectType] = useState('');
-  const [area, setArea] = useState('');
-  const [notes, setNotes] = useState('');
   const [files, setFiles] = useState([]);
+  const i = ar ? 0 : 1;
 
   useEffect(() => {
     if (service && dialog.current && !dialog.current.open) {
       setFiles([]);
       dialog.current.showModal();
-    } else if (!service && dialog.current?.open) {
-      dialog.current.close();
+      dialog.current.scrollTop = 0;
     }
   }, [service]);
 
-  if (!service) return <dialog ref={dialog} className="project-dialog" />;
+  if (!service) return null;
 
-  const isEngineering = ['structural', 'mechanical', 'electrical', 'bim', 'consulting'].includes(service.id);
+  const engineering = ['construction', 'mep', 'bim', 'consulting'].includes(service.id);
+  const scopeLabel = engineering
+    ? (ar ? 'نطاق الأعمال المطلوب' : 'Requested scope')
+    : (ar ? 'نوع المشروع' : 'Project type');
 
-  const buildMessage = () => {
-    const selectedOffice = company.offices.find((o) => o.id === officeId) || company.offices[0];
-    const fileText = files.length
-      ? files.map((f) => `${f.name} (${f.size})`).join('، ')
-      : (ar ? 'لا يوجد' : 'None');
-    return {
-      office: selectedOffice,
-      text: ar
-        ? `طلب خدمة: ${service.title[0]}\nالفرع: ${selectedOffice.name[0]}\nالاسم: ${name}\nالهاتف: ${phone}\n${isEngineering ? 'نطاق التخصص / الكود أو LOD' : 'نوع المشروع'}: ${projectType || '-'}\nالمساحة / الحجم التقريبي: ${area || '-'}\nالملفات المرفقة: ${fileText}\nملاحظات: ${notes || '-'}`
-        : `Service Request: ${service.title[1]}\nOffice: ${selectedOffice.name[1]}\nName: ${name}\nPhone: ${phone}\n${isEngineering ? 'Scope / Deliverables' : 'Project Type'}: ${projectType || '-'}\nApprox. Area / Scale: ${area || '-'}\nSelected Files: ${fileText}\nNotes: ${notes || '-'}`
-    };
-  };
+  function sendInquiry(event) {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    const office = company.offices.find((item) => item.id === data.get('office')) || company.offices[0];
+    const subject = (ar ? 'طلب خدمة — ' : 'Service enquiry — ') + service.title[i];
+    const text = [
+      subject,
+      office.name[i],
+      `${ar ? 'الاسم' : 'Name'}: ${data.get('name')}`,
+      `${ar ? 'الهاتف' : 'Phone'}: ${data.get('phone')}`,
+      data.get('scope') && `${scopeLabel}: ${data.get('scope')}`,
+      data.get('area') && `${ar ? 'المساحة أو الموقع' : 'Area or location'}: ${data.get('area')}`,
+      data.get('notes') && `${ar ? 'تفاصيل المشروع' : 'Project brief'}: ${data.get('notes')}`,
+      files.length > 0 && `${ar ? 'ملفات المشروع' : 'Project files'}: ${files.map((file) => file.name + ' (' + file.size + ')').join(', ')}`
+    ].filter(Boolean).join('\n');
 
-  const handleWhatsApp = (e) => {
-    e.preventDefault();
-    const {office, text} = buildMessage();
-    window.open(`https://wa.me/${office.waNumber}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
-  };
-
-  const handleEmail = () => {
-    const {text} = buildMessage();
-    const subject = ar ? `طلب خدمة: ${service.title[0]}` : `Service Request: ${service.title[1]}`;
-    window.location.href = `mailto:${company.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
-  };
-
-  const Icon = serviceIcons[service.icon] || FiLayers;
+    const url=event.nativeEvent.submitter?.value === 'email'
+      ? `mailto:${company.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`
+      : `https://wa.me/${office.waNumber}?text=${encodeURIComponent(text)}`;
+    recordThenOpen(event.currentTarget,'client',text,url,ar);
+  }
 
   return (
-    <dialog
-      ref={dialog}
-      className="project-dialog form-dialog"
-      aria-labelledby="service-modal-title"
-      onClose={onClose}
-      onClick={(e) => {if (e.target === dialog.current) onClose();}}
-    >
-      <div className="modal-form-wrap">
-        <button
-          type="button"
-          className="modal-close"
-          onClick={onClose}
-          aria-label={ar ? 'إغلاق النافذة' : 'Close dialog'}
-        >
-          <FiX aria-hidden="true" />
-        </button>
-        <div className="modal-header-block">
-          <Icon className="service-icon" aria-hidden="true" />
-          <span className="kicker">{ar ? 'طلب خدمة هندسية' : 'Service Request'}</span>
-          <h2 id="service-modal-title">{service.title[i]}</h2>
-          <p>{service.summary[i]}</p>
+    <dialog ref={dialog} className="project-dialog service-enquiry" aria-labelledby="service-modal-title"
+      onClose={onClose} onClick={(event) => { if (event.target === dialog.current) dialog.current.close(); }}>
+      <div className="enquiry-shell">
+        <div className="enquiry-heading">
+          <div>
+            <span>{ar ? 'طلب خدمة' : 'Service enquiry'}</span>
+            <h2 id="service-modal-title">{service.title[i]}</h2>
+          </div>
+          <button type="button" className="enquiry-close" onClick={() => dialog.current.close()} aria-label={ar ? 'إغلاق النافذة' : 'Close dialog'}>
+            <FiX aria-hidden="true" />
+          </button>
         </div>
-
-        <form className="modal-form" onSubmit={handleWhatsApp}>
-          <div className="form-row">
-            <label>
-              <span>{ar ? 'الاسم الكامل' : 'Full Name'}</span>
-              <input type="text" required value={name} onChange={(e) => setName(e.target.value)} placeholder={ar ? 'الاسم' : 'Your name'} />
-            </label>
-            <label>
-              <span>{ar ? 'رقم الهاتف / واتساب' : 'Phone / WhatsApp'}</span>
-              <input type="tel" required value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="+20 10..." />
-            </label>
-          </div>
-
-          <div className="form-row">
-            <label>
-              <span>{ar ? 'الفرع المختص' : 'Target Office'}</span>
-              <select value={officeId} onChange={(e) => setOfficeId(e.target.value)}>
-                {company.offices.map((o) => (
-                  <option key={o.id} value={o.id}>{o.name[i]}</option>
-                ))}
-              </select>
-            </label>
-            <label>
-              <span>{isEngineering ? (ar ? 'نطاق التخصص / المخرجات' : 'Scope / Deliverables') : (ar ? 'نوع المشروع' : 'Project Type')}</span>
-              <input
-                type="text"
-                value={projectType}
-                onChange={(e) => setProjectType(e.target.value)}
-                placeholder={isEngineering ? (ar ? 'مثال: BIM LOD 350 / Shop Drawings / HVAC' : 'e.g. BIM LOD 350 / Shop Drawings / HVAC') : (ar ? 'مثال: فيلا، مكتب، عيادة' : 'e.g. Villa, Office, Clinic')}
-              />
-            </label>
-          </div>
+        <form className="modal-form enquiry-form" onSubmit={sendInquiry}>
+            <small>{ar ? 'يُحفظ طلبك لدى جدار قبل فتح تطبيق التواصل.' : 'Your request is recorded by Jedar before your email or WhatsApp opens.'}</small>
           {service.deliverables?.length > 0 && (
-            <ul className="modal-deliverables">
-              {service.deliverables.map((d) => (
-                <li key={d[1]}><FiCheck aria-hidden="true" /> {d[i]}</li>
-              ))}
-            </ul>
+            <details className="enquiry-disclosure">
+              <summary>{ar ? 'ما الذي تتضمنه الخدمة؟' : 'What does this service include?'}</summary>
+              <ul className="enquiry-scope">
+                {service.deliverables.map((item) => <li key={item[1]}>{item[i]}</li>)}
+              </ul>
+            </details>
           )}
-
           <div className="form-row">
             <label>
-              <span>{ar ? 'المساحة أو الموقع' : 'Area / Location'}</span>
-              <input
-                type="text"
-                value={area}
-                onChange={(e) => setArea(e.target.value)}
-                placeholder={ar ? 'مثال: 350 م² - القاهرة الجديدة' : 'e.g. 350 sqm - New Cairo'}
-              />
+              <span>{ar ? 'الاسم الكامل' : 'Full name'}</span>
+              <input type="text" name="name" required autoComplete="name" />
             </label>
             <label>
-              <span>{ar ? 'رفع المخططات أو الملفات (PDF, DWG, صور)' : 'Upload Drawings / Files (PDF, DWG, Images)'}</span>
-              <div className="file-drop">
-                <input
-                  type="file"
-                  multiple
-                  accept=".pdf,.dwg,.dxf,.rvt,.ifc,.jpg,.jpeg,.png,.zip,.doc,.docx"
-                  onChange={(e) => setFiles(formatFileList(e.target.files))}
-                />
-                <FiUploadCloud aria-hidden="true" />
-                <span>{files.length ? (ar ? `تم اختيار ${files.length} ملف` : `${files.length} file(s) selected`) : (ar ? 'اختر ملفات المشروع' : 'Choose project files')}</span>
-              </div>
+              <span>{ar ? 'رقم الهاتف أو واتساب' : 'Phone or WhatsApp'}</span>
+              <input type="tel" name="phone" required autoComplete="tel" dir="ltr" />
             </label>
           </div>
-
-          {files.length > 0 && (
-            <ul className="file-chips">
-              {files.map((f) => (
-                <li key={f.name}><FiFileText aria-hidden="true" /> {f.name} ({f.size})</li>
-              ))}
-            </ul>
-          )}
-
           <label>
-            <span>{ar ? 'تفاصيل إضافية' : 'Project Brief & Notes'}</span>
-            <textarea rows="3" value={notes} onChange={(e) => setNotes(e.target.value)} placeholder={ar ? 'اكتب تفاصيل المشروع أو المتطلبات الهندسية...' : 'Share project details or engineering requirements...'} />
+            <span>{ar ? 'الفرع' : 'Office'}</span>
+            <select name="office" defaultValue="new-cairo">
+              {company.offices.map((office) => <option key={office.id} value={office.id}>{office.name[i]}</option>)}
+            </select>
           </label>
-
+          <details className="enquiry-disclosure">
+            <summary>{ar ? 'أضف تفاصيل المشروع (اختياري)' : 'Add project details (optional)'}</summary>
+            <div className="enquiry-extra">
+              <div className="form-row">
+                <label>
+                  <span>{scopeLabel}</span>
+                  <input type="text" name="scope" />
+                </label>
+                <label>
+                  <span>{ar ? 'المساحة أو الموقع' : 'Area or location'}</span>
+                  <input type="text" name="area" />
+                </label>
+              </div>
+              <label>
+                <span>{ar ? 'تفاصيل إضافية' : 'Project brief'}</span>
+                <textarea name="notes" rows="3" />
+              </label>
+              <label>
+                <span>{ar ? 'ملفات المشروع' : 'Project files'}</span>
+                <input type="file" multiple aria-describedby="service-file-help"
+                  accept=".pdf,.dwg,.dxf,.rvt,.ifc,.jpg,.jpeg,.png,.zip,.doc,.docx"
+                  onChange={(event) => setFiles(formatFileList(event.target.files))} />
+                <small id="service-file-help">{ar ? 'تظهر أسماء الملفات في الرسالة. أرفق نسخ الملفات في واتساب أو البريد.' : 'File names appear in your message. Attach the files in WhatsApp or email.'}</small>
+              </label>
+            </div>
+          </details>
           <div className="modal-actions">
-            <button type="submit" className="btn-primary">
-              <FaWhatsapp aria-hidden="true" />
-              {ar ? 'إرسال الطلب عبر واتساب' : 'Send Request via WhatsApp'}
-            </button>
-            <button type="button" className="btn-outline" onClick={handleEmail}>
-              <FiMail aria-hidden="true" />
-              {ar ? 'إرسال عبر الإيميل' : 'Send via Email'}
-            </button>
+            <button type="submit" value="whatsapp" className="btn-primary"><FaWhatsapp aria-hidden="true" />{ar ? 'متابعة عبر واتساب' : 'Continue in WhatsApp'}</button>
+            <button type="submit" value="email" className="btn-outline"><FiMail aria-hidden="true" />{ar ? 'متابعة عبر البريد' : 'Continue by email'}</button>
           </div>
-          {files.length > 0 && (
-            <p className="upload-hint">
-              {ar
-                ? 'ملاحظة: يتم إرفاق أسماء الملفات تلقائياً في الرسالة، ويمكنك سحب الملفات مباشرة داخل محادثة الواتساب أو الإيميل.'
-                : 'Note: File names are included in your brief; please attach the selected files directly in WhatsApp or your email client.'}
-            </p>
-          )}
         </form>
       </div>
     </dialog>
@@ -416,14 +435,12 @@ function CareerModal({role, ar, onClose}) {
 
   const handleEmail = (e) => {
     e.preventDefault();
-    const {text} = buildApplication();
-    const subject = ar ? `التقديم لوظيفة ${role[0]} - ${name}` : `Application: ${role[1]} - ${name}`;
-    window.location.href = `mailto:${company.careersEmail || company.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
-  };
-
-  const handleWhatsApp = () => {
-    const {office, text} = buildApplication();
-    window.open(`https://wa.me/${office.waNumber}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+    const {text,office} = buildApplication();
+    const subject = role[i] + ' — ' + name;
+    const url=e.nativeEvent.submitter?.value === 'whatsapp'
+      ? `https://wa.me/${office.waNumber}?text=${encodeURIComponent(text)}`
+      : `mailto:${company.careersEmail || company.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
+    recordThenOpen(e.currentTarget,'career',text,url,ar);
   };
 
   return (
@@ -451,6 +468,7 @@ function CareerModal({role, ar, onClose}) {
         </div>
 
         <form className="modal-form" onSubmit={handleEmail}>
+            <small>{ar ? 'يُحفظ طلبك لدى جدار قبل فتح تطبيق التواصل.' : 'Your request is recorded by Jedar before your email or WhatsApp opens.'}</small>
           <div className="form-row">
             <label>
               <span>{ar ? 'الاسم الكامل' : 'Full Name'}</span>
@@ -521,7 +539,7 @@ function CareerModal({role, ar, onClose}) {
               <FiMail aria-hidden="true" />
               {ar ? 'إرسال الطلب عبر الإيميل' : 'Submit via Email'}
             </button>
-            <button type="button" className="btn-outline" onClick={handleWhatsApp}>
+            <button type="submit" className="btn-outline" value="whatsapp">
               <FaWhatsapp aria-hidden="true" />
               {ar ? 'إرسال عبر واتساب الفرع' : 'Send via WhatsApp'}
             </button>
@@ -544,14 +562,6 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
   const [slide, setSlide] = useState(0);
   const slides = company.heroSlides || [];
   const active = slides[slide] || slides[0];
-
-  useEffect(() => {
-    if (slides.length <= 1) return;
-    const timer = setInterval(() => {
-      setSlide((prev) => (prev + 1) % slides.length);
-    }, 3000);
-    return () => clearInterval(timer);
-  }, [slides.length]);
 
   return (
     <>
@@ -594,10 +604,10 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
               ))}
             </div>
           </div>
-          <div className="hero-credit" aria-live="polite">
+          {active.showCredit !== false && <div className="hero-credit">
             <FiMapPin aria-hidden="true" />
             {active.label[i]}
-          </div>
+          </div>}
         </div>
       </section>
 
@@ -605,7 +615,7 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
         <div className="wrap stats-grid">
           {company.stats.map((s) => (
             <div className="stat-item" key={s.value + s.label[1]}>
-              <strong><bdi dir="ltr">{s.value}</bdi></strong>
+              <strong><bdi dir="ltr">{s.metric === 'services' ? company.services.length : s.value}</bdi></strong>
               <span>{s.label[i]}</span>
             </div>
           ))}
@@ -632,37 +642,8 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
         </div>
       </section>
 
-      <section className="wrap section-pad">
-        <div className="section-head">
-          <div>
-            <span className="kicker">{ar ? 'مجالات التخصص' : 'Areas of Specialization'}</span>
-            <h2>{ar ? 'القطاعات التي نخدمها' : 'Sectors We Design For'}</h2>
-          </div>
-          <a
-            className="text-link"
-            href="#projects"
-            onClick={(e) => {e.preventDefault(); onNavigate('projects');}}
-          >
-            {ar ? 'عرض كل المشاريع' : 'View all projects'}
-            <FiChevronRight className="flip-rtl" aria-hidden="true" />
-          </a>
-        </div>
-        <div className="sectors-grid">
-          {company.sectors.map((sec) => (
-            <button
-              type="button"
-              key={sec.id}
-              className="sector-tile"
-              onClick={() => onNavigate('projects')}
-            >
-              <img src={photos[`./assets/${sec.photo}`]} alt="" loading="lazy" />
-              <div className="sector-label">
-                <h3>{sec.title[i]}</h3>
-              </div>
-            </button>
-          ))}
-        </div>
-      </section>
+      <CoordinationStudy ar={ar} />
+      <Workflow ar={ar} />
 
       <section className="services-band">
         <div className="wrap">
@@ -680,37 +661,7 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
               <FiChevronRight className="flip-rtl" aria-hidden="true" />
             </a>
           </div>
-          <div className="service-cards">
-            {company.services.map((srv) => {
-              const Icon = serviceIcons[srv.icon] || FiLayers;
-              return (
-                <button
-                  type="button"
-                  className="service-card service-interactive"
-                  key={srv.id}
-                  onClick={() => onSelectService(srv)}
-                >
-                  <Icon className="service-icon" aria-hidden="true" />
-                  <h3>{srv.title[i]}</h3>
-                  <p>{srv.summary[i]}</p>
-                  {srv.deliverables?.length > 0 && (
-                    <ul className="deliverables">
-                      {srv.deliverables.map((item) => (
-                        <li key={item[1]}>
-                          <FiCheck aria-hidden="true" />
-                          <span>{item[i]}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                  <span className="service-action">
-                    {ar ? 'اطلب الخدمة وارفع البيانات' : 'Request & Upload Brief'}
-                    <FiChevronRight className="flip-rtl" aria-hidden="true" />
-                  </span>
-                </button>
-              );
-            })}
-          </div>
+          <ServiceDirectory ar={ar} onSelect={onSelectService} />
         </div>
       </section>
 
@@ -718,7 +669,7 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
         <div className="section-head">
           <div>
             <span className="kicker">{ar ? 'أعمال مختارة' : 'Portfolio'}</span>
-            <h2>{ar ? 'أحدث المشاريع' : 'Featured Projects'}</h2>
+            <h2>{ar ? 'مشاريع مختارة' : 'Featured Projects'}</h2>
           </div>
           <a
             className="text-link"
@@ -730,7 +681,7 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
           </a>
         </div>
         <div className="grid">
-          {company.projects.slice(0, 3).map((p) => (
+          {portfolio.filter((p) => p.featured).map((p) => (
             <ProjectCard key={p.name[1]} p={p} ar={ar} onSelect={onSelectProject} />
           ))}
         </div>
@@ -739,12 +690,11 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
       <section className="wrap partners-band">
         <div className="partners-head">
           <div>
-            <span className="kicker">{ar ? 'تعاون وشراكات إقليمية' : 'Regional Partners & Clients'}</span>
             <h2>{t.partners}</h2>
             <p>
               {ar
-                ? 'شراكات وتعاون هندسي مع كبرى شركات التطوير العقاري والمقاولات في مصر، السعودية، الإمارات، قطر، وعُمان.'
-                : 'Collaborating with leading real estate developers and construction enterprises across Egypt, Saudi Arabia, UAE, Qatar, and Oman.'}
+                ? 'من شركائنا وعملائنا في التطوير العقاري والمقاولات في المنطقة.'
+                : 'Selected partners and clients in property development and construction across the region.'}
             </p>
           </div>
           <a
@@ -755,59 +705,17 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
             {ar ? 'استفسارات الشراكة' : 'Partnership enquiries'}
           </a>
         </div>
-        <div className="partners-grid">
+        <ul className="partner-marks" aria-label={t.partners}>
           {company.partners.map((partner) => (
-            <div className="partner-card" key={partner.name[1]}>
-              <span className="partner-country">{partner.country[i]}</span>
+            <li key={partner.name[1]}>
+              {partner.logo && <img src={partner.logo} alt="" loading="lazy" decoding="async" width="144" height="66" />}
               <strong>{partner.name[i]}</strong>
-              <small>{partner.sector[i]}</small>
-            </div>
+              <span>{partner.country[i]}</span>
+            </li>
           ))}
-        </div>
+        </ul>
       </section>
 
-      <CtaBanner ar={ar} onNavigate={onNavigate} />
-    </>
-  );
-}
-
-function AboutPage({ar, onNavigate}) {
-  const i = ar ? 0 : 1;
-  return (
-    <>
-      <PageHero
-        kicker={company.about.kicker[i]}
-        title={company.about.title[i]}
-        lead={company.about.body[i]}
-        photo="office.jpg"
-      />
-      <section className="wrap section-pad">
-        <div className="section-head">
-          <div>
-            <span className="kicker">{ar ? 'منهجيتنا' : 'Our Approach'}</span>
-            <h2>{ar ? 'لماذا يختار العملاء جدار؟' : 'Why Clients Choose Jedar'}</h2>
-          </div>
-          <p className="slogan-tag" lang="en" dir="ltr">{company.slogan}</p>
-        </div>
-        <div className="service-cards">
-          {company.about.pillars.map((pillar) => (
-            <article className="service-card" key={pillar.title[1]}>
-              <h3>{pillar.title[i]}</h3>
-              <p>{pillar.desc[i]}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-      <section className="stats-bar">
-        <div className="wrap stats-grid">
-          {company.stats.map((s) => (
-            <div className="stat-item" key={s.value + s.label[1]}>
-              <strong><bdi dir="ltr">{s.value}</bdi></strong>
-              <span>{s.label[i]}</span>
-            </div>
-          ))}
-        </div>
-      </section>
       <CtaBanner ar={ar} onNavigate={onNavigate} />
     </>
   );
@@ -824,37 +732,7 @@ function ServicesPage({ar, t, onNavigate, onSelectService}) {
         photo="kitchen.jpg"
       />
       <section className="wrap section-pad">
-        <div className="service-details-grid">
-          {company.services.map((srv) => {
-            const Icon = serviceIcons[srv.icon] || FiLayers;
-            return (
-              <button
-                type="button"
-                className="service-detail-card service-interactive"
-                key={srv.id}
-                onClick={() => onSelectService(srv)}
-              >
-                <Icon className="service-icon" aria-hidden="true" />
-                <h2>{srv.title[i]}</h2>
-                <p>{srv.summary[i]}</p>
-                {srv.deliverables?.length > 0 && (
-                  <ul className="deliverables">
-                    {srv.deliverables.map((item) => (
-                      <li key={item[1]}>
-                        <FiCheck aria-hidden="true" />
-                        <span>{item[i]}</span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-                <span className="service-action">
-                  {ar ? 'اطلب الخدمة وارفع البيانات' : 'Request & Upload Brief'}
-                  <FiChevronRight className="flip-rtl" aria-hidden="true" />
-                </span>
-              </button>
-            );
-          })}
-        </div>
+        <ServiceDirectory ar={ar} detailed onSelect={onSelectService} />
       </section>
       <CtaBanner ar={ar} onNavigate={onNavigate} />
     </>
@@ -865,10 +743,19 @@ function ProjectsPage({ar, t, onNavigate, onSelectProject}) {
   const i = ar ? 0 : 1;
   const [region, setRegion] = useState('all');
   const [category, setCategory] = useState('all');
+  const [city, setCity] = useState('');
+  const market = marketFor;
+  const matchesCategory = p => category === 'all' || p.category === category || (category === 'fitout' && /fit[- ]?out/i.test(p.scope[1]));
+  const eligible = portfolio.filter(matchesCategory);
+  const localProjects = eligible.filter(p => market(p) === region);
+  const cities = [...new Map(localProjects.filter((p) => p.city).map((p) => [p.city[1], p.city])).values()];
+  function resetFilters() {
+    setRegion('all');
+    setCategory('all');
+    setCity('');
+  }
 
-  const filtered = company.projects.filter(
-    (p) => (region === 'all' || p.region === region) && (category === 'all' || p.category === category)
-  );
+  const filtered = eligible.filter(p => (region === 'all' || market(p) === region) && (!city || p.city?.[1] === city));
 
   return (
     <>
@@ -877,26 +764,26 @@ function ProjectsPage({ar, t, onNavigate, onSelectProject}) {
         title={t.projects}
         lead={
           ar
-            ? 'مجموعة من أعمال التصميم المعماري والداخلي في السعودية، الإمارات، البحرين، والأردن.'
-            : 'Design, interiors, and engineering supervision across Saudi Arabia, UAE, Bahrain, and Jordan.'
+            ? 'أعمال مختارة من تصميم المساحات وتنفيذ التشطيبات وتنسيق نماذج BIM وأنظمة التكييف والكهرباء والسباكة.'
+            : 'Explore interiors, fit-outs and the engineering behind them, from coordinated BIM models to mechanical, electrical and plumbing systems.'
         }
-        photo="majlis.jpg"
+        photo="hero-1.jpg"
       />
-      <section className="wrap section-pad" aria-label={t.projects}>
+      <section className="wrap section-pad portfolio-gallery" aria-label={t.projects}>
         <div className="filter-bar">
           <div className="filter-group">
             <span className="filter-label"><FiSliders aria-hidden="true" />{t.filter}</span>
             <div className="filters" role="group" aria-label={t.filter}>
-              {['all', ...Object.keys(regions)].map((key) => {
+              {['all', ...Object.keys(regions).filter((country) => portfolio.some((p) => market(p) === country))].map((key) => {
                 const count = key === 'all'
-                  ? company.projects.length
-                  : company.projects.filter((p) => p.region === key).length;
+                  ? eligible.length
+                  : eligible.filter((p) => market(p) === key).length;
                 return (
                   <button
                     key={key}
                     type="button"
                     aria-pressed={region === key}
-                    onClick={() => setRegion(key)}
+                    onClick={() => {setRegion(key); setCity('');}}
                   >
                     {key === 'all' ? t.all : regions[key][i]} ({count})
                   </button>
@@ -904,6 +791,16 @@ function ProjectsPage({ar, t, onNavigate, onSelectProject}) {
               })}
             </div>
           </div>
+
+          {cities.length > 1 && (
+            <label className="portfolio-city">
+              <span>{ar ? 'المدينة' : 'City'}</span>
+              <select value={city} onChange={(e) => setCity(e.target.value)}>
+                <option value="">{ar ? 'كل المدن' : 'All cities'}</option>
+                {cities.map((option) => <option key={option[1]} value={option[1]}>{option[i]}</option>)}
+              </select>
+            </label>
+          )}
 
           <div className="filter-group">
             <span className="filter-label">{t.categoryFilter}</span>
@@ -913,7 +810,7 @@ function ProjectsPage({ar, t, onNavigate, onSelectProject}) {
                   key={key}
                   type="button"
                   aria-pressed={category === key}
-                  onClick={() => setCategory(key)}
+                  onClick={() => {setCategory(key); setCity('');}}
                 >
                   {key === 'all' ? t.all : categories[key][i]}
                 </button>
@@ -922,6 +819,7 @@ function ProjectsPage({ar, t, onNavigate, onSelectProject}) {
           </div>
         </div>
 
+        <p role="status" className="result-total">{ar ? 'المشاريع المعروضة' : 'Projects shown'} · {filtered.length}</p>
         {filtered.length > 0 ? (
           <div className="grid">
             {filtered.map((p) => (
@@ -930,11 +828,11 @@ function ProjectsPage({ar, t, onNavigate, onSelectProject}) {
           </div>
         ) : (
           <div className="empty-state">
-            <p>{ar ? 'لا توجد مشاريع مطابقة للتصفية الحالية.' : 'No projects match the selected filters.'}</p>
+            <p role="status">{ar ? 'لا توجد مشاريع مطابقة للتصفية الحالية.' : 'No projects match the selected filters.'}</p>
             <button
               type="button"
-              className="btn-outline-dark"
-              onClick={() => {setRegion('all'); setCategory('all');}}
+              className="btn-primary"
+              onClick={resetFilters}
             >
               {ar ? 'إعادة ضبط الفلاتر' : 'Reset filters'}
             </button>
@@ -959,16 +857,7 @@ function CareersPage({ar, t, onNavigate, onSelectRole}) {
 
   return (
     <>
-      <PageHero
-        kicker={ar ? 'انضم إلينا' : 'Join Our Team'}
-        title={t.careers}
-        lead={
-          ar
-            ? 'نبحث دائماً عن الكفاءات الهندسية والمعمارية الشغوفة بالتفاصيل وجودة التنفيذ.'
-            : 'We are always looking for talented architects, interior designers, and engineers who care deeply about detail.'
-        }
-        photo="gym.jpg"
-      />
+      <CareersHeader ar={ar} />
       <section className="wrap section-pad">
         <div className="careers-grid">
           <div>
@@ -1037,7 +926,7 @@ function ContactPage({ar, t}) {
     const text = ar
       ? `مرحباً جدار (${selectedOffice.name[0]})،\nالاسم: ${name}\nالهاتف: ${phone}\nالخدمة: ${srv}\nتفاصيل المشروع: ${notes}`
       : `Hello Jedar (${selectedOffice.name[1]}),\nName: ${name}\nPhone: ${phone}\nService: ${srv}\nProject details: ${notes}`;
-    window.open(`https://wa.me/${selectedOffice.waNumber}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+    recordThenOpen(e.currentTarget,'client',text,`https://wa.me/${selectedOffice.waNumber}?text=${encodeURIComponent(text)}`,ar);
   };
 
   return (
@@ -1078,6 +967,7 @@ function ContactPage({ar, t}) {
           </div>
 
           <form className="contact-form" onSubmit={handleSubmit}>
+            <small>{ar ? 'يُحفظ طلبك لدى جدار قبل فتح تطبيق التواصل.' : 'Your request is recorded by Jedar before your email or WhatsApp opens.'}</small>
             <h3>{ar ? 'طلب استشارة سريعة عبر واتساب' : 'Quick WhatsApp Consultation'}</h3>
             <label>
               <span>{ar ? 'الاسم الكامل' : 'Full Name'}</span>
@@ -1140,8 +1030,8 @@ function ContactPage({ar, t}) {
 
 function App() {
   const [lang, setLang] = useState(() => {
-    try {return localStorage.getItem('jedar-lang') === 'en' ? 'en' : 'ar';}
-    catch {return 'ar';}
+    try {return localStorage.getItem('jedar-lang') === 'ar' ? 'ar' : 'en';}
+    catch {return 'en';}
   });
   const [page, setPage] = useState(readHashPage);
   const [selectedProject, setSelectedProject] = useState(null);
@@ -1172,21 +1062,30 @@ function App() {
   useLayoutEffect(() => {
     document.documentElement.lang = lang;
     document.documentElement.dir = ar ? 'rtl' : 'ltr';
-    document.title = t.brand;
+    document.title = page === 'home' ? t.brand : `${t[page]} | ${t.brand}`;
     document.querySelector('meta[name="description"]').content = t.description;
-    try {localStorage.setItem('jedar-lang', lang);} catch {}
-  }, [lang, ar, t]);
+  }, [lang, ar, t, page]);
+
+  const switchLanguage = () => {
+    const next = ar ? 'en' : 'ar';
+    setLang(next);
+    try {localStorage.setItem('jedar-lang', next);} catch {}
+  };
 
   return (
     <>
+      <a className="skip-content" href="#main-content" onClick={(event) => {
+        event.preventDefault();
+        document.getElementById('main-content')?.focus();
+      }}>{ar ? 'تخطَّ إلى المحتوى' : 'Skip to content'}</a>
       <Header
         ar={ar}
         t={t}
         page={page}
         onNavigate={navigate}
-        onLanguage={() => setLang(ar ? 'en' : 'ar')}
+        onLanguage={switchLanguage}
       />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         {page === 'home' && (
           <HomePage
             ar={ar}
@@ -1206,6 +1105,9 @@ function App() {
         {page === 'careers' && <CareersPage ar={ar} t={t} onNavigate={navigate} onSelectRole={setSelectedRole} />}
         {page === 'contact' && <ContactPage ar={ar} t={t} />}
       </main>
+      <nav className="quick-scroll" aria-label={ar ? 'التنقل في الصفحة' : 'Page shortcuts'}>
+        {[[0,FiArrowUp,ar?'أعلى الصفحة':'Top of page'],[1,FiArrowDown,ar?'أسفل الصفحة':'Bottom of page']].map(([end,Icon,label])=><button key={end} type="button" aria-label={label} title={label} onClick={()=>window.scrollTo({top:end?document.documentElement.scrollHeight:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}><Icon aria-hidden="true"/></button>)}
+      </nav>
       <Footer ar={ar} t={t} onNavigate={navigate} />
       <ProjectModal
         project={selectedProject}
@@ -1229,3 +1131,4 @@ function App() {
 }
 
 createRoot(document.getElementById('root')).render(<App />);
+

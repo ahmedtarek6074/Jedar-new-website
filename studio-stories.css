@@ -1,0 +1,213 @@
+.coord-study {
+  display: grid;
+  grid-template-columns: minmax(220px, .78fr) minmax(0, 1.75fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 64px);
+  padding-block: clamp(42px, 6vw, 90px);
+  border-top: 1px solid var(--line);
+}
+
+.study-intro h2, .studio-process h2, .practice-offices h2 {
+  font-size: clamp(28px, 3.1vw, 44px);
+  line-height: 1.16;
+  text-wrap: balance;
+}
+.study-intro p, .process-stages p {
+  margin-top: 14px;
+  color: var(--muted);
+}
+.study-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-top: 24px;
+  font-size: 13px;
+}
+.study-key li { display: flex; align-items: center; gap: 6px; }
+.study-key i { width: 13px; height: 8px; border: 1px solid #69716a; }
+.key-beam { background: #c5c6bb; }
+.key-duct { background: #9abcc3; }
+.key-tray { background: #d5a266; }
+.study-figure { min-width: 0; margin: 0; }
+.study-stage {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid #cccec2;
+  background: #ecece1;
+  aspect-ratio: 1.89;
+}
+.study-layer {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  background: #e4e9df;
+}
+.study-layer canvas { width: 100%; height: auto; display: block; }
+.study-before {
+  clip-path: inset(0 calc(100% - var(--split)) 0 0);
+  background: #f1eee5;
+}
+.study-tags {
+  pointer-events: none;
+  position: absolute;
+  inset: 12px 12px auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  z-index: 1;
+}
+.study-tags span {
+  max-width: 48%;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: clamp(10px, 1.05vw, 13px);
+  font-weight: 650;
+  color: #352d22;
+  background: #fff8ea;
+}
+.study-tags span:last-child { background: #d3e3d9; color: #20493c; }
+.study-divider {
+  position: absolute;
+  z-index: 2;
+  top: 0; bottom: 0; left: var(--split);
+  width: 2px;
+  background: var(--charcoal);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.study-divider span {
+  width: 42px; height: 42px;
+  position: absolute;
+  top: 65%; left: 50%;
+  transform: translate(-50%,-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--charcoal);
+  color: #fff;
+  border: 2px solid #f2ebde;
+  border-radius: 50%;
+  box-shadow: 0 3px 10px #1c211e33;
+}
+.study-divider svg { width: 15px; height: 15px; }
+.study-stage input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  direction: ltr;
+  opacity: 0;
+  cursor: ew-resize;
+  z-index: 3;
+  touch-action: pan-y;
+}
+.study-stage:focus-within { outline: 3px solid var(--brass-deep); outline-offset: 4px; }
+.study-figure figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; }
+
+.practice-lead, .studio-careers-header {
+  padding-top: clamp(112px, 9vw, 142px);
+  color: #fbfaf7;
+  background: var(--charcoal);
+}
+.practice-spread, .careers-header-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(26px, 6vw, 90px);
+  align-items: center;
+}
+.practice-spread { padding-bottom: clamp(36px, 4.5vw, 70px); }
+.practice-intro h1, .careers-header-spread h1 {
+  font-weight: 600;
+  font-size: clamp(40px, 4.7vw, 72px);
+  line-height: 1.09;
+  text-wrap: balance;
+}
+.practice-intro > p, .careers-header-spread p {
+  margin-top: 22px;
+  max-width: 53ch;
+  font-size: clamp(16px, 1.35vw, 19px);
+  color: #d6d8d1;
+}
+.practice-signature {
+  display: inline-block;
+  border-top: 1px solid #72756a;
+  margin-top: clamp(22px, 4vw, 55px);
+  padding-top: 12px;
+  font-size: 14px;
+  color: #edc188;
+}
+.practice-photo { margin: 0; }
+.practice-photo img, .careers-header-spread img {
+  width: 100%;
+  height: clamp(250px, 29vw, 430px);
+  display: block;
+  object-fit: cover;
+  border-radius: 3px;
+}
+.studio-process, .practice-offices-inner {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.5fr);
+  gap: clamp(20px, 6vw, 90px);
+  align-items: start;
+  padding-block: clamp(42px, 6vw, 86px);
+}
+.studio-process .text-link { margin-top: 22px; }
+.process-stages {
+  counter-reset: practice-step;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.process-stages li {
+  counter-increment: practice-step;
+  position: relative;
+  padding: 19px 0;
+  padding-inline-start: 46px;
+  border-block-start: 1px solid #c4c5bb;
+}
+.process-stages li::before {
+  content: counter(practice-step, decimal-leading-zero);
+  position: absolute;
+  inset-inline-start: 0;
+  top: 22px;
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--brass-deep);
+}
+.process-stages h3 { font-size: clamp(20px, 2vw, 26px); }
+.process-stages p { margin-top: 4px; max-width: 65ch; }
+.practice-offices { background: var(--paper); }
+.practice-addresses {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.practice-addresses > div { border-top: 1px solid #c6c4b8; padding-top: 14px; }
+.practice-addresses h3 { font-size: 17px; }
+.practice-addresses svg { color: var(--brass-deep); margin-inline-end: 5px; }
+.practice-addresses address { font-size: 14px; color: var(--muted); font-style: normal; margin-block: 10px; }
+.practice-addresses a { display: inline-block; font-variant-numeric: tabular-nums; font-weight: 600; font-size: 14px; }
+.practice-addresses a:hover { text-decoration: underline; }
+.careers-header-spread { padding-bottom: clamp(28px, 3.2vw, 52px); }
+.careers-header-spread img { height: clamp(215px, 20vw, 315px); }
+:lang(ar) :is(.study-intro h2,.studio-process h2,.practice-intro h1,.careers-header-spread h1) { line-height: 1.4; }
+
+@media (max-width: 800px) {
+  .coord-study, .studio-process, .practice-offices-inner { grid-template-columns: 1fr; }
+  .study-intro p { max-width: 65ch; }
+  .study-key { margin-top: 14px; }
+  .practice-spread, .careers-header-spread { gap: 24px; }
+}
+@media (max-width: 640px) {
+  .practice-spread, .careers-header-spread { grid-template-columns: 1fr; }
+  .practice-intro h1, .careers-header-spread h1 { font-size: clamp(36px, 10vw, 52px); }
+  .practice-photo img, .careers-header-spread img { height: clamp(158px, 48vw, 300px); }
+  .practice-addresses { grid-template-columns: 1fr; }
+  .study-stage { aspect-ratio: 1.5; }
+  .study-tags { inset: 7px 6px auto; }
+  .study-divider span { width: 34px; height: 34px; }
+}

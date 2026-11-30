@@ -15,15 +15,43 @@
     "snapchat": "https://www.snapchat.com/@jedararch"
   },
   "stats": [
-    { "value": "5+", "label": ["دول نعمل بها", "Countries Served"] },
-    { "value": "11", "label": ["تخصص وخدمة هندسية", "Engineering & Build Services"] },
-    { "value": "BIM", "label": ["تنسيق BIM و MEP", "BIM & MEP Coordination"] },
-    { "value": "3", "label": ["مكاتب في مصر والسعودية", "Offices in Egypt & KSA"] }
+    {
+      "value": "5+",
+      "label": [
+        "دول نعمل بها",
+        "Countries Served"
+      ]
+    },
+    {
+      "value": "9",
+      "label": [
+        "تخصص وخدمة هندسية",
+        "Engineering & Build Services"
+      ],
+      "metric": "services"
+    },
+    {
+      "value": "BIM",
+      "label": [
+        "تنسيق BIM و MEP",
+        "BIM & MEP Coordination"
+      ]
+    },
+    {
+      "value": "3",
+      "label": [
+        "مكاتب في مصر والسعودية",
+        "Offices in Egypt & KSA"
+      ]
+    }
   ],
   "offices": [
     {
       "id": "new-cairo",
-      "name": ["القاهرة الجديدة", "New Cairo"],
+      "name": [
+        "القاهرة الجديدة",
+        "New Cairo"
+      ],
       "address": [
         "النرجس 3/4 - بلوك 118 - أرابيلا بلازا، القاهرة الجديدة",
         "Al Narges 3/4 - Block 118 - Arabella Plaza, New Cairo"
@@ -34,7 +62,10 @@
     },
     {
       "id": "new-damietta",
-      "name": ["دمياط الجديدة", "New Damietta"],
+      "name": [
+        "دمياط الجديدة",
+        "New Damietta"
+      ],
       "address": [
         "شارع أبو الخير، دمياط الجديدة",
         "Abo AlKhair St, New Damietta"
@@ -45,7 +76,10 @@
     },
     {
       "id": "jeddah",
-      "name": ["جدة، السعودية", "Jeddah, KSA"],
+      "name": [
+        "جدة، السعودية",
+        "Jeddah, KSA"
+      ],
       "address": [
         "جدة، المملكة العربية السعودية",
         "Jeddah, Saudi Arabia"
@@ -56,346 +90,1918 @@
     }
   ],
   "about": {
-    "kicker": ["من نحن", "About Jedar"],
-    "title": ["خدمات تصميم وهندسة متكاملة من الفكرة حتى التسليم.", "Integrated design, engineering, BIM, and construction delivery."],
+    "kicker": [
+      "من نحن",
+      "About Jedar"
+    ],
+    "title": [
+      "خدمات تصميم وهندسة متكاملة من الفكرة حتى التسليم.",
+      "Integrated design, engineering, BIM, and construction delivery."
+    ],
     "body": [
       "تقدّم جدار خدمات تصميم وهندسة متكاملة تشمل العمارة، والتصميم الداخلي، وتصميم اللاندسكيب، والهندسة الإنشائية، والهندسة الميكانيكية والكهربائية (MEP & HVAC)، بالإضافة إلى خدمات نمذجة معلومات المباني (BIM) والتنسيق متعدد التخصصات وأعمال الإنشاءات والتشطيبات والإشراف.",
       "Jedar provides integrated design and engineering services across architecture, interior design, landscape design, structural engineering, and mechanical and electrical engineering (MEP & HVAC), alongside Building Information Modeling (BIM), multidisciplinary coordination, construction, fit-out, and site supervision."
     ],
     "pillars": [
       {
-        "title": ["رؤية واحدة من الفكرة للتسليم", "Single Vision from Concept to Handover"],
-        "desc": ["ربط التصميم المعماري والإنشائي والـ MEP عبر BIM يمنع التعارضات في الموقع ويوفر الوقت والتكلفة.", "Unifying architecture, structural, and MEP via BIM prevents site clashes and optimizes cost and schedule."]
+        "title": [
+          "رؤية واحدة من الفكرة للتسليم",
+          "Single Vision from Concept to Handover"
+        ],
+        "desc": [
+          "ربط التصميم المعماري والإنشائي والـ MEP عبر BIM يمنع التعارضات في الموقع ويوفر الوقت والتكلفة.",
+          "Unifying architecture, structural, and MEP via BIM prevents site clashes and optimizes cost and schedule."
+        ]
       },
       {
-        "title": ["تنسيق BIM ورسومات تنفيذية", "Precision BIM & Shop Drawings"],
-        "desc": ["تنسيق النماذج متعددة التخصصات وإعداد رسومات الورشة التنفيذية (Shop Drawings) بدقة عالية.", "Multidisciplinary BIM coordination and constructible shop drawings across all engineering trades."]
+        "title": [
+          "تنسيق BIM ورسومات تنفيذية",
+          "Precision BIM & Shop Drawings"
+        ],
+        "desc": [
+          "تنسيق النماذج متعددة التخصصات وإعداد رسومات الورشة التنفيذية (Shop Drawings) بدقة عالية.",
+          "Multidisciplinary BIM coordination and constructible shop drawings across all engineering trades."
+        ]
       },
       {
-        "title": ["تنفيذ وإشراف هندسي متكامل", "Turnkey Execution & Site Supervision"],
-        "desc": ["متابعة دقيقة لأعمال الإنشاءات والتشطيبات والجدول الزمني حتى التسليم النهائي.", "Rigorous oversight of construction, fit-out finishes, and quality standards through handover."]
+        "title": [
+          "تنفيذ وإشراف هندسي متكامل",
+          "Turnkey Execution & Site Supervision"
+        ],
+        "desc": [
+          "متابعة دقيقة لأعمال الإنشاءات والتشطيبات والجدول الزمني حتى التسليم النهائي.",
+          "Rigorous oversight of construction, fit-out finishes, and quality standards through handover."
+        ]
       }
     ]
   },
   "services": [
     {
-      "id": "construction",
-      "icon": "tool",
-      "title": ["أعمال الإنشاءات والمقاولات", "Construction Works"],
-      "summary": [
-        "تنفيذ الأعمال الإنشائية والمباني السكنية والتجارية وفق المواصفات الهندسية المعتمدة.",
-        "Execution of residential and commercial civil and structural works to approved engineering specifications."
-      ],
-      "deliverables": [
-        ["أعمال الحفر والأساسات والخرسانات", "Excavation, foundations & concrete works"],
-        ["أعمال المباني والعزل والهيكل الخرساني", "Masonry, waterproofing & structural shell"],
-        ["إدارة الموقع والجدول الزمني للتنفيذ", "Site management & execution scheduling"]
-      ]
-    },
-    {
-      "id": "finishing",
-      "icon": "layers",
-      "title": ["أعمال التشطيبات والتجهيز الداخلي", "Finishing and Fit-Out Works"],
-      "summary": [
-        "تنفيذ التشطيبات المتكاملة والواجهات والتجهيزات الداخلية (Fit-Out) بأعلى معايير الجودة والالتزام بالخامات.",
-        "Turnkey architectural finishing, façades, and high-end interior fit-out delivered with strict quality control."
-      ],
-      "deliverables": [
-        ["تشطيبات متكاملة على المفتاح (Fit-Out)", "Turnkey commercial & residential fit-out"],
-        ["الأرضيات والأسقف والنجارة المعمارية", "Flooring, ceilings & bespoke joinery"],
-        ["اختيار واعتماد الخامات وعينات التشطيب", "Material sourcing & finish approvals"]
-      ]
-    },
-    {
-      "id": "supervision",
-      "icon": "check",
-      "title": ["الإشراف الهندسي على المواقع", "Site Supervision"],
-      "summary": [
-        "متابعة ميدانية مستمرة للأعمال، فحص الجودة، ضبط الكميات، والالتزام بالجدول الزمني.",
-        "Continuous on-site engineering supervision covering quality assurance, quantities, and project timelines."
-      ],
-      "deliverables": [
-        ["استلام البنود ومطابقتها للمخططات", "Stage inspections & drawing compliance"],
-        ["تقارير متابعة دورية ومراجعة المستخلصات", "Progress reporting & contractor billing review"],
-        ["ضبط الجودة والسلامة في موقع العمل", "QA/QC & site safety monitoring"]
-      ]
-    },
-    {
       "id": "architecture",
       "icon": "pen",
-      "title": ["التصميم المعماري", "Architecture"],
+      "title": [
+        "العمارة وتنسيق المواقع",
+        "Architecture & landscape"
+      ],
       "summary": [
-        "تصميم المباني والواجهات والكتل المعمارية مع إعداد المخططات التنفيذية والحلول الوظيفية.",
-        "Architectural concept, façade design, spatial planning, and complete construction documentation."
+        "نصمم المبنى ومحيطه معًا، من المساقط والواجهات إلى الحدائق والممرات والإضاءة الخارجية وشبكات الري.",
+        "Building plans and façades developed alongside gardens, paths, outdoor lighting and irrigation."
       ],
       "deliverables": [
-        ["الفكرة التصميمية وتوزيع المساقط الأفقية", "Concept design & floor plan optimization"],
-        ["تصميم الواجهات والقطاعات المعمارية", "Façade design & architectural sections"],
-        ["المخططات التنفيذية ومستندات التراخيص", "Permit & construction documentation"]
+        [
+          "الفكرة التصميمية وتوزيع المساقط الأفقية",
+          "Concept design & floor plan optimization"
+        ],
+        [
+          "تصميم الواجهات والقطاعات المعمارية",
+          "Façade design & architectural sections"
+        ],
+        [
+          "المخططات التنفيذية ومستندات التراخيص",
+          "Permit & construction documentation"
+        ],
+        [
+          "تصميم المسطحات الخضراء والممرات (Hard/Softscape)",
+          "Hardscape & softscape masterplanning"
+        ],
+        [
+          "عناصر الإضاءة الخارجية والبرجولات والمسطحات المائية",
+          "Outdoor lighting, pergolas & water features"
+        ],
+        [
+          "مخططات شبكات الري وتنفيذ الموقع العام",
+          "Irrigation layouts & site execution plans"
+        ]
       ]
     },
     {
       "id": "interior",
       "icon": "home",
-      "title": ["التصميم الداخلي", "Interior Design"],
+      "title": [
+        "التصميم الداخلي",
+        "Interior design"
+      ],
       "summary": [
         "تصميم الفراغات الداخلية والمجالس والمكاتب والعيادات مع اختيار الخامات والإضاءة والمناظير ثلاثية الأبعاد.",
         "Bespoke interior environments for residences, majlis rooms, offices, and clinics with 3D visualization."
       ],
       "deliverables": [
-        ["توزيع الفرش والمسارات الوظيفية", "Furniture layout & circulation planning"],
-        ["مناظير 3D واقعية وتوزيع الإضاءة", "Photorealistic 3D & lighting design"],
-        ["لوحات تنفيذية للخامات والتفاصيل الداخلية", "Interior shop drawings & material boards"]
+        [
+          "توزيع الفرش والمسارات الوظيفية",
+          "Furniture layout & circulation planning"
+        ],
+        [
+          "مناظير 3D واقعية وتوزيع الإضاءة",
+          "Photorealistic 3D & lighting design"
+        ],
+        [
+          "لوحات تنفيذية للخامات والتفاصيل الداخلية",
+          "Interior shop drawings & material boards"
+        ]
       ]
     },
     {
-      "id": "landscape",
-      "icon": "compass",
-      "title": ["تصميم ومشاريع اللاندسكيب", "Landscape Design and Projects"],
+      "id": "construction",
+      "icon": "tool",
+      "title": [
+        "الهندسة الإنشائية وأعمال البناء",
+        "Structural engineering & construction"
+      ],
       "summary": [
-        "تخطيط وتصميم المساحات المفتوحة والحدائق والممرات وعناصر تنسيق المواقع المتكاملة.",
-        "Planning and design of outdoor living spaces, gardens, hardscapes, and integrated site landscapes."
+        "نصمم الأساسات والهياكل وننفذ أعمال الحفر والخرسانة والمباني وفق المخططات الإنشائية.",
+        "Structural design and calculations, foundation and frame detailing, and on-site delivery of concrete and masonry works."
       ],
       "deliverables": [
-        ["تصميم المسطحات الخضراء والممرات (Hard/Softscape)", "Hardscape & softscape masterplanning"],
-        ["عناصر الإضاءة الخارجية والبرجولات والمسطحات المائية", "Outdoor lighting, pergolas & water features"],
-        ["مخططات شبكات الري وتنفيذ الموقع العام", "Irrigation layouts & site execution plans"]
+        [
+          "أعمال الحفر والأساسات والخرسانات",
+          "Excavation, foundations & concrete works"
+        ],
+        [
+          "أعمال المباني والعزل والهيكل الخرساني",
+          "Masonry, waterproofing & structural shell"
+        ],
+        [
+          "إدارة الموقع والجدول الزمني للتنفيذ",
+          "Site management & execution scheduling"
+        ],
+        [
+          "التحليل الإنشائي والنوتة الحسابية المعتمدة",
+          "Structural analysis & design calculations"
+        ],
+        [
+          "لوحات الأساسات والأعمدة والأسقف",
+          "Foundation, framing & slab detailing"
+        ],
+        [
+          "مراجعة إنشائية وهندسة قيمية للتكاليف",
+          "Structural peer review & value engineering"
+        ]
       ]
     },
     {
-      "id": "structural",
-      "icon": "layers",
-      "title": ["الهندسة الإنشائية", "Structural Engineering"],
-      "summary": [
-        "التحليل والتصميم الإنشائي الآمن والاقتصادي وإعداد اللوحات والقطاعات وفق الأكواد المعتمدة.",
-        "Safe, economical structural analysis, calculations, and engineering drawings compliant with building codes."
-      ],
-      "deliverables": [
-        ["التحليل الإنشائي والنوتة الحسابية المعتمدة", "Structural analysis & design calculations"],
-        ["لوحات الأساسات والأعمدة والأسقف", "Foundation, framing & slab detailing"],
-        ["مراجعة إنشائية وهندسة قيمية للتكاليف", "Structural peer review & value engineering"]
-      ]
-    },
-    {
-      "id": "mechanical",
+      "id": "mep",
       "icon": "sliders",
-      "title": ["الهندسة الميكانيكية", "Mechanical Engineering"],
+      "title": [
+        "الهندسة الكهروميكانيكية (MEP)",
+        "MEP engineering"
+      ],
       "summary": [
-        "تصميم أنظمة التكييف والتهوية (HVAC) ومكافحة الحريق والسباكة وفق المعايير الهندسية.",
-        "Design of HVAC, plumbing, and fire-fighting systems engineered for efficiency and reliability."
+        "ننسّق أنظمة التكييف والتهوية والسباكة ومكافحة الحريق مع تصميم القوى الكهربائية والإنارة والتيار الخفيف.",
+        "Coordinated mechanical, electrical and plumbing design covering HVAC, water, fire protection, power, lighting and low-current systems."
       ],
       "deliverables": [
-        ["حسابات الأحمال الحرارية وتصميم التكييف (HVAC)", "Cooling load calculations & HVAC design"],
-        ["شبكات التغذية والصرف الصحي", "Water supply & drainage networks"],
-        ["أنظمة مكافحة وإنذار الحريق (NFPA)", "Fire-fighting & life safety systems"]
-      ]
-    },
-    {
-      "id": "electrical",
-      "icon": "zap",
-      "title": ["الهندسة الكهربائية", "Electrical Engineering"],
-      "summary": [
-        "تصميم شبكات القوى والإنارة والتيار الخفيف وأنظمة الأمان وتوزيع الأحمال الكهربائية.",
-        "Power distribution, architectural lighting, low-current, and building safety electrical systems."
-      ],
-      "deliverables": [
-        ["جداول الأحمال وتوزيع القوى الكهربائية", "Load schedules & power distribution"],
-        ["تصميم الإنارة الداخلية والخارجية", "Interior & exterior lighting layouts"],
-        ["أنظمة التيار الخفيف (كاميرات، شبكة، صوتيات)", "Low-current (CCTV, data, BMS & audio)"]
+        [
+          "حسابات الأحمال الحرارية وتصميم التكييف (HVAC)",
+          "Cooling load calculations & HVAC design"
+        ],
+        [
+          "شبكات التغذية والصرف الصحي",
+          "Water supply & drainage networks"
+        ],
+        [
+          "أنظمة مكافحة وإنذار الحريق (NFPA)",
+          "Fire-fighting & life safety systems"
+        ],
+        [
+          "جداول الأحمال وتوزيع القوى الكهربائية",
+          "Load schedules & power distribution"
+        ],
+        [
+          "تصميم الإنارة الداخلية والخارجية",
+          "Interior & exterior lighting layouts"
+        ],
+        [
+          "أنظمة التيار الخفيف (كاميرات، شبكة، صوتيات)",
+          "Low-current (CCTV, data, BMS & audio)"
+        ]
       ]
     },
     {
       "id": "bim",
       "icon": "box",
-      "title": ["نمذجة معلومات المباني (BIM) والتنسيق متعدد التخصصات", "Building Information Modeling (BIM) and Multidisciplinary Coordination"],
+      "title": [
+        "نمذجة معلومات المباني والتنسيق",
+        "BIM & multidisciplinary coordination"
+      ],
       "summary": [
         "بناء نماذج BIM متكاملة وكشف التعارضات (Clash Detection) والتنسيق بين المعماري والإنشائي والـ MEP وإخراج الـ Shop Drawings.",
         "Integrated BIM authoring, clash detection, multidisciplinary coordination across trades, and constructible shop drawings."
       ],
       "deliverables": [
-        ["بناء نماذج Revit متعددة التخصصات (LOD 300–400)", "Multidisciplinary Revit modeling (LOD 300–400)"],
-        ["كشف وحل التعارضات (Clash Detection & Navisworks)", "Clash detection & coordination reports"],
-        ["إخراج الرسومات التنفيذية (Shop Drawings) وحصر الكميات", "Constructible shop drawings & BOQ extraction"]
+        [
+          "بناء نماذج Revit متعددة التخصصات (LOD 300–400)",
+          "Multidisciplinary Revit modeling (LOD 300–400)"
+        ],
+        [
+          "كشف وحل التعارضات (Clash Detection & Navisworks)",
+          "Clash detection & coordination reports"
+        ],
+        [
+          "إخراج الرسومات التنفيذية (Shop Drawings) وحصر الكميات",
+          "Constructible shop drawings & BOQ extraction"
+        ]
+      ]
+    },
+    {
+      "id": "finishing",
+      "icon": "layers",
+      "title": [
+        "التشطيبات والتجهيز الداخلي",
+        "Finishing & fit-out"
+      ],
+      "summary": [
+        "تنفيذ التشطيبات المتكاملة والواجهات والتجهيزات الداخلية (Fit-Out) بأعلى معايير الجودة والالتزام بالخامات.",
+        "Turnkey architectural finishing, façades, and high-end interior fit-out delivered with strict quality control."
+      ],
+      "deliverables": [
+        [
+          "تشطيبات متكاملة على المفتاح (Fit-Out)",
+          "Turnkey commercial & residential fit-out"
+        ],
+        [
+          "الأرضيات والأسقف والنجارة المعمارية",
+          "Flooring, ceilings & bespoke joinery"
+        ],
+        [
+          "اختيار واعتماد الخامات وعينات التشطيب",
+          "Material sourcing & finish approvals"
+        ]
+      ]
+    },
+    {
+      "id": "supervision",
+      "icon": "check",
+      "title": [
+        "الإشراف الهندسي",
+        "Site supervision"
+      ],
+      "summary": [
+        "متابعة ميدانية مستمرة للأعمال، فحص الجودة، ضبط الكميات، والالتزام بالجدول الزمني.",
+        "Continuous on-site engineering supervision covering quality assurance, quantities, and project timelines."
+      ],
+      "deliverables": [
+        [
+          "استلام البنود ومطابقتها للمخططات",
+          "Stage inspections & drawing compliance"
+        ],
+        [
+          "تقارير متابعة دورية ومراجعة المستخلصات",
+          "Progress reporting & contractor billing review"
+        ],
+        [
+          "ضبط الجودة والسلامة في موقع العمل",
+          "QA/QC & site safety monitoring"
+        ]
       ]
     },
     {
       "id": "consulting",
       "icon": "briefcase",
-      "title": ["الاستشارات الهندسية", "Consulting Engineering"],
+      "title": [
+        "الاستشارات الهندسية",
+        "Engineering consultancy"
+      ],
       "summary": [
         "مراجعة التصميمات، الهندسة القيمية (Value Engineering)، والدعم الفني لاتخاذ القرار في كل مراحل المشروع.",
         "Technical reviews, value engineering, and advisory support across every phase of the project lifecycle."
       ],
       "deliverables": [
-        ["دراسات الجدوى الفنية ومراجعة المخططات", "Technical feasibility & design audits"],
-        ["الهندسة القيمية لترشيد تكلفة التنفيذ", "Value engineering & cost optimization"],
-        ["الدعم الفني وحل مشكلات الموقع", "Technical advisory & site problem-solving"]
+        [
+          "دراسات الجدوى الفنية ومراجعة المخططات",
+          "Technical feasibility & design audits"
+        ],
+        [
+          "الهندسة القيمية لترشيد تكلفة التنفيذ",
+          "Value engineering & cost optimization"
+        ],
+        [
+          "الدعم الفني وحل مشكلات الموقع",
+          "Technical advisory & site problem-solving"
+        ]
+      ]
+    },
+    {
+      "id": "furniture",
+      "icon": "tool",
+      "title": [
+        "تصنيع الأثاث",
+        "Furniture manufacturing"
+      ],
+      "summary": [
+        "نصنع في دمياط أثاثًا على مقاس مساحتك.",
+        "Custom furniture made in Damietta for your space."
+      ],
+      "deliverables": [
+        [
+          "مقاسات الموقع ورسومات التصنيع",
+          "Site measurements and fabrication drawings"
+        ],
+        [
+          "اختيار الأخشاب والخامات والتشطيب",
+          "Timber, material and finish selection"
+        ],
+        [
+          "التصنيع والتركيب بالموقع",
+          "Manufacturing and on-site installation"
+        ]
       ]
     }
   ],
   "sectors": [
-    { "id": "residential", "title": ["الفلل والمجالس السكنية", "Residential & Majlis"], "photo": "majlis.jpg" },
-    { "id": "commercial", "title": ["المكاتب ومساحات العمل", "Offices & Workplaces"], "photo": "office.jpg" },
-    { "id": "medical", "title": ["العيادات والمراكز الطبية", "Clinics & Healthcare"], "photo": "clinic.jpeg" },
-    { "id": "hospitality", "title": ["الأندية والضيافة", "Hospitality & Wellness"], "photo": "gym.jpg" }
+    {
+      "id": "residential",
+      "title": [
+        "الفلل والمجالس السكنية",
+        "Residential & Majlis"
+      ],
+      "photo": "majlis.jpg"
+    },
+    {
+      "id": "commercial",
+      "title": [
+        "المكاتب ومساحات العمل",
+        "Offices & Workplaces"
+      ],
+      "photo": "office.jpg"
+    },
+    {
+      "id": "medical",
+      "title": [
+        "العيادات والمراكز الطبية",
+        "Clinics & Healthcare"
+      ],
+      "photo": "clinic.jpeg"
+    },
+    {
+      "id": "hospitality",
+      "title": [
+        "الأندية والضيافة",
+        "Hospitality & Wellness"
+      ],
+      "photo": "gym.jpg"
+    }
   ],
   "heroSlides": [
     {
       "photo": "hero-1.jpg",
-      "title": ["تصميم معماري وتنفيذ بإشراف هندسي متكامل.", "Architectural design, engineering, and turnkey delivery."],
-      "label": ["عمارة معاصرة — مصر والخليج", "Contemporary Architecture — Egypt & Gulf"]
+      "title": [
+        "تصميم معماري وتنفيذ بإشراف هندسي متكامل.",
+        "Architectural design, engineering, and turnkey delivery."
+      ],
+      "label": [
+        "عمارة معاصرة — مصر والخليج",
+        "Contemporary Architecture — Egypt & Gulf"
+      ]
     },
     {
       "photo": "fitout-hq.jpg",
-      "title": ["تجهيزات وتشطيبات إدارية وتجارية بأعلى جودة.", "Turnkey corporate fit-out and architectural finishes."],
-      "label": ["تشطيبات وتجهيز داخلي — القاهرة الجديدة", "Corporate Fit-Out — New Cairo"]
+      "title": [
+        "تجهيزات وتشطيبات إدارية وتجارية بأعلى جودة.",
+        "Turnkey corporate fit-out and architectural finishes."
+      ],
+      "label": [
+        "تشطيبات وتجهيز داخلي — القاهرة الجديدة",
+        "Corporate Fit-Out — New Cairo"
+      ]
     },
     {
-      "photo": "bim-tower.jpg",
-      "title": ["حلول BIM و MEP متكاملة بأعلى معايير الدقة.", "Integrated BIM, MEP & HVAC engineering precision."],
-      "label": ["تنسيق BIM متعدد التخصصات — الرياض", "Multidisciplinary BIM — Riyadh"]
+      "photo": "studio-work-7.jpg",
+      "title": [
+        "مساحات تجارية مصممة لتجربة الزائر.",
+        "Commercial interiors designed around the visitor."
+      ],
+      "label": [
+        "التصميم الداخلي لمخبز قوت",
+        "Quot Bakery interior"
+      ],
+      "showCredit": false
     }
   ],
   "partners": [
-    { "name": ["بالم هيلز للتعمير", "Palm Hills Developments"], "country": ["مصر", "Egypt"], "sector": ["تطوير عقاري", "Real Estate"] },
-    { "name": ["سوديك (SODIC)", "SODIC"], "country": ["مصر", "Egypt"], "sector": ["مجتمعات عمرانية", "Urban Development"] },
-    { "name": ["إعمار مصر", "Emaar Misr"], "country": ["مصر", "Egypt"], "sector": ["تطوير عمراني", "Master Developments"] },
-    { "name": ["روشن العقارية", "ROSHN Group"], "country": ["السعودية", "Saudi Arabia"], "sector": ["مشاريع سكنية كبرى", "Giga-Projects"] },
-    { "name": ["دار الأركان", "Dar Al Arkan"], "country": ["السعودية", "Saudi Arabia"], "sector": ["تطوير عقاري", "Real Estate"] },
-    { "name": ["الدار العقارية", "Aldar Properties"], "country": ["الإمارات", "UAE"], "sector": ["مشاريع تجارية وسكنية", "Commercial & Residential"] },
-    { "name": ["إعمار العقارية", "Emaar Properties"], "country": ["الإمارات", "UAE"], "sector": ["ضيافة وتطوير", "Hospitality & Retail"] },
-    { "name": ["مشيرب العقارية", "Msheireb Properties"], "country": ["قطر", "Qatar"], "sector": ["تطوير مستدام", "Sustainable Urbanism"] },
-    { "name": ["الديار القطرية", "Qatari Diar"], "country": ["قطر", "Qatar"], "sector": ["بنية تحتية وعمران", "Infrastructure & Real Estate"] },
-    { "name": ["مجموعة عمران", "OMRAN Group"], "country": ["عُمان", "Oman"], "sector": ["سياحة وضيافة", "Tourism & Hospitality"] },
-    { "name": ["الموج مسقط", "Al Mouj Muscat"], "country": ["عُمان", "Oman"], "sector": ["واجهات بحرية", "Waterfront Developments"] }
+    {
+      "name": [
+        "بالم هيلز للتعمير",
+        "Palm Hills Developments"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "تطوير عقاري",
+        "Real Estate"
+      ],
+      "logo": "/partners/palm-hills.png"
+    },
+    {
+      "name": [
+        "سوديك (SODIC)",
+        "SODIC"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "مجتمعات عمرانية",
+        "Urban Development"
+      ],
+      "logo": "/partners/sodic.png"
+    },
+    {
+      "name": [
+        "إعمار مصر",
+        "Emaar Misr"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "تطوير عمراني",
+        "Master Developments"
+      ],
+      "logo": "/partners/emaar-misr.svg"
+    },
+    {
+      "name": [
+        "روشن العقارية",
+        "ROSHN Group"
+      ],
+      "country": [
+        "السعودية",
+        "Saudi Arabia"
+      ],
+      "sector": [
+        "مشاريع سكنية كبرى",
+        "Giga-Projects"
+      ],
+      "logo": "/partners/roshn.png"
+    },
+    {
+      "name": [
+        "دار الأركان",
+        "Dar Al Arkan"
+      ],
+      "country": [
+        "السعودية",
+        "Saudi Arabia"
+      ],
+      "sector": [
+        "تطوير عقاري",
+        "Real Estate"
+      ],
+      "logo": "/partners/dar-al-arkan.webp"
+    },
+    {
+      "name": [
+        "الدار العقارية",
+        "Aldar Properties"
+      ],
+      "country": [
+        "الإمارات",
+        "UAE"
+      ],
+      "sector": [
+        "مشاريع تجارية وسكنية",
+        "Commercial & Residential"
+      ],
+      "logo": "/partners/aldar.png"
+    },
+    {
+      "name": [
+        "إعمار العقارية",
+        "Emaar Properties"
+      ],
+      "country": [
+        "الإمارات",
+        "UAE"
+      ],
+      "sector": [
+        "ضيافة وتطوير",
+        "Hospitality & Retail"
+      ],
+      "logo": "/partners/emaar.svg"
+    },
+    {
+      "name": [
+        "مشيرب العقارية",
+        "Msheireb Properties"
+      ],
+      "country": [
+        "قطر",
+        "Qatar"
+      ],
+      "sector": [
+        "تطوير مستدام",
+        "Sustainable Urbanism"
+      ],
+      "logo": "/partners/msheireb.png"
+    },
+    {
+      "name": [
+        "الديار القطرية",
+        "Qatari Diar"
+      ],
+      "country": [
+        "قطر",
+        "Qatar"
+      ],
+      "sector": [
+        "بنية تحتية وعمران",
+        "Infrastructure & Real Estate"
+      ],
+      "logo": "/partners/qatari-diar.svg"
+    },
+    {
+      "name": [
+        "مجموعة عمران",
+        "OMRAN Group"
+      ],
+      "country": [
+        "عُمان",
+        "Oman"
+      ],
+      "sector": [
+        "سياحة وضيافة",
+        "Tourism & Hospitality"
+      ],
+      "logo": "/partners/omran.svg"
+    },
+    {
+      "name": [
+        "الموج مسقط",
+        "Al Mouj Muscat"
+      ],
+      "country": [
+        "عُمان",
+        "Oman"
+      ],
+      "sector": [
+        "واجهات بحرية",
+        "Waterfront Developments"
+      ],
+      "logo": "/partners/al-mouj.svg"
+    },
+    {
+      "name": [
+        "أشادا",
+        "Ashada"
+      ],
+      "country": [
+        "لبنان",
+        "Lebanon"
+      ],
+      "sector": [
+        "مقاولات عامة",
+        "General contracting"
+      ],
+      "logo": "/partners/ashada.png"
+    }
   ],
   "projects": [
     {
-      "name": ["تنسيق BIM لمبنى إداري وتجاري", "Commercial Tower BIM Coordination"],
-      "region": "SA",
-      "city": ["الرياض", "Riyadh"],
-      "category": "bim",
-      "scope": ["BIM & Coordination", "BIM & Coordination"],
-      "summary": [
-        "نمذجة معلومات المباني (LOD 350) والتنسيق متعدد التخصصات بين المعماري والإنشائي وأنظمة الـ MEP مع كشف وحل التعارضات.",
-        "Multidisciplinary BIM coordination (LOD 350) across architecture, structure, and MEP systems with full clash resolution."
+      "name": [
+        "برج HQ Workspace",
+        "HQ Workspace Tower"
       ],
-      "photo": "bim-tower.jpg",
-      "post": ""
+      "photo": "studio-work-2.jpg",
+      "category": "workplace",
+      "scope": [
+        "تصميم مساحات العمل",
+        "Workplace interior design"
+      ],
+      "summary": [
+        "مساحات العمل الداخلية لبرج HQ Workspace في جدة، من المكاتب الخاصة إلى مساحات الفريق المشتركة.",
+        "The workplace interiors of HQ Workspace Tower in Jeddah, from private offices to shared team spaces."
+      ],
+      "archivePhoto": true,
+      "featured": true,
+      "region": "SA",
+      "city": [
+        "جدة",
+        "Jeddah"
+      ]
     },
     {
-      "name": ["أنظمة MEP و HVAC لمركز طبي", "Medical Center MEP & HVAC"],
-      "region": "SA",
-      "city": ["جدة", "Jeddah"],
-      "category": "mep",
-      "scope": ["MEP & HVAC", "MEP & HVAC"],
-      "summary": [
-        "تصميم وتنسيق شبكات التكييف والتهوية (HVAC) ومكافحة الحريق والأعمال الكهربائية لمركز طبي متكامل وفق الأكواد القياسية.",
-        "Integrated HVAC, plumbing, fire-fighting, and electrical engineering design tailored for clinical air quality and safety."
+      "name": [
+        "مخبز قوت",
+        "Quot Bakery"
       ],
-      "photo": "mep-hvac.jpg",
-      "post": ""
+      "photo": "studio-work-7.jpg",
+      "category": "commercial",
+      "scope": [
+        "تصميم داخلي تجاري",
+        "Commercial interior design"
+      ],
+      "summary": [
+        "مخبز قوت ضمن أعمال جدار في تصميم داخلي تجاري.",
+        "Quot Bakery from the Jedar commercial interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": true,
+      "region": "SA"
     },
     {
-      "name": ["تجهيز وتشطيب مقر شركة (Fit-Out)", "Corporate HQ Fit-Out"],
+      "name": [
+        "متجر تاء عباية",
+        "Taa Abaya Boutique"
+      ],
+      "photo": "studio-work-16.jpg",
+      "category": "commercial",
+      "scope": [
+        "تصميم داخلي تجاري",
+        "Commercial interior design"
+      ],
+      "summary": [
+        "متجر تاء عباية ضمن أعمال جدار في تصميم داخلي تجاري.",
+        "Taa Abaya Boutique from the Jedar commercial interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "QA"
+    },
+    {
+      "name": [
+        "مكتب للتسويق العقاري",
+        "Real Estate Marketing Office"
+      ],
+      "photo": "studio-work-4.jpg",
+      "category": "workplace",
+      "scope": [
+        "تصميم مساحات العمل",
+        "Workplace interior design"
+      ],
+      "summary": [
+        "مكتب للتسويق العقاري ضمن أعمال جدار في تصميم مساحات العمل.",
+        "Real Estate Marketing Office from the Jedar workplace interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "AE"
+    },
+    {
+      "name": [
+        "مطعم الغنائم",
+        "Al Ghanaim Restaurant"
+      ],
+      "photo": "studio-work-8.jpg",
+      "category": "commercial",
+      "scope": [
+        "تصميم داخلي تجاري",
+        "Commercial interior design"
+      ],
+      "summary": [
+        "مطعم الغنائم ضمن أعمال جدار في تصميم داخلي تجاري.",
+        "Al Ghanaim Restaurant from the Jedar commercial interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "SA"
+    },
+    {
+      "name": [
+        "استوديو للعمل المشترك",
+        "Coworking Studio"
+      ],
+      "photo": "studio-work-1.jpg",
+      "category": "workplace",
+      "scope": [
+        "تصميم مساحات العمل",
+        "Workplace interior design"
+      ],
+      "summary": [
+        "استوديو للعمل المشترك ضمن أعمال جدار في تصميم مساحات العمل.",
+        "Coworking Studio from the Jedar workplace interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "QA"
+    },
+    {
+      "name": [
+        "مطبخ شقة في ٦ أكتوبر",
+        "6th of October Apartment Kitchen"
+      ],
+      "photo": "studio-work-20.jpg",
+      "category": "residential",
+      "scope": [
+        "تصميم مطبخ",
+        "Kitchen design"
+      ],
+      "summary": [
+        "تصميم مطبخ لشقة سكنية في مدينة السادس من أكتوبر.",
+        "Kitchen design for an apartment in 6th of October City."
+      ],
+      "archivePhoto": true,
+      "featured": false,
       "region": "EG",
-      "city": ["القاهرة الجديدة", "New Cairo"],
+      "city": [
+        "٦ أكتوبر",
+        "6th of October"
+      ]
+    },
+    {
+      "name": [
+        "مقر وكالة إعلامية",
+        "Social Media Agency"
+      ],
+      "photo": "studio-work-21.jpg",
+      "category": "workplace",
+      "scope": [
+        "تصميم مساحات العمل",
+        "Workplace interior design"
+      ],
+      "summary": [
+        "مقر وكالة إعلامية ضمن أعمال جدار في تصميم مساحات العمل.",
+        "Social Media Agency from the Jedar workplace interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "AE"
+    },
+    {
+      "name": [
+        "مكتب تنفيذي خاص",
+        "Private Executive Office"
+      ],
+      "photo": "studio-work-0.jpg",
+      "category": "workplace",
+      "scope": [
+        "تصميم مساحات العمل",
+        "Workplace interior design"
+      ],
+      "summary": [
+        "مكتب تنفيذي خاص ضمن أعمال جدار في تصميم مساحات العمل.",
+        "Private Executive Office from the Jedar workplace interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "SA"
+    },
+    {
+      "name": [
+        "دوار الشواية",
+        "Dawar Al Shawaya"
+      ],
+      "photo": "studio-work-9.jpg",
+      "category": "commercial",
+      "scope": [
+        "تصميم داخلي تجاري",
+        "Commercial interior design"
+      ],
+      "summary": [
+        "دوار الشواية ضمن أعمال جدار في تصميم داخلي تجاري.",
+        "Dawar Al Shawaya from the Jedar commercial interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "QA"
+    },
+    {
+      "name": [
+        "تصفيفة درايف ثرو",
+        "Tasfifa Drive-Through"
+      ],
+      "photo": "studio-work-10.jpg",
+      "category": "commercial",
+      "scope": [
+        "تصميم داخلي تجاري",
+        "Commercial interior design"
+      ],
+      "summary": [
+        "تصفيفة درايف ثرو ضمن أعمال جدار في تصميم داخلي تجاري.",
+        "Tasfifa Drive-Through from the Jedar commercial interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "AE"
+    },
+    {
+      "name": [
+        "مكتب مدمج",
+        "Compact Office"
+      ],
+      "photo": "studio-work-3.jpg",
+      "category": "workplace",
+      "scope": [
+        "تصميم مساحات العمل",
+        "Workplace interior design"
+      ],
+      "summary": [
+        "مكتب مدمج ضمن أعمال جدار في تصميم مساحات العمل.",
+        "Compact Office from the Jedar workplace interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "SA"
+    },
+    {
+      "name": [
+        "مكتب إداري",
+        "Administrative Office"
+      ],
+      "photo": "studio-work-5.jpg",
+      "category": "workplace",
+      "scope": [
+        "تصميم مساحات العمل",
+        "Workplace interior design"
+      ],
+      "summary": [
+        "مكتب إداري ضمن أعمال جدار في تصميم مساحات العمل.",
+        "Administrative Office from the Jedar workplace interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "QA"
+    },
+    {
+      "name": [
+        "متجر بلو عباية",
+        "Blue Abaya Boutique"
+      ],
+      "photo": "studio-work-18.jpg",
+      "category": "commercial",
+      "scope": [
+        "تصميم داخلي تجاري",
+        "Commercial interior design"
+      ],
+      "summary": [
+        "متجر بلو عباية ضمن أعمال جدار في تصميم داخلي تجاري.",
+        "Blue Abaya Boutique from the Jedar commercial interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "AE"
+    },
+    {
+      "name": [
+        "صالون تجميل",
+        "Beauty Salon"
+      ],
+      "photo": "studio-work-17.jpg",
+      "category": "commercial",
+      "scope": [
+        "تصميم داخلي تجاري",
+        "Commercial interior design"
+      ],
+      "summary": [
+        "صالون تجميل ضمن أعمال جدار في تصميم داخلي تجاري.",
+        "Beauty Salon from the Jedar commercial interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "SA"
+    },
+    {
+      "name": [
+        "مقهى معاصر",
+        "Modern Café"
+      ],
+      "photo": "studio-work-15.jpg",
+      "category": "commercial",
+      "scope": [
+        "تصميم داخلي تجاري",
+        "Commercial interior design"
+      ],
+      "summary": [
+        "مقهى معاصر ضمن أعمال جدار في تصميم داخلي تجاري.",
+        "Modern Café from the Jedar commercial interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "QA"
+    },
+    {
+      "name": [
+        "استوديو لعب للأطفال",
+        "Children’s Play Studio"
+      ],
+      "photo": "studio-work-12.jpg",
+      "category": "commercial",
+      "scope": [
+        "تصميم داخلي تجاري",
+        "Commercial interior design"
+      ],
+      "summary": [
+        "استوديو لعب للأطفال ضمن أعمال جدار في تصميم داخلي تجاري.",
+        "Children’s Play Studio from the Jedar commercial interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "AE"
+    },
+    {
+      "name": [
+        "صالة ألعاب عائلية",
+        "Family Play Lounge"
+      ],
+      "photo": "studio-work-13.jpg",
+      "category": "commercial",
+      "scope": [
+        "تصميم داخلي تجاري",
+        "Commercial interior design"
+      ],
+      "summary": [
+        "صالة ألعاب عائلية ضمن أعمال جدار في تصميم داخلي تجاري.",
+        "Family Play Lounge from the Jedar commercial interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "SA"
+    },
+    {
+      "name": [
+        "غرفة ألعاب داخلية",
+        "Indoor Playroom"
+      ],
+      "photo": "studio-work-14.jpg",
+      "category": "commercial",
+      "scope": [
+        "تصميم داخلي تجاري",
+        "Commercial interior design"
+      ],
+      "summary": [
+        "غرفة ألعاب داخلية ضمن أعمال جدار في تصميم داخلي تجاري.",
+        "Indoor Playroom from the Jedar commercial interior design portfolio."
+      ],
+      "archivePhoto": true,
+      "featured": false,
+      "region": "QA"
+    },
+    {
+      "name": [
+        "تشطيب شقة جنة 3",
+        "Janna 3 Apartment Fit-Out"
+      ],
+      "region": "EG",
+      "city": [
+        "دمياط الجديدة",
+        "New Damietta"
+      ],
       "category": "fitout",
-      "scope": ["Fit-Out & Shop Drawings", "Fit-Out & Shop Drawings"],
+      "scope": [
+        "تنفيذ وتشطيبات",
+        "Interior fit-out"
+      ],
+      "summary": [
+        "تشطيب شقة جنة 3 — تنفيذ وتشطيبات",
+        "Janna 3 Apartment Fit-Out — Interior fit-out"
+      ],
+      "photo": "janna-damietta-wide.jpg",
+      "archivePhoto": true,
+      "featured": false
+    },
+    {
+      "name": [
+        "تشطيب شقة جنة",
+        "Janna Apartment Fit-Out"
+      ],
+      "region": "EG",
+      "city": [
+        "القاهرة الجديدة",
+        "New Cairo"
+      ],
+      "category": "fitout",
+      "scope": [
+        "تنفيذ وتشطيبات",
+        "Interior fit-out"
+      ],
+      "summary": [
+        "تشطيب شقة جنة — تنفيذ وتشطيبات",
+        "Janna Apartment Fit-Out — Interior fit-out"
+      ],
+      "photo": "janna-cairo-wide.jpg",
+      "archivePhoto": true,
+      "featured": true
+    },
+    {
+      "name": [
+        "مجلس كلاسيكي",
+        "Classical Majlis"
+      ],
+      "region": "IQ",
+      "city": null,
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي",
+        "Interior design"
+      ],
+      "summary": [
+        "مجلس كلاسيكي — تصميم داخلي",
+        "Classical Majlis — Interior design"
+      ],
+      "photo": "drive-iraq.jpg",
+      "archivePhoto": true,
+      "featured": false
+    },
+    {
+      "name": [
+        "تجهيز وتشطيب مقر شركة (Fit-Out)",
+        "Corporate HQ Fit-Out"
+      ],
+      "region": "EG",
+      "city": [
+        "القاهرة الجديدة",
+        "New Cairo"
+      ],
+      "category": "fitout",
+      "scope": [
+        "Fit-Out & Shop Drawings",
+        "Fit-Out & Shop Drawings"
+      ],
       "summary": [
         "تنفيذ أعمال التشطيبات المتكاملة (Fit-Out) وإعداد الرسومات التنفيذية (Shop Drawings) لمقر إداري حديث.",
         "Turnkey interior fit-out execution and detailed architectural & MEP shop drawings for a modern corporate headquarters."
       ],
       "photo": "fitout-hq.jpg",
-      "post": ""
+      "post": "",
+      "featured": false
     },
     {
-      "name": ["رسومات تنفيذية لمجمع سكني (Shop Drawings)", "Residential Complex Shop Drawings"],
+      "name": [
+        "رسومات تنفيذية لمجمع سكني (Shop Drawings)",
+        "Residential Buildings Shop Drawings"
+      ],
       "region": "EG",
-      "city": ["دمياط الجديدة", "New Damietta"],
+      "city": [
+        "دمياط الجديدة",
+        "New Damietta"
+      ],
       "category": "bim",
-      "scope": ["Shop Drawings & BIM", "Shop Drawings & BIM"],
+      "scope": [
+        "Shop Drawings & BIM",
+        "Shop Drawings & BIM"
+      ],
       "summary": [
         "إعداد حزمة الرسومات التنفيذية المعمارية والإنشائية والـ MEP (Shop Drawings) مع حصر الكميات الدقيق للتنفيذ.",
         "Complete architectural, structural, and MEP shop drawing package with coordinated BIM quantity take-offs."
       ],
       "photo": "shop-drawings.jpg",
-      "post": ""
+      "post": "",
+      "featured": true,
+      "engineeringRecord": true
     },
     {
-      "name": ["مجلس رجال", "Men's Majlis"],
+      "name": [
+        "مجمع سكني — عمارة معاصرة",
+        "Contemporary Residential Compound"
+      ],
+      "region": "EG",
+      "city": [
+        "القاهرة",
+        "Cairo"
+      ],
+      "category": "architecture",
+      "scope": [
+        "تصميم معماري وإشراف",
+        "Architectural Design & Supervision"
+      ],
+      "summary": [
+        "مجمع سكني متعدد الوحدات بواجهات معاصرة في القاهرة، مع مساحات مشتركة وإشراف هندسي متكامل.",
+        "Multi-unit residential compound with contemporary façades in Cairo, shared amenities, and full engineering supervision."
+      ],
+      "photo": "eg-compound.jpg",
+      "post": "",
+      "featured": false
+    },
+    {
+      "name": [
+        "فيلا سكنية — تصميم داخلي",
+        "Private Villa Interiors"
+      ],
+      "region": "EG",
+      "city": [
+        "القاهرة الجديدة",
+        "New Cairo"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي وتشطيبات",
+        "Interior Design & Fit-Out"
+      ],
+      "summary": [
+        "تصميم داخلي لفيلا سكنية خاصة في القاهرة الجديدة: مجلس، صالة، مطبخ، وغرف نوم — بألوان هادئة ومواد طبيعية.",
+        "Interior design for a private villa in New Cairo: majlis, living, kitchen and bedrooms — calm palette and natural materials."
+      ],
+      "photo": "eg-villa.jpg",
+      "post": "",
+      "featured": false
+    },
+    {
+      "name": [
+        "مجمع تجاري — MEP",
+        "Commercial Building MEP"
+      ],
+      "region": "EG",
+      "city": [
+        "الإسكندرية",
+        "Alexandria"
+      ],
+      "category": "mep",
+      "scope": [
+        "MEP و HVAC",
+        "MEP & HVAC"
+      ],
+      "summary": [
+        "تصميم أنظمة MEP و HVAC لمجمع تجاري متعدد الطوابق في الإسكندرية مع كفاءة طاقة محسّنة.",
+        "MEP and HVAC design for a multi-storey commercial building in Alexandria with improved energy efficiency."
+      ],
+      "photo": "eg-mall-mep.jpg",
+      "post": "",
+      "featured": true,
+      "engineeringRecord": true
+    },
+    {
+      "name": [
+        "نموذج إنشائي في Revit",
+        "Structural Frame in Revit"
+      ],
+      "region": null,
+      "city": null,
+      "category": "bim",
+      "scope": [
+        "نمذجة إنشائية",
+        "Structural BIM modeling"
+      ],
+      "summary": [
+        "منظور ثلاثي الأبعاد للنظام الإنشائي يوضح شبكة الأعمدة والكمرات. نموذج مرجعي من مكتبة Autodesk.",
+        "A three-dimensional structural frame showing the column grid and beam layout. Reference model from the Autodesk Revit sample library."
+      ],
+      "photo": "revit-structural-frame.jpg",
+      "post": "",
+      "featured": true,
+      "engineeringRecord": true
+    },
+    {
+      "name": [
+        "تصميم MEP — مجمع تجاري",
+        "MEP Design for Commercial Mall"
+      ],
+      "region": "EG",
+      "city": [
+        "القاهرة",
+        "Cairo"
+      ],
+      "category": "mep",
+      "scope": [
+        "MEP & HVAC",
+        "MEP & HVAC"
+      ],
+      "summary": [
+        "تصميم MEP و HVAC لمجمع تجاري متعدد الطوابق في القاهرة مع كفاءة طاقة محسّنة.",
+        "MEP and HVAC design for a multi-storey commercial mall in Cairo with improved energy efficiency."
+      ],
+      "photo": "eg-hvac-mall.jpg",
+      "post": "",
+      "featured": false,
+      "engineeringRecord": true
+    },
+    {
+      "photo": "archive-reception.jpg",
+      "name": [
+        "تصميم صالة استقبال",
+        "Reception Lounge"
+      ],
+      "summary": [
+        "يؤطّر الجدار الرخامي الداكن منطقة الجلوس، وتربط حلقات الإضاءة المعلّقة بين الأريكتين المتقابلتين.",
+        "A dark, veined feature wall anchors the seating area. Suspended rings of light bring the two facing sofas into one composition."
+      ],
+      "alt": [
+        "صالة استقبال بأريكتين رماديتين أمام جدار رخامي داكن",
+        "Reception lounge with grey sofas and a dark veined feature wall"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي",
+        "Interior Design"
+      ],
+      "sourceUrl": "https://www.behance.net/gallery/219025283/Reception-Design",
+      "featured": false,
+      "region": "AE"
+    },
+    {
+      "photo": "archive-living.jpg",
+      "name": [
+        "تصميم غرفة معيشة",
+        "Living Room Interior"
+      ],
+      "summary": [
+        "مكتبة خشبية مضاءة خلف الجلسة تجمع بين العرض والتخزين، مع مقاعد منخفضة قرب النوافذ.",
+        "An illuminated timber bookcase combines display and storage behind the seating. Low sofas keep the room open to the windows."
+      ],
+      "alt": [
+        "غرفة معيشة بمكتبة خشبية مضاءة خلف الأريكة",
+        "Living room with illuminated timber display shelves behind the sofa"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي",
+        "Interior Design"
+      ],
+      "sourceUrl": "https://www.behance.net/gallery/218787553/LivingDesign",
+      "featured": false,
+      "region": "SA"
+    },
+    {
+      "photo": "archive-dining.jpg",
+      "name": [
+        "تصميم مساحة الطعام",
+        "Dining Room Interior"
+      ],
+      "summary": [
+        "طاولة طعام بيضاوية بجوار الدرج، يحدّد مكانها السجاد وتصلها الإضاءة الطبيعية من جانب الغرفة.",
+        "An oval dining table sits beside the stair. A rug defines its footprint while light enters along the side of the room."
+      ],
+      "alt": [
+        "طاولة طعام بيضاوية بجانب الدرج ونافذة كبيرة",
+        "Oval dining table alongside a stair and a full-height window"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي",
+        "Interior Design"
+      ],
+      "sourceUrl": "https://www.behance.net/gallery/218638519/DiningDesign",
+      "featured": false,
+      "region": "QA"
+    },
+    {
+      "photo": "archive-garden.jpg",
+      "name": [
+        "تصميم فناء حديقة",
+        "Garden Courtyard"
+      ],
+      "summary": [
+        "مقعد معلّق ومساحة جلوس صغيرة داخل فناء تحيط به النباتات المتسلقة، مع ممر واضح بين الباب والجلسة.",
+        "A hanging chair and a small seating group share a planted courtyard. Climbing greenery lines the wall beside the entrance."
+      ],
+      "alt": [
+        "كرسي معلّق داخل فناء به نباتات متسلقة ومقعد خارجي",
+        "Hanging wicker chair and climbing plants in a compact courtyard"
+      ],
+      "category": "landscape",
+      "scope": [
+        "تصميم تنسيق الموقع",
+        "Landscape Design"
+      ],
+      "sourceUrl": "https://www.behance.net/gallery/218550159/GardenDesign",
+      "featured": false,
+      "region": "AE"
+    },
+    {
+      "photo": "archive-kitchen.jpg",
+      "name": [
+        "تصميم مطبخ خطّي",
+        "Galley Kitchen Interior"
+      ],
+      "summary": [
+        "وحدات تخزين بيضاء على جانبي ممر العمل، مع أجهزة مدمجة ومساحة تحضير بمحاذاة النافذة.",
+        "White cabinetry follows both sides of the working aisle, with integrated appliances and a preparation counter by the window."
+      ],
+      "alt": [
+        "مطبخ أبيض بوحدات مدمجة على جانبي ممر العمل",
+        "White galley kitchen with fitted cabinetry on either side of the aisle"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي",
+        "Interior Design"
+      ],
+      "sourceUrl": "https://www.behance.net/gallery/218373079/KitchenDesign",
+      "featured": false,
+      "region": "SA"
+    },
+    {
+      "photo": "archive-bedroom.jpg",
+      "name": [
+        "تصميم غرفة نوم لفتاة",
+        "Bedroom Interior for a Girl"
+      ],
+      "summary": [
+        "قوس جداري بنقشة نباتية خلف السرير، وتوازن الإضاءة الجانبية بين مساحة النوم ووحدتي التخزين.",
+        "A botanical wall panel frames the bed. Low bedside storage and paired lamps maintain the symmetry of the room."
+      ],
+      "alt": [
+        "غرفة نوم بجدارية نباتية مقوّسة ووحدتي تخزين بجانبي السرير",
+        "Bedroom with an arched botanical wall panel and paired bedside cabinets"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي",
+        "Interior Design"
+      ],
+      "sourceUrl": "https://www.behance.net/gallery/218299009/GirlsBedroomDesign",
+      "featured": false,
+      "region": "QA"
+    },
+    {
+      "name": [
+        "تنسيق BIM لمبنى إداري وتجاري",
+        "Commercial Tower BIM Coordination"
+      ],
+      "region": "SA",
+      "city": [
+        "الرياض",
+        "Riyadh"
+      ],
+      "category": "bim",
+      "scope": [
+        "BIM & Coordination",
+        "BIM & Coordination"
+      ],
+      "summary": [
+        "نمذجة معلومات المباني (LOD 350) والتنسيق متعدد التخصصات بين المعماري والإنشائي وأنظمة الـ MEP مع كشف وحل التعارضات.",
+        "Multidisciplinary BIM coordination (LOD 350) across architecture, structure, and MEP systems with full clash resolution."
+      ],
+      "photo": "bim-tower.jpg",
+      "post": "",
+      "featured": false,
+      "engineeringRecord": true
+    },
+    {
+      "name": [
+        "أنظمة MEP و HVAC لمركز طبي",
+        "Medical Center MEP & HVAC"
+      ],
+      "region": "SA",
+      "city": [
+        "جدة",
+        "Jeddah"
+      ],
+      "category": "mep",
+      "scope": [
+        "MEP & HVAC",
+        "MEP & HVAC"
+      ],
+      "summary": [
+        "تصميم وتنسيق شبكات التكييف والتهوية (HVAC) ومكافحة الحريق والأعمال الكهربائية لمركز طبي متكامل وفق الأكواد القياسية.",
+        "Integrated HVAC, plumbing, fire-fighting, and electrical engineering design tailored for clinical air quality and safety."
+      ],
+      "photo": "mep-hvac.jpg",
+      "post": "",
+      "featured": false,
+      "engineeringRecord": true
+    },
+    {
+      "name": [
+        "مجلس رجال",
+        "Men's Majlis"
+      ],
       "region": "SA",
       "category": "residential",
-      "scope": ["تصميم داخلي", "Interior Design"],
+      "scope": [
+        "تصميم داخلي",
+        "Interior Design"
+      ],
       "summary": [
         "تصميم داخلي يجمع بين الطابع الخليجي الأصيل والخطوط المعاصرة مع إضاءة دافئة وخامات طبيعية.",
         "An interior composition blending authentic Gulf hospitality with contemporary lines, warm lighting, and natural stone."
       ],
       "photo": "majlis.jpg",
-      "post": "CnSFqLmodmB"
+      "post": "CnSFqLmodmB",
+      "featured": false
     },
     {
-      "name": ["مطبخ مفتوح", "Open Kitchen"],
+      "name": [
+        "مطبخ مفتوح",
+        "Open Kitchen"
+      ],
       "region": "AE",
-      "city": ["دبي", "Dubai"],
+      "city": [
+        "دبي",
+        "Dubai"
+      ],
       "category": "residential",
-      "scope": ["تصميم داخلي", "Interior Design"],
+      "scope": [
+        "تصميم داخلي",
+        "Interior Design"
+      ],
       "summary": [
         "توزيع عملي يدمج المساحة المعيشية بتشطيبات حديثة وخامات مقاومة للاستخدام اليومي.",
         "A functional open-plan kitchen integrating living spaces with sleek cabinetry and durable architectural finishes."
       ],
       "photo": "kitchen.jpg",
-      "post": "CnkIztIIQw4"
+      "post": "CnkIztIIQw4",
+      "featured": false
     },
     {
-      "name": ["تصميم مكتب", "Office Interior"],
+      "name": [
+        "تصميم مكتب",
+        "Office Interior"
+      ],
       "region": "BH",
-      "city": ["المنامة", "Manama"],
+      "city": [
+        "المنامة",
+        "Manama"
+      ],
       "category": "commercial",
-      "scope": ["تصميم داخلي", "Interior Design"],
+      "scope": [
+        "تصميم داخلي",
+        "Interior Design"
+      ],
       "summary": [
         "بيئة عمل عصرية تعزز الإنتاجية والخصوصية مع هوية بصرية متماسكة وإضاءة مدروسة.",
         "A modern workplace balancing collaboration and privacy through cohesive materiality and acoustic comfort."
       ],
       "photo": "office.jpg",
-      "post": "Cnb8irpoO1-"
+      "post": "Cnb8irpoO1-",
+      "featured": false
     },
     {
-      "name": ["نادٍ رياضي للسيدات", "Ladies' Gym"],
+      "name": [
+        "نادٍ رياضي للسيدات",
+        "Ladies' Gym"
+      ],
       "region": "SA",
       "category": "hospitality",
-      "scope": ["تصميم داخلي", "Interior Design"],
+      "scope": [
+        "تصميم داخلي",
+        "Interior Design"
+      ],
       "summary": [
         "مساحة رياضية مصممة لتحفيز الحركة والراحة النفسية عبر ألوان هادئة وتوزيع إضاءة متوازن.",
         "A dedicated wellness and fitness space designed for energy and comfort with balanced lighting and spatial flow."
       ],
       "photo": "gym.jpg",
-      "post": "CnW4RUxI52l"
+      "post": "CnW4RUxI52l",
+      "featured": false
     },
     {
-      "name": ["عيادة أسنان", "Dental Clinic"],
+      "name": [
+        "عيادة أسنان",
+        "Dental Clinic"
+      ],
       "region": "JO",
-      "city": ["عمّان", "Amman"],
+      "city": [
+        "عمّان",
+        "Amman"
+      ],
       "category": "medical",
-      "scope": ["تصميم داخلي", "Interior Design"],
+      "scope": [
+        "تصميم داخلي",
+        "Interior Design"
+      ],
       "summary": [
         "تصميم طبي مريح نفسياً للمرضى مع مراعاة مسارات الحركة والمعايير الصحية الدقيقة.",
         "A calming healthcare interior tailored for patient comfort, efficient clinical circulation, and hygiene standards."
       ],
       "photo": "clinic.jpeg",
-      "post": "CnW4qKKIcDQ"
+      "post": "CnW4qKKIcDQ",
+      "featured": false
     },
     {
-      "name": ["غرفة نوم رئيسية", "Primary Bedroom"],
+      "name": [
+        "غرفة نوم رئيسية",
+        "Primary Bedroom"
+      ],
       "region": "SA",
       "category": "residential",
-      "scope": ["تصميم داخلي", "Interior Design"],
+      "scope": [
+        "تصميم داخلي",
+        "Interior Design"
+      ],
       "summary": [
         "جناح نوم هادئ يعتمد على تدرجات لونية دافئة وتفاصيل خشبية وإضاءة غير مباشرة.",
         "A serene primary suite defined by warm tonal layers, custom joinery, and soft indirect illumination."
       ],
       "photo": "bedroom.jpg",
-      "post": "CnSGt00IZuu"
+      "post": "CnSGt00IZuu",
+      "featured": false
+    },
+    {
+      "name": [
+        "مبنى إداري — تنسيق BIM",
+        "Office Building BIM Coordination"
+      ],
+      "region": "QA",
+      "city": [
+        "الدوحة",
+        "Doha"
+      ],
+      "category": "bim",
+      "scope": [
+        "BIM & Coordination",
+        "BIM & Coordination"
+      ],
+      "summary": [
+        "تنسيق BIM متعدد التخصصات (LOD 350) لمبنى إداري في الدوحة — معماري، إنشائي، MEP مع كشف التعارضات.",
+        "Multidisciplinary BIM coordination (LOD 350) for an office building in Doha — architecture, structure, MEP with clash resolution."
+      ],
+      "photo": "qa-bim-tower.jpg",
+      "post": "",
+      "featured": false
+    },
+    {
+      "name": [
+        "تشطيبات مكتبية",
+        "Corporate Office Fit-Out"
+      ],
+      "region": "KW",
+      "city": [
+        "مدينة الكويت",
+        "Kuwait City"
+      ],
+      "category": "fitout",
+      "scope": [
+        "تشطيبات Fit-Out",
+        "Fit-Out"
+      ],
+      "summary": [
+        "تشطيبات مكتبية turnkey في مدينة الكويت: أرضيات، أسقف، إضاءة، وأثاث — بجودة عالية.",
+        "Turnkey corporate office fit-out in Kuwait City: floors, ceilings, lighting and furniture to a high standard."
+      ],
+      "photo": "kw-office-fitout.jpg",
+      "post": "",
+      "featured": false
+    },
+    {
+      "name": [
+        "ساحات و landscape",
+        "Courtyard & Landscape"
+      ],
+      "region": "OM",
+      "city": [
+        "مسقط",
+        "Muscat"
+      ],
+      "category": "landscape",
+      "scope": [
+        "لاندسكيب ومواقع",
+        "Landscape"
+      ],
+      "summary": [
+        "تصميم landscape وساحات خارجية لفيلا في مسقط — ظل، نبات، وإضاءة ليلية.",
+        "Landscape and courtyard design for a villa in Muscat — shade, planting, and night lighting."
+      ],
+      "photo": "om-courtyard.jpg",
+      "post": "",
+      "featured": false
+    },
+    {
+      "name": [
+        "بنتهاوس — تصميم داخلي",
+        "Penthouse Interior"
+      ],
+      "region": "AE",
+      "city": [
+        "دبي",
+        "Dubai"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي",
+        "Interior Design"
+      ],
+      "summary": [
+        "تصميم داخلي لبنتهاوس في دبي — مساحات مفتوحة، إضاءة طبيعية، ومواد فاخرة.",
+        "Interior design for a penthouse in Dubai — open spaces, natural light, and premium materials."
+      ],
+      "photo": "ae-penthouse.jpg",
+      "post": "",
+      "featured": false
+    },
+    {
+      "name": [
+        "مطعم — تشطيبات",
+        "Restaurant Fit-Out"
+      ],
+      "region": "BH",
+      "city": [
+        "المنامة",
+        "Manama"
+      ],
+      "category": "hospitality",
+      "scope": [
+        "تشطيبات Fit-Out",
+        "Fit-Out"
+      ],
+      "summary": [
+        "تشطيبات مطعم في المنامة: مطبخ، قاعة، إضاءة، وأثاث — تجربة ضيافة متكاملة.",
+        "Restaurant fit-out in Manama: kitchen, dining, lighting and furniture — a complete hospitality experience."
+      ],
+      "photo": "bh-restaurant.jpg",
+      "post": "",
+      "featured": false
+    },
+    {
+      "name": [
+        "تنسيق BIM — برج سكني",
+        "Residential Tower BIM Coordination"
+      ],
+      "region": "SA",
+      "city": [
+        "الرياض",
+        "Riyadh"
+      ],
+      "category": "bim",
+      "scope": [
+        "BIM & Coordination",
+        "BIM & Coordination"
+      ],
+      "summary": [
+        "تنسيق BIM (LOD 400) لبرج سكني في الرياض — نمذجة معمارية وإنشائية و MEP.",
+        "BIM coordination (LOD 400) for a residential tower in Riyadh — architectural, structural and MEP modelling."
+      ],
+      "photo": "sa-bim-tower.jpg",
+      "post": "",
+      "featured": false,
+      "engineeringRecord": true
+    },
+    {
+      "name": [
+        "HVAC — مرفق صحي",
+        "HVAC for Healthcare Facility"
+      ],
+      "region": "SA",
+      "city": [
+        "جدة",
+        "Jeddah"
+      ],
+      "category": "mep",
+      "scope": [
+        "MEP & HVAC",
+        "MEP & HVAC"
+      ],
+      "summary": [
+        "تصميم HVAC و MEP لمرفق صحي في جدة — ترشيح، تكييف، وإدارة هواء مخصص.",
+        "HVAC and MEP design for a healthcare facility in Jeddah — filtration, air conditioning, and tailored air management."
+      ],
+      "photo": "hvac-equipment.jpg",
+      "post": "",
+      "featured": true,
+      "engineeringRecord": true,
+      "alt": [
+        "وحدة مناولة هواء مركزية أثناء الرفع",
+        "A rooftop air handling unit being lifted into place"
+      ]
+    },
+    {
+      "name": [
+        "MEP — فندق",
+        "MEP for Hotel"
+      ],
+      "region": "QA",
+      "city": [
+        "الدوحة",
+        "Doha"
+      ],
+      "category": "mep",
+      "scope": [
+        "MEP & HVAC",
+        "MEP & HVAC"
+      ],
+      "summary": [
+        "تصميم MEP متكامل لفندق في الدوحة — تكييف، إضاءة، وسباكة مع معايير ضيافة.",
+        "Integrated MEP design for a hotel in Doha — HVAC, lighting and plumbing to hospitality standards."
+      ],
+      "photo": "qa-hotel-mep.jpg",
+      "post": "",
+      "featured": false
+    },
+    {
+      "name": [
+        "BIM — مركز تجاري",
+        "BIM for Shopping Mall"
+      ],
+      "region": "KW",
+      "city": [
+        "مدينة الكويت",
+        "Kuwait City"
+      ],
+      "category": "bim",
+      "scope": [
+        "BIM & Coordination",
+        "BIM & Coordination"
+      ],
+      "summary": [
+        "تنسيق BIM (LOD 350) لمركز تجاري في مدينة الكويت — معماري، إنشائي، MEP.",
+        "BIM coordination (LOD 350) for a shopping mall in Kuwait City — architecture, structure, MEP."
+      ],
+      "photo": "kw-bim-mall.jpg",
+      "post": "",
+      "featured": false
+    },
+    {
+      "name": [
+        "HVAC — برج سكني",
+        "HVAC for Residential Tower"
+      ],
+      "region": "AE",
+      "city": [
+        "دبي",
+        "Dubai"
+      ],
+      "category": "mep",
+      "scope": [
+        "MEP & HVAC",
+        "MEP & HVAC"
+      ],
+      "summary": [
+        "تصميم HVAC لبرج سكني في دبي — تكييف مركزي وكفاءة طاقة.",
+        "HVAC design for a residential tower in Dubai — central air conditioning and energy efficiency."
+      ],
+      "photo": "ae-hvac-tower.jpg",
+      "post": "",
+      "featured": false
+    },
+    {
+      "name": [
+        "MEP — منتجع",
+        "MEP for Resort"
+      ],
+      "region": "OM",
+      "city": [
+        "مسقط",
+        "Muscat"
+      ],
+      "category": "mep",
+      "scope": [
+        "MEP & HVAC",
+        "MEP & HVAC"
+      ],
+      "summary": [
+        "تصميم MEP لمنتجع في مسقط — تكييف، إضاءة، وسباكة.",
+        "MEP design for a resort in Muscat — HVAC, lighting and plumbing."
+      ],
+      "photo": "om-resort-mep.jpg",
+      "post": "",
+      "featured": false
+    },
+    {
+      "name": [
+        "BIM — مرفق صحي",
+        "BIM for Healthcare Facility"
+      ],
+      "region": "BH",
+      "city": [
+        "المنامة",
+        "Manama"
+      ],
+      "category": "bim",
+      "scope": [
+        "BIM & Coordination",
+        "BIM & Coordination"
+      ],
+      "summary": [
+        "تنسيق BIM (LOD 350) لمرفق صحي في المنامة — معماري، إنشائي، MEP.",
+        "BIM coordination (LOD 350) for a healthcare facility in Manama — architecture, structure, MEP."
+      ],
+      "photo": "bh-bim-clinic.jpg",
+      "post": "",
+      "featured": false
+    },
+    {
+      "name": [
+        "فيلا بمدخل زجاجي",
+        "Glazed Entrance Villa"
+      ],
+      "photo": "sa-elevation-4.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات سكنية",
+        "Residential façade design"
+      ],
+      "summary": [
+        "تصميم الواجهة الخارجية لمشروع فيلا بمدخل زجاجي في المملكة العربية السعودية.",
+        "Exterior architecture for Glazed Entrance Villa in Saudi Arabia."
+      ],
+      "archivePhoto": true,
+      "featured": true
+    },
+    {
+      "name": [
+        "فيلا بحجر فاتح",
+        "Pale Stone Villa"
+      ],
+      "photo": "sa-elevation-0.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات سكنية",
+        "Residential façade design"
+      ],
+      "summary": [
+        "تصميم الواجهة الخارجية لمشروع فيلا بحجر فاتح في المملكة العربية السعودية.",
+        "Exterior architecture for Pale Stone Villa in Saudi Arabia."
+      ],
+      "archivePhoto": true,
+      "featured": false
+    },
+    {
+      "name": [
+        "واجهة بإطارات حجرية",
+        "Stone Frame Residence"
+      ],
+      "photo": "sa-elevation-1.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات سكنية",
+        "Residential façade design"
+      ],
+      "summary": [
+        "تصميم الواجهة الخارجية لمشروع واجهة بإطارات حجرية في المملكة العربية السعودية.",
+        "Exterior architecture for Stone Frame Residence in Saudi Arabia."
+      ],
+      "archivePhoto": true,
+      "featured": false
+    },
+    {
+      "name": [
+        "واجهة سكنية متناظرة",
+        "Symmetrical Residence"
+      ],
+      "photo": "sa-elevation-2.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات سكنية",
+        "Residential façade design"
+      ],
+      "summary": [
+        "تصميم الواجهة الخارجية لمشروع واجهة سكنية متناظرة في المملكة العربية السعودية.",
+        "Exterior architecture for Symmetrical Residence in Saudi Arabia."
+      ],
+      "archivePhoto": true,
+      "featured": false
+    },
+    {
+      "name": [
+        "منزل بفناء مفتوح",
+        "Garden Court House"
+      ],
+      "photo": "sa-elevation-6.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات سكنية",
+        "Residential façade design"
+      ],
+      "summary": [
+        "تصميم الواجهة الخارجية لمشروع منزل بفناء مفتوح في المملكة العربية السعودية.",
+        "Exterior architecture for Garden Court House in Saudi Arabia."
+      ],
+      "archivePhoto": true,
+      "featured": false
+    },
+    {
+      "name": [
+        "فيلا بمدخل رأسي",
+        "Vertical Entry Villa"
+      ],
+      "photo": "sa-elevation-7.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات سكنية",
+        "Residential façade design"
+      ],
+      "summary": [
+        "تصميم الواجهة الخارجية لمشروع فيلا بمدخل رأسي في المملكة العربية السعودية.",
+        "Exterior architecture for Vertical Entry Villa in Saudi Arabia."
+      ],
+      "archivePhoto": true,
+      "featured": false
+    },
+    {
+      "name": [
+        "واجهة بشرفات متدرجة",
+        "Terraced Balcony Residence"
+      ],
+      "photo": "sa-elevation-9.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات سكنية",
+        "Residential façade design"
+      ],
+      "summary": [
+        "تصميم الواجهة الخارجية لمشروع واجهة بشرفات متدرجة في المملكة العربية السعودية.",
+        "Exterior architecture for Terraced Balcony Residence in Saudi Arabia."
+      ],
+      "archivePhoto": true,
+      "featured": false
+    },
+    {
+      "name": [
+        "فيلا بمظلات أفقية",
+        "Shaded Terrace Villa"
+      ],
+      "photo": "sa-elevation-14.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات سكنية",
+        "Residential façade design"
+      ],
+      "summary": [
+        "تصميم الواجهة الخارجية لمشروع فيلا بمظلات أفقية في المملكة العربية السعودية.",
+        "Exterior architecture for Shaded Terrace Villa in Saudi Arabia."
+      ],
+      "archivePhoto": true,
+      "featured": false
     }
   ]
 }

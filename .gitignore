@@ -5,3 +5,7 @@ skills-lock.json
 
 .env.local
 .env.*.local
+.vercel
+.env*
+
+google-sheets/.deploy/

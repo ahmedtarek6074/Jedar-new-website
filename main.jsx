@@ -284,10 +284,12 @@ function ServiceDirectory({ar, detailed = false, onSelect}) {
 function ServiceModal({service, ar, onClose}) {
   const dialog = useRef(null);
   const [files, setFiles] = useState([]);
+  const [savedWhatsApp, setSavedWhatsApp] = useState(null);
   const i = ar ? 0 : 1;
 
   useEffect(() => {
     if (service && dialog.current && !dialog.current.open) {
+      setSavedWhatsApp(null);
       setFiles([]);
       dialog.current.showModal();
       dialog.current.scrollTop = 0;
@@ -320,7 +322,7 @@ function ServiceModal({service, ar, onClose}) {
     const url=event.nativeEvent.submitter?.value === 'email'
       ? `mailto:${company.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`
       : `https://wa.me/${office.waNumber}?text=${encodeURIComponent(text)}`;
-    recordThenOpen(event.currentTarget,'client',text,url,ar);
+    recordThenOpen(event.currentTarget,'client',text,url,ar,setSavedWhatsApp);
   }
 
   return (
@@ -336,7 +338,7 @@ function ServiceModal({service, ar, onClose}) {
             <FiX aria-hidden="true" />
           </button>
         </div>
-        <form className="modal-form enquiry-form" onSubmit={sendInquiry}>
+        <form className="modal-form enquiry-form" onChange={() => setSavedWhatsApp(null)} onSubmit={sendInquiry}>
             <small>{ar ? 'يُحفظ طلبك لدى جدار قبل فتح تطبيق التواصل.' : 'Your request is recorded by Jedar before your email or WhatsApp opens.'}</small>
           {service.deliverables?.length > 0 && (
             <details className="enquiry-disclosure">
@@ -392,7 +394,11 @@ function ServiceModal({service, ar, onClose}) {
             <button type="submit" value="whatsapp" className="btn-primary"><FaWhatsapp aria-hidden="true" />{ar ? 'متابعة عبر واتساب' : 'Continue in WhatsApp'}</button>
             <button type="submit" value="email" className="btn-outline"><FiMail aria-hidden="true" />{ar ? 'متابعة عبر البريد' : 'Continue by email'}</button>
           </div>
-        </form>
+          {savedWhatsApp && <p role="status">
+              {ar ? 'تم تسجيل طلبك. ' : 'Your request has been saved. '}
+              <a className="btn-primary" href={savedWhatsApp}>{ar ? 'افتح واتساب' : 'Open WhatsApp'}</a>
+            </p>}
+          </form>
       </div>
     </dialog>
   );
@@ -912,6 +918,7 @@ function CareersPage({ar, t, onNavigate, onSelectRole}) {
 }
 
 function ContactPage({ar, t}) {
+  const [savedWhatsApp, setSavedWhatsApp] = useState(null);
   const i = ar ? 0 : 1;
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
@@ -926,7 +933,7 @@ function ContactPage({ar, t}) {
     const text = ar
       ? `مرحباً جدار (${selectedOffice.name[0]})،\nالاسم: ${name}\nالهاتف: ${phone}\nالخدمة: ${srv}\nتفاصيل المشروع: ${notes}`
       : `Hello Jedar (${selectedOffice.name[1]}),\nName: ${name}\nPhone: ${phone}\nService: ${srv}\nProject details: ${notes}`;
-    recordThenOpen(e.currentTarget,'client',text,`https://wa.me/${selectedOffice.waNumber}?text=${encodeURIComponent(text)}`,ar);
+    recordThenOpen(e.currentTarget,'client',text,`https://wa.me/${selectedOffice.waNumber}?text=${encodeURIComponent(text)}`,ar,setSavedWhatsApp);
   };
 
   return (
@@ -966,7 +973,7 @@ function ContactPage({ar, t}) {
             </div>
           </div>
 
-          <form className="contact-form" onSubmit={handleSubmit}>
+          <form className="contact-form" onChange={() => setSavedWhatsApp(null)} onSubmit={handleSubmit}>
             <small>{ar ? 'يُحفظ طلبك لدى جدار قبل فتح تطبيق التواصل.' : 'Your request is recorded by Jedar before your email or WhatsApp opens.'}</small>
             <h3>{ar ? 'طلب استشارة سريعة عبر واتساب' : 'Quick WhatsApp Consultation'}</h3>
             <label>
@@ -1021,6 +1028,10 @@ function ContactPage({ar, t}) {
               <FiSend aria-hidden="true" />
               {ar ? 'إرسال عبر واتساب' : 'Send via WhatsApp'}
             </button>
+            {savedWhatsApp && <p role="status">
+              {ar ? 'تم تسجيل طلبك. ' : 'Your request has been saved. '}
+              <a className="btn-primary" href={savedWhatsApp}>{ar ? 'افتح واتساب' : 'Open WhatsApp'}</a>
+            </p>}
           </form>
         </div>
       </section>

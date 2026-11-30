@@ -1,5 +1,5 @@
 const attempts=new WeakMap();
-export async function recordThenOpen(form,type,text,destination,ar) {
+export async function recordThenOpen(form,type,text,destination,ar,onWhatsAppSaved) {
   const previous=attempts.get(form);
   if(previous?.pending)return;
   const id=previous?.text===text ? previous.id : crypto.randomUUID();
@@ -9,7 +9,11 @@ export async function recordThenOpen(form,type,text,destination,ar) {
   try{
     const response=await fetch('/api/requests',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,type,text}),signal:AbortSignal.timeout(12000)});
     if(!response.ok || (await response.json()).id!==id)throw Error();
-    window.location.assign(destination);
+    if (onWhatsAppSaved && destination.startsWith('https://wa.me/')) {
+      onWhatsAppSaved(destination);
+    } else {
+      window.location.assign(destination);
+    }
   }catch{
     window.alert(ar?'لم تؤكد Google Sheets تسجيل الطلب. بياناتك ما زالت في النموذج. يمكنك إعادة المحاولة.':'Google Sheets did not confirm your request. Your details are still here. Please retry.');
   }finally{

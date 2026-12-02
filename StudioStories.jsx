@@ -46,7 +46,7 @@ export function AboutPage({ar, onNavigate}) {
             <figure className="leader-photo"><img src={ahmedTarek} alt={ar ? 'أحمد طارق المشد، شريك مؤسس ورئيس تنفيذي' : 'Ahmed Tarek Elmashad, Co-founder & CEO'} loading="lazy" /></figure>
             <div className="leader-copy">
               <span className="leader-role">{ar ? 'شريك مؤسس ورئيس تنفيذي' : 'Co-founder & CEO'}</span>
-              <h3>{ar ? 'مهندس مدني أحمد طارق المشد' : 'Eng. Ahmed Tarek Elmashad'}</h3>
+              <h3>{ar ? 'م. أحمد طارق المشد' : 'Eng. Ahmed Tarek Elmashad'}</h3>
               <p>{ar ? 'يقود التصميم والهندسة وعلاقات العملاء من الفكرة الأولى حتى قرار التنفيذ.' : 'Leads design, engineering and client relationships from the first concept to the build decision.'}</p>
             </div>
           </article>
@@ -54,16 +54,16 @@ export function AboutPage({ar, onNavigate}) {
             <figure className="leader-photo"><img src={ahmedAdel} alt={ar ? 'أحمد عادل المرسي، شريك مؤسس ومدير تنفيذ المواقع والتشطيبات' : 'Ahmed Adel Elmorsy, Co-founder & Director of Site Execution and Fit-Out'} loading="lazy" /></figure>
             <div className="leader-copy">
               <span className="leader-role">{ar ? 'شريك مؤسس ومدير تنفيذ المواقع والتشطيبات' : 'Co-founder & Director of Site Execution and Fit-Out'}</span>
-              <h3>{ar ? 'مهندس مدني أحمد عادل المرسي' : 'Eng. Ahmed Adel Elmorsy'}</h3>
+              <h3>{ar ? 'م. أحمد عادل المرسي' : 'Eng. Ahmed Adel Elmorsy'}</h3>
               <p>{ar ? 'يشرف على فرق الموقع والتنفيذ والتشطيبات ويسلّم المشروع بمعايير جدار.' : 'Leads site teams, execution and fit-out, and hands over every project to Jedar’s standards.'}</p>
             </div>
           </article>
         </div>
         <div className="leadership-stats">
-          <div><strong><AnimatedNumber value="+120" /></strong><span>{ar ? 'مهندس مدني' : 'Eng.'}</span></div>
+          <div><strong><AnimatedNumber value="+65" /></strong><span>{ar ? 'مهندسون' : 'Engineers'}</span></div>
           <div><strong><AnimatedNumber value="+230" /></strong><span>{ar ? 'المشاريع' : 'Projects'}</span></div>
           <div><strong><AnimatedNumber value="+25" /></strong><span>{ar ? 'المشاركين' : 'Participants'}</span></div>
-          <div><strong><AnimatedNumber value="+65" /></strong><span>{ar ? 'العملاء' : 'Clients'}</span></div>
+          <div><strong><AnimatedNumber value="+100" /></strong><span>{ar ? 'العملاء' : 'Clients'}</span></div>
         </div>
         <p className="team-size">{ar ? 'فريق متعدد التخصصات: معماريون، مهندسون إنشائيون، MEP، BIM، ومشرفو تنفيذ.' : 'A multidisciplinary team of architects, structural and MEP engineers, BIM specialists and site supervisors.'}</p>
       </section>

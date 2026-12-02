@@ -1879,8 +1879,8 @@ img, picture, svg, video, canvas { max-width: 100%; height: auto; }
   .leadership-grid { grid-template-columns: 1fr !important; gap: 12px !important; max-width: 100% !important; }
   .leader-copy { padding: 12px 14px 16px !important; }
   .leadership-stats { grid-template-columns: repeat(2, 1fr) !important; gap: 8px !important; }
-  .leadership-stats strong { font-size: 18px !important; }
-  .leadership-stats span { font-size: 11px !important; }
+  .leadership-stats strong { font-size: 20px !important; }
+  .leadership-stats span { font-size: 11.5px !important; }
   /* partners smaller */
   .partner-marks { grid-template-columns: repeat(2, 1fr) !important; gap: 8px !important; }
   .partner-marks li { padding: 8px 6px !important; }

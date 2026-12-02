@@ -171,8 +171,8 @@
         "Architecture & landscape"
       ],
       "summary": [
-        "نصمم المبنى ومحيطه معًا، من المساقط والواجهات إلى الحدائق والممرات والإضاءة الخارجية وشبكات الري.",
-        "Building plans and façades developed alongside gardens, paths, outdoor lighting and irrigation."
+        "نصمم المبنى وننسّق الموقع واللاندسكيب حتى المخططات التنفيذية.",
+        "We design the building and coordinate the site and landscape through to construction drawings."
       ],
       "deliverables": [
         [
@@ -209,8 +209,8 @@
         "Interior design"
       ],
       "summary": [
-        "تصميم الفراغات الداخلية والمجالس والمكاتب والعيادات مع اختيار الخامات والإضاءة والمناظير ثلاثية الأبعاد.",
-        "Bespoke interior environments for residences, majlis rooms, offices, and clinics with 3D visualization."
+        "نوزّع الفراغات ونختار الخامات والإضاءة، ونعرض النتيجة بمناظر 3D ولوحات تنفيذ.",
+        "We plan the layout, choose materials and lighting, then show the result in 3D views and execution boards."
       ],
       "deliverables": [
         [
@@ -235,8 +235,8 @@
         "Structural engineering & construction"
       ],
       "summary": [
-        "نصمم الأساسات والهياكل وننفذ أعمال الحفر والخرسانة والمباني وفق المخططات الإنشائية.",
-        "Structural design and calculations, foundation and frame detailing, and on-site delivery of concrete and masonry works."
+        "تصميم وتنفيذ الأساسات والهياكل الخرسانية مع إدارة الموقع والجدول الزمني.",
+        "Structural design and delivery of foundations and concrete frames, with site management and scheduling."
       ],
       "deliverables": [
         [
@@ -273,8 +273,8 @@
         "MEP engineering"
       ],
       "summary": [
-        "ننسّق أنظمة التكييف والتهوية والسباكة ومكافحة الحريق مع تصميم القوى الكهربائية والإنارة والتيار الخفيف.",
-        "Coordinated mechanical, electrical and plumbing design covering HVAC, water, fire protection, power, lighting and low-current systems."
+        "تصميم متكامل للتكييف والكهرباء والسباكة ومكافحة الحريق في لوحات منسقة.",
+        "Integrated HVAC, electrical, plumbing and fire-fighting design in coordinated drawings."
       ],
       "deliverables": [
         [
@@ -311,8 +311,8 @@
         "BIM & multidisciplinary coordination"
       ],
       "summary": [
-        "بناء نماذج BIM متكاملة وكشف التعارضات (Clash Detection) والتنسيق بين المعماري والإنشائي والـ MEP وإخراج الـ Shop Drawings.",
-        "Integrated BIM authoring, clash detection, multidisciplinary coordination across trades, and constructible shop drawings."
+        "نموذج واحد يجمع المعماري والإنشائي والـ MEP، فنكتشف التعارضات قبل التنفيذ.",
+        "One model brings architecture, structure and MEP together, so clashes are found before construction."
       ],
       "deliverables": [
         [
@@ -337,8 +337,8 @@
         "Finishing & fit-out"
       ],
       "summary": [
-        "تنفيذ التشطيبات المتكاملة والواجهات والتجهيزات الداخلية (Fit-Out) بأعلى معايير الجودة والالتزام بالخامات.",
-        "Turnkey architectural finishing, façades, and high-end interior fit-out delivered with strict quality control."
+        "تنفيذ تشطيبات متكاملة على المفتاح بخامات معتمدة وجودة منضبطة.",
+        "Turnkey finishing and fit-out with approved materials and controlled quality."
       ],
       "deliverables": [
         [
@@ -363,8 +363,8 @@
         "Site supervision"
       ],
       "summary": [
-        "متابعة ميدانية مستمرة للأعمال، فحص الجودة، ضبط الكميات، والالتزام بالجدول الزمني.",
-        "Continuous on-site engineering supervision covering quality assurance, quantities, and project timelines."
+        "متابعة ميدانية للجودة والكميات والجدول الزمني مع تقارير دورية.",
+        "On-site quality, quantity and schedule follow-up with regular reports."
       ],
       "deliverables": [
         [
@@ -389,8 +389,8 @@
         "Engineering consultancy"
       ],
       "summary": [
-        "مراجعة التصميمات، الهندسة القيمية (Value Engineering)، والدعم الفني لاتخاذ القرار في كل مراحل المشروع.",
-        "Technical reviews, value engineering, and advisory support across every phase of the project lifecycle."
+        "مراجعة التصميمات والهندسة القيمية ودعم القرار الفني طوال المشروع.",
+        "Design reviews, value engineering and technical decision support throughout the project."
       ],
       "deliverables": [
         [
@@ -415,8 +415,8 @@
         "Furniture manufacturing"
       ],
       "summary": [
-        "نصنع في دمياط أثاثًا على مقاس مساحتك.",
-        "Custom furniture made in Damietta for your space."
+        "أثاث مخصص يُصنع في دمياط على مقاس مساحتك.",
+        "Custom furniture made in Damietta to fit your space."
       ],
       "deliverables": [
         [
@@ -1079,8 +1079,8 @@
   "projects": [
     {
       "name": [
-        "شقة جنة 3 — دمياط الجديدة",
-        "Janna 3 Residence — New Damietta"
+        "شقة جنة 3 | تشطيب داخلي، دمياط الجديدة",
+        "Janna 3 Residence | Interior Fit-Out, New Damietta"
       ],
       "photo": "janna3-after-living.jpg",
       "region": "EG",
@@ -1108,14 +1108,14 @@
         "Completed Janna 3 living room with green armchairs and warm lighting"
       ],
       "typeLabel": [
-        "شقة عصرية",
-        "Modern apartment"
+        "شقة جنة 3",
+        "Janna 3 Residence"
       ]
     },
     {
       "name": [
-        "شقة جنة — القاهرة الجديدة",
-        "Janna Residence — New Cairo"
+        "شقة جنة | تشطيب داخلي، القاهرة الجديدة",
+        "Janna Residence | Interior Fit-Out, New Cairo"
       ],
       "photo": "janna-cairo-living.jpg",
       "region": "EG",
@@ -1143,14 +1143,14 @@
         "Completed Janna New Cairo living room"
       ],
       "typeLabel": [
-        "شقة عصرية",
-        "Modern apartment"
+        "شقة جنة",
+        "Janna Residence"
       ]
     },
     {
       "name": [
-        "مطبخ 6 أكتوبر",
-        "6th of October Kitchen"
+        "مطبخ أكتوبر | مطبخ مودرن، 6 أكتوبر",
+        "October Kitchen | Modern Kitchen, 6th of October"
       ],
       "photo": "october-kitchen.jpg",
       "region": "EG",
@@ -1173,14 +1173,14 @@
         "Dark kitchen with timber units and marble worktops"
       ],
       "typeLabel": [
-        "مطبخ 6 أكتوبر",
-        "6th of October Kitchen"
+        "مطبخ أكتوبر",
+        "October Kitchen"
       ]
     },
     {
       "name": [
-        "شقة المنصورة القديمة",
-        "Old Mansoura Apartment"
+        "شقة المنصورة | تجديد داخلي، المنصورة",
+        "Mansoura Apartment | Interior Renovation, Mansoura"
       ],
       "photo": "mansoura-apartment.jpg",
       "region": "EG",
@@ -1203,14 +1203,14 @@
         "Bedroom after the Mansoura apartment renovation"
       ],
       "typeLabel": [
-        "شقة عصرية",
-        "Modern apartment"
+        "شقة المنصورة",
+        "Mansoura Apartment"
       ]
     },
     {
       "name": [
-        "عيادة د. محمد الجبالي",
-        "Dr. ElGabaly Clinic"
+        "عيادة الجبالي | تصميم داخلي طبي، دمياط الجديدة",
+        "ElGabaly Clinic | Healthcare Interior, New Damietta"
       ],
       "photo": "gabaly-clinic.jpg",
       "region": "EG",
@@ -1234,14 +1234,14 @@
         "Waiting area at Dr. ElGabaly Clinic"
       ],
       "typeLabel": [
-        "عيادة",
-        "Clinic"
+        "عيادة الجبالي",
+        "ElGabaly Clinic"
       ]
     },
     {
       "name": [
-        "فيلا بيت الوطن",
-        "Beit ElWatan Villa"
+        "فيلا بيت الوطن | عمارة وواجهات، دمياط الجديدة",
+        "Beit ElWatan Villa | Architecture & Facade, New Damietta"
       ],
       "photo": "beit-elwatan.jpg",
       "region": "EG",
@@ -1273,14 +1273,14 @@
         "Completed Beit ElWatan villa facade"
       ],
       "typeLabel": [
-        "مودرن فيلا",
-        "Modern villa"
+        "فيلا بيت الوطن",
+        "Beit ElWatan Villa"
       ]
     },
     {
       "name": [
-        "مقر شركة — القاهرة الجديدة",
-        "Corporate HQ — New Cairo"
+        "مقر شركة | تصميم داخلي إداري، القاهرة الجديدة",
+        "Corporate HQ | Workplace Interior, New Cairo"
       ],
       "photo": "hq-workspace.jpg",
       "region": "EG",
@@ -1304,14 +1304,14 @@
         "Private office at a New Cairo corporate headquarters"
       ],
       "typeLabel": [
-        "مقر شركة — القاهرة الجديدة",
-        "Corporate HQ — New Cairo"
+        "مقر شركة",
+        "Corporate HQ"
       ]
     },
     {
       "name": [
-        "شقة ماجدي",
-        "Magdy Apartment"
+        "شقة ماجدي | تصميم داخلي سكني، القاهرة",
+        "Magdy Apartment | Residential Interior, Cairo"
       ],
       "photo": "magdy-apartment.jpg",
       "region": "EG",
@@ -1334,14 +1334,14 @@
         "Timber living room with an integrated television wall"
       ],
       "typeLabel": [
-        "شقة عصرية",
-        "Modern apartment"
+        "شقة ماجدي",
+        "Magdy Apartment"
       ]
     },
     {
       "name": [
-        "شقة م. زهراء",
-        "Eng. Zahraa Apartment"
+        "شقة زهراء | تصميم داخلي سكني، القاهرة",
+        "Zahraa Apartment | Residential Interior, Cairo"
       ],
       "photo": "zahraa-apartment.jpg",
       "region": "EG",
@@ -1364,14 +1364,14 @@
         "Outdoor terrace with seating and soft lighting"
       ],
       "typeLabel": [
-        "شقة عصرية",
-        "Modern apartment"
+        "شقة زهراء",
+        "Zahraa Apartment"
       ]
     },
     {
       "name": [
-        "جنة 3 — تصميم وتفاصيل تنفيذية",
-        "Janna 3 — Design & Shop Drawings"
+        "تصميمات جنة 3 | توثيق BIM، دمياط الجديدة",
+        "Janna 3 Interiors | BIM Documentation, New Damietta"
       ],
       "photo": "shop-drawings.jpg",
       "region": "EG",
@@ -1398,14 +1398,15 @@
         "Shop drawings and joinery details for Janna 3"
       ],
       "typeLabel": [
-        "تصميم وتفاصيل تنفيذية",
-        "Interior design & shop drawings"
-      ]
+        "تصميمات جنة 3",
+        "Janna 3 Interiors"
+      ],
+      "sourceUrl": "https://www.behance.net/gallery/254290719/Documentacion-BIM-MEP"
     },
     {
       "name": [
-        "فيلا سماح",
-        "Samah Villa"
+        "فيلا سماح | سكن مودرن، السعودية",
+        "Samah Villa | Modern Residence, Saudi Arabia"
       ],
       "photo": "villa-samah.jpg",
       "region": "SA",
@@ -1424,14 +1425,14 @@
         "Neo-classic living room at Samah Villa"
       ],
       "typeLabel": [
-        "مودرن فيلا",
-        "Modern villa"
+        "فيلا سماح",
+        "Samah Villa"
       ]
     },
     {
       "name": [
-        "فيلا سلام",
-        "Salam Villa"
+        "فيلا سلام | سكن مودرن، السعودية",
+        "Salam Villa | Modern Residence, Saudi Arabia"
       ],
       "photo": "villa-salam.jpg",
       "region": "SA",
@@ -1450,14 +1451,14 @@
         "Men’s majlis at Salam Villa"
       ],
       "typeLabel": [
-        "مودرن فيلا",
-        "Modern villa"
+        "فيلا سلام",
+        "Salam Villa"
       ]
     },
     {
       "name": [
-        "فيلا غالية",
-        "Ghalia Villa"
+        "فيلا غالية | سكن مودرن، السعودية",
+        "Ghalia Villa | Modern Residence, Saudi Arabia"
       ],
       "photo": "villa-ghalia.jpg",
       "region": "SA",
@@ -1477,14 +1478,14 @@
         "Living room at Ghalia Villa with sculptural lighting"
       ],
       "typeLabel": [
-        "مودرن فيلا",
-        "Modern villa"
+        "فيلا غالية",
+        "Ghalia Villa"
       ]
     },
     {
       "name": [
-        "فيلا ابتسام",
-        "Ebtisam Villa"
+        "فيلا ابتسام | سكن مودرن، السعودية",
+        "Ebtisam Villa | Modern Residence, Saudi Arabia"
       ],
       "photo": "villa-ebtisam.jpg",
       "region": "SA",
@@ -1508,14 +1509,14 @@
         "Light-toned kitchen at Ebtisam Villa"
       ],
       "typeLabel": [
-        "مودرن فيلا",
-        "Modern villa"
+        "فيلا ابتسام",
+        "Ebtisam Villa"
       ]
     },
     {
       "name": [
-        "صالة فراس",
-        "Firas Hall"
+        "صالة فراس | مجلس واستقبال، السعودية",
+        "Firas Hall | Majlis & Reception, Saudi Arabia"
       ],
       "photo": "firas-hall.jpg",
       "region": "SA",
@@ -1540,8 +1541,8 @@
     },
     {
       "name": [
-        "فيلا رغد",
-        "Raghad Villa"
+        "فيلا رغد | سكن مودرن، السعودية",
+        "Raghad Villa | Modern Residence, Saudi Arabia"
       ],
       "photo": "raghad-villa.jpg",
       "region": "SA",
@@ -1560,14 +1561,14 @@
         "Raghad Villa living room opening to the garden"
       ],
       "typeLabel": [
-        "مودرن فيلا",
-        "Modern villa"
+        "فيلا رغد",
+        "Raghad Villa"
       ]
     },
     {
       "name": [
-        "فيلا رهف",
-        "Rahaf Villa"
+        "فيلا رهف | سكن مودرن، السعودية",
+        "Rahaf Villa | Modern Residence, Saudi Arabia"
       ],
       "photo": "rahaf-villa.jpg",
       "region": "SA",
@@ -1586,14 +1587,14 @@
         "Reception room at Rahaf Villa"
       ],
       "typeLabel": [
-        "مودرن فيلا",
-        "Modern villa"
+        "فيلا رهف",
+        "Rahaf Villa"
       ]
     },
     {
       "name": [
-        "مجلس WSN",
-        "WSN Majlis"
+        "مجلس WSN | تصميم داخلي مخصص، السعودية",
+        "WSN Majlis | Bespoke Interior, Saudi Arabia"
       ],
       "photo": "wsn-majlis.jpg",
       "region": "SA",
@@ -1618,8 +1619,8 @@
     },
     {
       "name": [
-        "مدخل مشاري",
-        "Moshari Entrance"
+        "مدخل مشاري | تفاصيل داخلية، السعودية",
+        "Moshari Entrance | Interior Detail, Saudi Arabia"
       ],
       "photo": "moshari-entrance.jpg",
       "region": "SA",
@@ -1644,8 +1645,8 @@
     },
     {
       "name": [
-        "واجهة فيلا رهف",
-        "Rahaf Villa Facade"
+        "فيلا رهف | دراسة واجهات، السعودية",
+        "Rahaf Villa | Facade Study, Saudi Arabia"
       ],
       "photo": "facade-rahaf.jpg",
       "region": "SA",
@@ -1664,14 +1665,14 @@
         "Stone facade of Rahaf Villa"
       ],
       "typeLabel": [
-        "مودرن فيلا",
-        "Modern villa"
+        "فيلا رهف",
+        "Rahaf Villa"
       ]
     },
     {
       "name": [
-        "واجهة فيلا ريم",
-        "Reem Villa Facade"
+        "فيلا ريم | دراسة واجهات، السعودية",
+        "Reem Villa | Facade Study, Saudi Arabia"
       ],
       "photo": "facade-reem.jpg",
       "region": "SA",
@@ -1690,14 +1691,14 @@
         "Reem Villa facade and garden path"
       ],
       "typeLabel": [
-        "مودرن فيلا",
-        "Modern villa"
+        "فيلا ريم",
+        "Reem Villa"
       ]
     },
     {
       "name": [
-        "واجهة فيلا شيخة",
-        "Sheikha Villa Facade"
+        "فيلا شيخة | دراسة واجهات، السعودية",
+        "Sheikha Villa | Facade Study, Saudi Arabia"
       ],
       "photo": "facade-sheikha.jpg",
       "region": "SA",
@@ -1716,14 +1717,14 @@
         "Stone entrance of Sheikha Villa"
       ],
       "typeLabel": [
-        "مودرن فيلا",
-        "Modern villa"
+        "فيلا شيخة",
+        "Sheikha Villa"
       ]
     },
     {
       "name": [
-        "فيلا هنادي — واجهة ومسبح",
-        "Hanadi Villa — Facade & Pool"
+        "فيلا هنادي | واجهة ومسبح، السعودية",
+        "Hanadi Villa | Facade & Pool, Saudi Arabia"
       ],
       "photo": "facade-hanadi.jpg",
       "region": "SA",
@@ -1743,14 +1744,14 @@
         "Hanadi Villa pool and glazed facade"
       ],
       "typeLabel": [
-        "مودرن فيلا",
-        "Modern villa"
+        "فيلا هنادي",
+        "Hanadi Villa"
       ]
     },
     {
       "name": [
-        "واجهة نيو كلاسيك",
-        "Neo-Classic Facade"
+        "فيلا نيو كلاسيك | دراسة واجهات، السعودية",
+        "Neo-Classic Villa | Facade Study, Saudi Arabia"
       ],
       "photo": "facade-neoclassic-night.jpg",
       "region": "SA",
@@ -1769,14 +1770,14 @@
         "Neo-classic facade at night"
       ],
       "typeLabel": [
-        "واجهة كلاسيك",
-        "Classic facade"
+        "فيلا نيو كلاسيك",
+        "Neo-Classic Villa"
       ]
     },
     {
       "name": [
-        "واجهة فيلا غالية",
-        "Ghalia Villa Facade"
+        "فيلا غالية | دراسة واجهات، السعودية",
+        "Ghalia Villa | Facade Study, Saudi Arabia"
       ],
       "photo": "facade-ghalia.jpg",
       "region": "SA",
@@ -1795,14 +1796,14 @@
         "White facade of Ghalia Villa"
       ],
       "typeLabel": [
-        "مودرن فيلا",
-        "Modern villa"
+        "فيلا غالية",
+        "Ghalia Villa"
       ]
     },
     {
       "name": [
-        "مخبز قوت",
-        "Quot Bakery"
+        "مخبز قوت | تصميم داخلي تجاري، السعودية",
+        "Quot Bakery | Retail Interior, Saudi Arabia"
       ],
       "photo": "quot-bakery.jpg",
       "region": "SA",
@@ -1822,14 +1823,14 @@
         "Quot Bakery with red brick and display shelving"
       ],
       "typeLabel": [
-        "مكان تجاري",
-        "Commercial"
+        "مخبز قوت",
+        "Quot Bakery"
       ]
     },
     {
       "name": [
-        "مطعم الغنائم",
-        "Al Ghanaim Restaurant"
+        "مطعم الغنائم | تصميم داخلي ضيافة، السعودية",
+        "Al Ghanaim Restaurant | Hospitality Interior, Saudi Arabia"
       ],
       "photo": "ghanaim-restaurant.jpg",
       "region": "SA",
@@ -1848,14 +1849,14 @@
         "Al Ghanaim Restaurant with arches and low seating"
       ],
       "typeLabel": [
-        "مكان تجاري",
-        "Commercial"
+        "مطعم الغنائم",
+        "Al Ghanaim Restaurant"
       ]
     },
     {
       "name": [
-        "كافيه رهف",
-        "Cafe Rahaf"
+        "كافيه رهف | تصميم داخلي كافيه، السعودية",
+        "Cafe Rahaf | Cafe Interior, Saudi Arabia"
       ],
       "photo": "cafe-rahaf.jpg",
       "region": "SA",
@@ -1874,14 +1875,14 @@
         "Cafe Rahaf with timber finishes"
       ],
       "typeLabel": [
-        "مكان تجاري",
-        "Commercial"
+        "كافيه رهف",
+        "Cafe Rahaf"
       ]
     },
     {
       "name": [
-        "صالون شوق",
-        "Shawq Salon"
+        "صالون شوق | تصميم داخلي صالون، السعودية",
+        "Shawq Salon | Beauty Interior, Saudi Arabia"
       ],
       "photo": "shawq-salon.jpg",
       "region": "SA",
@@ -1900,14 +1901,14 @@
         "Shawq Salon with workstations and mirrors"
       ],
       "typeLabel": [
-        "مكان تجاري",
-        "Commercial"
+        "صالون شوق",
+        "Shawq Salon"
       ]
     },
     {
       "name": [
-        "مكتب رهف",
-        "Rahaf Office"
+        "مكتب رهف | تصميم داخلي إداري، السعودية",
+        "Rahaf Office | Workplace Interior, Saudi Arabia"
       ],
       "photo": "rahaf-office.jpg",
       "region": "SA",
@@ -1926,14 +1927,14 @@
         "Rahaf Office with glass partitions"
       ],
       "typeLabel": [
-        "مكتب",
-        "Office"
+        "مكتب رهف",
+        "Rahaf Office"
       ]
     },
     {
       "name": [
-        "مكتب نوف",
-        "Nouf Office"
+        "مكتب نوف | تصميم داخلي إداري، السعودية",
+        "Nouf Office | Workplace Interior, Saudi Arabia"
       ],
       "photo": "nouf-office.jpg",
       "region": "SA",
@@ -1952,14 +1953,14 @@
         "Nouf private office with timber and oriental rugs"
       ],
       "typeLabel": [
-        "مكتب",
-        "Office"
+        "مكتب نوف",
+        "Nouf Office"
       ]
     },
     {
       "name": [
-        "حديقة فراس",
-        "Firas Garden"
+        "حديقة فراس | تصميم لاندسكيب، السعودية",
+        "Firas Garden | Landscape Design, Saudi Arabia"
       ],
       "photo": "firas-garden.jpg",
       "region": "SA",
@@ -1984,8 +1985,8 @@
     },
     {
       "name": [
-        "لاندسكيب مروة",
-        "Marwa Landscape"
+        "لاندسكيب مروة | تصميم خارجي، السعودية",
+        "Marwa Landscape | Outdoor Design, Saudi Arabia"
       ],
       "photo": "landscape-marwa.jpg",
       "region": "SA",
@@ -2004,14 +2005,14 @@
         "Marwa garden with a stone water feature"
       ],
       "typeLabel": [
-        "لندسكيب",
-        "Landscape"
+        "لاندسكيب مروة",
+        "Marwa Landscape"
       ]
     },
     {
       "name": [
-        "بلو عبايا",
-        "Blue Abaya"
+        "بلو عبايا | تصميم داخلي تجاري، الإمارات",
+        "Blue Abaya | Retail Interior, UAE"
       ],
       "photo": "blue-abaya.jpg",
       "region": "AE",
@@ -2036,8 +2037,8 @@
     },
     {
       "name": [
-        "تي إيه عبايا",
-        "TAA Abaya"
+        "تي إيه عبايا | تصميم داخلي تجاري، قطر",
+        "TAA Abaya | Retail Interior, Qatar"
       ],
       "photo": "taa-abaya.jpg",
       "region": "QA",
@@ -2062,8 +2063,8 @@
     },
     {
       "name": [
-        "دوار الشواية",
-        "Dawar Al Shawaya"
+        "دوار الشواية | تصميم داخلي مطعم، قطر",
+        "Dawar Al Shawaya | Restaurant Interior, Qatar"
       ],
       "photo": "dawar-shawaya.jpg",
       "region": "QA",
@@ -2088,8 +2089,8 @@
     },
     {
       "name": [
-        "غرفة لعب ماريا",
-        "Maria Playroom"
+        "غرفة لعب ماريا | تصميم داخلي أطفال، الإمارات",
+        "Maria Playroom | Kids Interior, UAE"
       ],
       "photo": "maria-playroom.jpg",
       "region": "AE",
@@ -2108,14 +2109,14 @@
         "Maria playroom with a slide and low shelving"
       ],
       "typeLabel": [
-        "مكان تجاري",
-        "Commercial"
+        "غرفة لعب ماريا",
+        "Maria Playroom"
       ]
     },
     {
       "name": [
-        "غرفة لعب لما",
-        "Lama Playroom"
+        "غرفة لعب لما | تصميم داخلي أطفال، السعودية",
+        "Lama Playroom | Kids Interior, Saudi Arabia"
       ],
       "photo": "lama-playroom.jpg",
       "region": "SA",
@@ -2134,14 +2135,14 @@
         "Lama playroom with circular seating"
       ],
       "typeLabel": [
-        "مكان تجاري",
-        "Commercial"
+        "غرفة لعب لما",
+        "Lama Playroom"
       ]
     },
     {
       "name": [
-        "غرفة لعب ديالا",
-        "Daiala Playroom"
+        "غرفة لعب ديالا | تصميم داخلي أطفال، قطر",
+        "Daiala Playroom | Kids Interior, Qatar"
       ],
       "photo": "daiala-playroom.jpg",
       "region": "QA",
@@ -2160,14 +2161,14 @@
         "Daiala playroom with arches and pastel colours"
       ],
       "typeLabel": [
-        "مكان تجاري",
-        "Commercial"
+        "غرفة لعب ديالا",
+        "Daiala Playroom"
       ]
     },
     {
       "name": [
-        "تسفيفة درايف ثرو",
-        "Tasfifa Drive-Thru"
+        "تسفيفة درايف ثرو | مفهوم مطاعم، الإمارات",
+        "Tasfifa Drive-Thru | F&B Concept, UAE"
       ],
       "photo": "tasfifa-drive-thru.jpg",
       "region": "AE",
@@ -2192,8 +2193,8 @@
     },
     {
       "name": [
-        "مساحة عمل مشتركة",
-        "Coworking Studio"
+        "مساحة عمل مشتركة | تصميم مساحات عمل، قطر",
+        "Coworking Studio | Workspace Design, Qatar"
       ],
       "photo": "cowork-space.jpg",
       "region": "QA",
@@ -2218,8 +2219,8 @@
     },
     {
       "name": [
-        "مكتب تسويق عقاري",
-        "Real Estate Marketing Office"
+        "مكتب تسويق عقاري | تصميم داخلي إداري، الإمارات",
+        "Real Estate Office | Workplace Interior, UAE"
       ],
       "photo": "real-estate-office.jpg",
       "region": "AE",
@@ -2238,14 +2239,14 @@
         "Real estate marketing office with a brand wall"
       ],
       "typeLabel": [
-        "مكتب",
-        "Office"
+        "مكتب تسويق عقاري",
+        "Real Estate Office"
       ]
     },
     {
       "name": [
-        "وكالة سوشيال ميديا",
-        "Social Media Agency"
+        "وكالة سوشيال ميديا | تصميم داخلي إداري، الإمارات",
+        "Social Media Agency | Workplace Interior, UAE"
       ],
       "photo": "social-media-agency.jpg",
       "region": "AE",
@@ -2270,8 +2271,8 @@
     },
     {
       "name": [
-        "مجلس كلاسيك — العراق",
-        "Classical Majlis — Iraq"
+        "مجلس كلاسيك | تصميم داخلي مخصص، العراق",
+        "Classical Majlis | Bespoke Interior, Iraq"
       ],
       "photo": "iraqi-majlis.jpg",
       "region": "IQ",
@@ -2290,14 +2291,14 @@
         "Iraqi classical majlis with plaster ornament"
       ],
       "typeLabel": [
-        "واجهة كلاسيك",
-        "Classic facade"
+        "مجلس كلاسيك",
+        "Classical Majlis"
       ]
     },
     {
       "name": [
-        "مطبخ عراقي",
-        "Iraqi Kitchen"
+        "مطبخ عراقي | مطبخ مودرن، العراق",
+        "Iraqi Kitchen | Modern Kitchen, Iraq"
       ],
       "photo": "iraqi-kitchen.jpg",
       "region": "IQ",
@@ -2322,8 +2323,8 @@
     },
     {
       "name": [
-        "تنسيق BIM — برج تجاري",
-        "Commercial Tower BIM Coordination"
+        "برج تجاري | تنسيق BIM، الدوحة",
+        "Commercial Tower | BIM Coordination, Doha"
       ],
       "photo": "qa-bim-tower.jpg",
       "region": "QA",
@@ -2346,21 +2347,22 @@
         "Coordinated BIM model of a commercial tower in Doha"
       ],
       "typeLabel": [
-        "بي إم",
-        "BIM"
-      ]
+        "برج تجاري",
+        "Commercial Tower"
+      ],
+      "sourceUrl": "https://www.behance.net/gallery/257924373/Civil-BIM-Portfolio-Revit-Navisworks-Tekla-Dynamo"
     },
     {
       "name": [
-        "هيكل خرساني — Revit",
-        "Structural Frame — Revit"
+        "هيكل إنشائي | نموذج Revit، القاهرة",
+        "Structural Frame | Revit Model, Cairo"
       ],
       "photo": "revit-structural-frame.jpg",
       "region": "EG",
       "category": "bim",
       "scope": [
-        "نمذجة إنشائية LOD 400",
-        "Structural modelling LOD 400"
+        "BIM إنشائي LOD 400",
+        "Structural BIM LOD 400"
       ],
       "summary": [
         "نمذجة إنشائية تفصيلية للهيكل الخرساني تشمل الأعمدة والكمرات والبلاطات وتفاصيل التسليح.",
@@ -2376,14 +2378,15 @@
         "Structural concrete frame model in Revit"
       ],
       "typeLabel": [
-        "بي إم",
-        "BIM"
-      ]
+        "هيكل إنشائي",
+        "Structural Frame"
+      ],
+      "sourceUrl": "https://www.behance.net/gallery/257924373/Civil-BIM-Portfolio-Revit-Navisworks-Tekla-Dynamo"
     },
     {
       "name": [
-        "MEP — مبنى تجاري",
-        "Commercial Building MEP"
+        "مبنى تجاري | تصميم MEP، الإسكندرية",
+        "Commercial Building | MEP Design, Alexandria"
       ],
       "photo": "eg-mall-mep.jpg",
       "region": "EG",
@@ -2406,14 +2409,14 @@
         "MEP coordination for a commercial building"
       ],
       "typeLabel": [
-        "بي إي بي",
-        "MEP"
+        "مبنى تجاري",
+        "Commercial Building"
       ]
     },
     {
       "name": [
-        "HVAC — منشأة طبية",
-        "HVAC — Healthcare Facility"
+        "منشأة طبية | تصميم HVAC، جدة",
+        "Healthcare Facility | HVAC Design, Jeddah"
       ],
       "photo": "sa-hvac-clinic.jpg",
       "region": "SA",
@@ -2436,14 +2439,14 @@
         "HVAC systems and duct routes for a healthcare facility"
       ],
       "typeLabel": [
-        "بي إي بي",
-        "MEP"
+        "منشأة طبية",
+        "Healthcare Facility"
       ]
     },
     {
       "name": [
-        "تشطيب وتجهيز داخلي لمشروع فندق ساحلي",
-        "Resort Fit-Out & Interior Execution"
+        "منتجع ساحلي | تشطيب وتصميم داخلي، عُمان",
+        "Coastal Resort | Fit-Out & Interior, Oman"
       ],
       "photo": "om-resort-mep.jpg",
       "region": "OM",
@@ -2467,14 +2470,14 @@
         "Oman"
       ],
       "typeLabel": [
-        "تشطيب وتجهيز داخلي لمشروع فندق ساحلي",
-        "Resort Fit-Out & Interior Execution"
+        "منتجع ساحلي",
+        "Coastal Resort"
       ]
     },
     {
       "name": [
-        "مطعم منارة",
-        "Barjeel Restaurant"
+        "مطعم برجيل | تصميم داخلي ضيافة، البحرين",
+        "Barjeel Restaurant | Hospitality Interior, Bahrain"
       ],
       "photo": "bh-restaurant.jpg",
       "region": "BH",
@@ -2498,14 +2501,14 @@
         "Bahrain"
       ],
       "typeLabel": [
-        "مكان تجاري",
-        "Commercial"
+        "مطعم برجيل",
+        "Barjeel Restaurant"
       ]
     },
     {
       "name": [
-        "تنسيق BIM — مولى الكويت",
-        "Kuwait Mall — BIM Coordination"
+        "مول الكويت | تنسيق BIM، مدينة الكويت",
+        "Kuwait Mall | BIM Coordination, Kuwait City"
       ],
       "photo": "kw-bim-mall.jpg",
       "region": "KW",
@@ -2529,18 +2532,19 @@
         "Kuwait City"
       ],
       "typeLabel": [
-        "بي إم",
-        "BIM"
+        "مول الكويت",
+        "Kuwait Mall"
       ],
       "alt": [
         "نموذج تنسيق BIM لمولى الكويت",
         "BIM coordination model for Kuwait Mall"
-      ]
+      ],
+      "sourceUrl": "https://www.behance.net/gallery/254290719/Documentacion-BIM-MEP"
     },
     {
       "name": [
-        "برج سعودي — تنسيق BIM",
-        "Saudi Tower BIM Coordination"
+        "برج سعودي | تنسيق BIM، الرياض",
+        "Saudi Tower | BIM Coordination, Riyadh"
       ],
       "photo": "sa-bim-tower.jpg",
       "region": "SA",
@@ -2564,13 +2568,14 @@
         "Riyadh"
       ],
       "typeLabel": [
-        "بي إم",
-        "BIM"
+        "برج سعودي",
+        "Saudi Tower"
       ],
       "alt": [
         "نموذج BIM لبرج في الرياض",
         "BIM model of a tower in Riyadh"
-      ]
+      ],
+      "sourceUrl": "https://www.behance.net/gallery/257924373/Civil-BIM-Portfolio-Revit-Navisworks-Tekla-Dynamo"
     }
   ],
   "featured": [

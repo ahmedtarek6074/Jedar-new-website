@@ -82,7 +82,7 @@ const regions = {
 
 const categories = {
   workplace: ['مكاتب وإداري','Workplaces'],
-  bim: ['BIM ورسومات تنفيذية', 'BIM & Shop Drawings'],
+  bim: ['BIM', 'BIM'],
   mep: ['MEP و HVAC', 'MEP & HVAC'],
   fitout: ['تشطيبات Fit-Out', 'Fit-Out'],
   architecture: ['تصميم معماري وإنشاءات', 'Architecture & Build'],
@@ -107,6 +107,27 @@ const serviceIcons = {
   briefcase: FiBriefcase,
   calculator: FiDivideSquare
 };
+
+const SERVICE_GROUPS = [
+  {
+    id: 'design',
+    label: ['التصميم والنمذجة', 'Design & modelling'],
+    note: ['من الفكرة إلى نموذج واحد ومخططات قابلة للتنفيذ.', 'From the first idea to one coordinated, buildable model.'],
+    ids: ['architecture', 'interior', 'bim']
+  },
+  {
+    id: 'engineering',
+    label: ['الهندسة والبناء', 'Engineering & construction'],
+    note: ['قرارات إنشائية وكهروميكانيكية واضحة قبل وأثناء التنفيذ.', 'Clear structural and MEP decisions before and during construction.'],
+    ids: ['construction', 'mep', 'consulting']
+  },
+  {
+    id: 'delivery',
+    label: ['التنفيذ والتجهيز', 'Delivery & fit-out'],
+    note: ['تشطيب وإشراف وتصنيع أثاث بجودة منضبطة.', 'Finishing, site supervision and furniture manufacturing under one standard.'],
+    ids: ['finishing', 'supervision', 'furniture']
+  }
+];
 
 const photos = import.meta.glob('./assets/*.{jpeg,jpg}', {eager: true, import: 'default'});
 
@@ -135,13 +156,23 @@ function projectPlace(project, languageIndex) {
 }
 
 function isFitOut(project) { return project.category === 'fitout' || /fit[- ]?out/i.test(project.scope[1]); }
+function projectTitle(project, languageIndex) {
+  const raw = String(project.name?.[languageIndex] || '');
+  return raw.split(/\s+[|—]\s+/)[0].trim();
+}
+function projectDiscipline(project, languageIndex) {
+  const raw = String(project.name?.[languageIndex] || '');
+  const afterBar = raw.split('|')[1];
+  return afterBar ? afterBar.split(/[،,]/)[0].trim() : '';
+}
 function ProjectCard({p, ar, onSelect}) {
   const i = ar ? 0 : 1;
   const place = projectPlace(p, i);
   const img = photos[`./assets/${p.photo}`];
   const area = Number.isFinite(p.areaSqm) && p.areaSqm > 0 ? `≈ ${new Intl.NumberFormat(ar ? 'ar-EG' : 'en').format(p.areaSqm)} ${ar ? 'م²' : 'm²'}` : '';
-  const title = (p.typeLabel && p.typeLabel[i]) || String(p.name[i] || '').split(' — ')[0];
-  const ariaLabel = [title, place, area].filter(Boolean).join(ar ? '، ' : ', ');
+  const title = projectTitle(p, i);
+  const discipline = projectDiscipline(p, i);
+  const ariaLabel = [title, discipline, place, area].filter(Boolean).join(ar ? '، ' : ', ');
   return (
     <button
       type="button"
@@ -159,6 +190,7 @@ function ProjectCard({p, ar, onSelect}) {
       )}
       <div className="detail">
         <div className="card-tags">
+          {discipline && <small className="card-discipline"><FiLayers aria-hidden="true" />{discipline}</small>}
           {place && <small><FiMapPin aria-hidden="true" />{place}</small>}
           {area && <small className="card-area">{area}</small>}
         </div>
@@ -214,7 +246,7 @@ function ProjectModal({project, ar, t, onClose, onInquire}) {
         </div>}
         <div className="modal-body">
           <span className="kicker">{categories[project.category][i]}</span>
-          <h2 id="project-modal-title">{String(project.name[i] || '').split(' — ')[0]}</h2>
+          <h2 id="project-modal-title">{projectTitle(project, i)}</h2>
           <div className="modal-meta">
             {place && <span><FiMapPin aria-hidden="true" />{place}</span>}
             {Number.isFinite(project.areaSqm) && project.areaSqm > 0 && (
@@ -284,6 +316,63 @@ function ServiceDirectory({ar, detailed = false, onSelect}) {
         );
       })}
     </ul>
+  );
+}
+
+function ServiceCatalogue({ar, onSelect}) {
+  const i = ar ? 0 : 1;
+  const calculator = company.services.find((service) => service.id === 'calculator');
+  const CalIcon = serviceIcons[calculator?.icon] || FiDivideSquare;
+  return (
+    <div className="service-catalogue">
+      {calculator && (
+        <button type="button" className="service-spotlight" aria-haspopup="dialog" onClick={() => onSelect(calculator)}>
+          <span className="spotlight-icon"><CalIcon aria-hidden="true" /></span>
+          <span className="spotlight-copy">
+            <small>{ar ? 'أداة تفاعلية' : 'Interactive tool'}</small>
+            <strong>{calculator.title[i]}</strong>
+            <span>{calculator.summary[i]}</span>
+          </span>
+          <span className="spotlight-cta">
+            {ar ? 'ابدأ الآن' : 'Start now'}
+            <FiChevronRight className="flip-rtl" aria-hidden="true" />
+          </span>
+        </button>
+      )}
+      <div className="service-groups">
+        {SERVICE_GROUPS.map((group, index) => {
+          const services = group.ids.map((id) => company.services.find((service) => service.id === id)).filter(Boolean);
+          return (
+            <section className="service-group" key={group.id} aria-labelledby={`service-group-${group.id}`}>
+              <header className="service-group-head">
+                <span className="service-group-number">{String(index + 1).padStart(2, '0')}</span>
+                <div>
+                  <h2 id={`service-group-${group.id}`}>{group.label[i]}</h2>
+                  <p>{group.note[i]}</p>
+                </div>
+              </header>
+              <ul className="service-cards">
+                {services.map((service) => {
+                  const Icon = serviceIcons[service.icon] || FiLayers;
+                  return (
+                    <li key={service.id}>
+                      <button type="button" className="service-card" aria-haspopup="dialog" onClick={() => onSelect(service)}>
+                        <span className="service-card-icon"><Icon aria-hidden="true" /></span>
+                        <span className="service-card-copy">
+                          <strong>{service.title[i]}</strong>
+                          <span>{service.summary[i]}</span>
+                        </span>
+                        <FiChevronRight className="service-card-arrow flip-rtl" aria-hidden="true" />
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          );
+        })}
+      </div>
+    </div>
   );
 }
 
@@ -751,7 +840,7 @@ function ServicesPage({ar, t, onNavigate, onSelectService}) {
         photo="kitchen.jpg"
       />
       <section className="wrap section-pad">
-        <ServiceDirectory ar={ar} detailed onSelect={onSelectService} />
+        <ServiceCatalogue ar={ar} onSelect={onSelectService} />
       </section>
       <CtaBanner ar={ar} onNavigate={onNavigate} />
     </>

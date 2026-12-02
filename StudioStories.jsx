@@ -2,6 +2,7 @@ import React from 'react';
 import {FiArrowUpRight, FiMapPin} from 'react-icons/fi';
 import company from './company.json';
 import {CtaBanner} from './Frame';
+import {AnimatedNumber} from './AnimatedNumber';
 import practicePhoto from './assets/fitout-hq.jpg';
 import drawingDesk from './assets/shop-drawings.jpg';
 import ahmedTarek from './assets/ahmed-tarek.jpg';
@@ -45,7 +46,7 @@ export function AboutPage({ar, onNavigate}) {
             <figure className="leader-photo"><img src={ahmedTarek} alt={ar ? 'أحمد طارق المشد، شريك مؤسس ورئيس تنفيذي' : 'Ahmed Tarek Elmashad, Co-founder & CEO'} loading="lazy" /></figure>
             <div className="leader-copy">
               <span className="leader-role">{ar ? 'شريك مؤسس ورئيس تنفيذي' : 'Co-founder & CEO'}</span>
-              <h3>{ar ? 'مهندس أحمد طارق المشد' : 'Engineer Ahmed Tarek Elmashad'}</h3>
+              <h3>{ar ? 'مهندس مدني أحمد طارق المشد' : 'Eng. Ahmed Tarek Elmashad'}</h3>
               <p>{ar ? 'يقود التصميم والهندسة وعلاقات العملاء من الفكرة الأولى حتى قرار التنفيذ.' : 'Leads design, engineering and client relationships from the first concept to the build decision.'}</p>
             </div>
           </article>
@@ -53,16 +54,16 @@ export function AboutPage({ar, onNavigate}) {
             <figure className="leader-photo"><img src={ahmedAdel} alt={ar ? 'أحمد عادل المرسي، شريك مؤسس ومدير تنفيذ المواقع والتشطيبات' : 'Ahmed Adel Elmorsy, Co-founder & Director of Site Execution and Fit-Out'} loading="lazy" /></figure>
             <div className="leader-copy">
               <span className="leader-role">{ar ? 'شريك مؤسس ومدير تنفيذ المواقع والتشطيبات' : 'Co-founder & Director of Site Execution and Fit-Out'}</span>
-              <h3>{ar ? 'مهندس أحمد عادل المرسي' : 'Engineer Ahmed Adel Elmorsy'}</h3>
+              <h3>{ar ? 'مهندس مدني أحمد عادل المرسي' : 'Eng. Ahmed Adel Elmorsy'}</h3>
               <p>{ar ? 'يشرف على فرق الموقع والتنفيذ والتشطيبات ويسلّم المشروع بمعايير جدار.' : 'Leads site teams, execution and fit-out, and hands over every project to Jedar’s standards.'}</p>
             </div>
           </article>
         </div>
         <div className="leadership-stats">
-          <div><strong>80+</strong><span>{ar ? 'مشروع منجز' : 'Projects delivered'}</span></div>
-          <div><strong>+80</strong><span>{ar ? 'مهندس ومهندسة' : 'Engineers & architects'}</span></div>
-          <div><strong>20+</strong><span>{ar ? 'عميل سابق' : 'Previous clients'}</span></div>
-          <div><strong>{company.partners ? company.partners.length : 12}</strong><span>{ar ? 'شريك' : 'Partners'}</span></div>
+          <div><strong><AnimatedNumber value="+120" /></strong><span>{ar ? 'مهندس مدني' : 'Eng.'}</span></div>
+          <div><strong><AnimatedNumber value="+230" /></strong><span>{ar ? 'المشاريع' : 'Projects'}</span></div>
+          <div><strong><AnimatedNumber value="+25" /></strong><span>{ar ? 'المشاركين' : 'Participants'}</span></div>
+          <div><strong><AnimatedNumber value="+65" /></strong><span>{ar ? 'العملاء' : 'Clients'}</span></div>
         </div>
         <p className="team-size">{ar ? 'فريق متعدد التخصصات: معماريون، مهندسون إنشائيون، MEP، BIM، ومشرفو تنفيذ.' : 'A multidisciplinary team of architects, structural and MEP engineers, BIM specialists and site supervisors.'}</p>
       </section>

@@ -211,3 +211,41 @@
   .study-tags { inset: 7px 6px auto; }
   .study-divider span { width: 34px; height: 34px; }
 }
+
+/* ---- About page: original photos, uncut, responsive, smaller ---- */
+.practice-lead .practice-photo { max-width: min(520px, 100%); margin-inline-start: auto; }
+.practice-lead .practice-photo img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;            /* original aspect ratio */
+  object-fit: contain;     /* uncut, no cropping */
+  object-position: center;
+  border-radius: 3px;
+}
+.leadership-grid .leader-photo {
+  aspect-ratio: auto;      /* no forced 4/3 crop */
+  background: var(--paper);
+}
+.leadership-grid .leader-photo img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;            /* original photo, uncut */
+  object-fit: contain;
+  object-position: initial;
+}
+.leadership-grid .leader-card:hover .leader-photo img { transform: none; }
+
+/* ---- Animated numbers (motion graphics) ---- */
+.animated-number { display: inline-block; font-variant-numeric: tabular-nums; }
+.leadership-stats .animated-number { font-weight: 800; }
+.leadership-stats > div { animation: statRise 0.6s ease both; }
+@keyframes statRise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 640px) {
+  .practice-lead .practice-photo { max-width: 100%; margin-inline-start: 0; }
+  .practice-lead .practice-photo img { height: auto; }
+  .leadership-grid .leader-photo img { height: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .leadership-stats > div { animation: none; }
+}

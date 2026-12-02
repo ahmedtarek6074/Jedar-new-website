@@ -281,10 +281,10 @@
   }
   .leadership .leader-role {
     align-self: flex-start;
-    font-size: 8.5px;
-    letter-spacing: 0.04em;
-    padding: 2px 7px;
-    margin-bottom: 6px;
+    font-size: 10px;
+    letter-spacing: 0.03em;
+    padding: 3px 8px;
+    margin-bottom: 7px;
   }
   .leadership .leader-card h3 {
     font-size: 16px !important;
@@ -300,10 +300,12 @@
     overflow: hidden;
   }
   .leadership-stats { margin-block: 14px 6px; }
-  .leadership-stats > div { padding: 10px 12px; }
+  .leadership-stats > div { padding: 11px 12px; }
+  .leadership-stats strong { font-size: 20px; }
+  .leadership-stats span { font-size: 11.5px; }
   .leadership .team-size { margin-top: 10px; }
 }
 @media (max-width: 380px) {
   .leadership .leader-card { grid-template-columns: 96px minmax(0, 1fr); }
-  .leadership .leader-role { font-size: 8px; }
+  .leadership .leader-role { font-size: 9.5px; }
 }

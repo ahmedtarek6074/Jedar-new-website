@@ -470,38 +470,38 @@
   ],
   "heroSlides": [
     {
-      "photo": "janna3-after-living.jpg",
+      "photo": "hero-1.jpg",
       "title": [
-        "تشطيب سكني متكامل، من التصميم إلى التسليم.",
-        "Residential fit-out, from design to handover."
+        "تصميم معماري وتنفيذ بإشراف هندسي متكامل.",
+        "Architectural design, engineering, and turnkey delivery."
       ],
       "label": [
-        "شقة جنة 3 — دمياط الجديدة",
-        "Janna 3 Residence — New Damietta"
+        "عمارة معاصرة — مصر والخليج",
+        "Contemporary Architecture — Egypt & Gulf"
       ]
     },
     {
-      "photo": "quot-bakery.jpg",
+      "photo": "fitout-hq.jpg",
       "title": [
-        "مساحات تجارية مصممة حول تجربة الزائر.",
+        "تجهيزات وتشطيبات إدارية وتجارية بأعلى جودة.",
+        "Turnkey corporate fit-out and architectural finishes."
+      ],
+      "label": [
+        "تشطيبات وتجهيز داخلي — القاهرة الجديدة",
+        "Corporate Fit-Out — New Cairo"
+      ]
+    },
+    {
+      "photo": "studio-work-7.jpg",
+      "title": [
+        "مساحات تجارية مصممة لتجربة الزائر.",
         "Commercial interiors designed around the visitor."
       ],
       "label": [
-        "مخبز قوت — السعودية",
-        "Quot Bakery — Saudi Arabia"
+        "التصميم الداخلي لمخبز قوت",
+        "Quot Bakery interior"
       ],
       "showCredit": false
-    },
-    {
-      "photo": "facade-hanadi.jpg",
-      "title": [
-        "عمارة تفتح الداخل على الضوء والماء.",
-        "Architecture that opens the interior to light and water."
-      ],
-      "label": [
-        "فيلا هنادي — واجهة ومسبح",
-        "Hanadi Villa — Facade & Pool"
-      ]
     }
   ],
   "partners": [
@@ -1847,6 +1847,124 @@
       "alt": [
         "وحدة تكييف على سطح منشأة طبية",
         "Rooftop HVAC unit at a healthcare facility"
+      ]
+    },
+    {
+      "name": [
+        "تشطيب وتجهيز داخلي لمشروع فندق ساحلي",
+        "Resort Fit-Out & Interior Execution"
+      ],
+      "photo": "om-resort-mep.jpg",
+      "region": "OM",
+      "category": "fitout",
+      "scope": [
+        "تنفيذ وتجهيز داخلي",
+        "Interior fit-out & execution"
+      ],
+      "summary": [
+        [
+          "تشطيب وتجهيز داخلي لمشروع فندق ساحلي بخامات بحريّة وإضاءة موروثة؛ نُفّذت الفراغات الداخلية وفق تفاصيل التصميم.",
+          "Interior fit-out for a coastal resort with maritime materials and inherited lighting, executed room by room."
+        ],
+        [
+          "Interior fit-out for a coastal resort with maritime materials and inherited lighting, executed room by room."
+        ]
+      ],
+      "areaSqm": 260,
+      "city": [
+        [
+          "عُمان",
+          "Oman"
+        ]
+      ]
+    },
+    {
+      "name": [
+        "مطعم منارة",
+        "Barjeel Restaurant"
+      ],
+      "photo": "bh-restaurant.jpg",
+      "region": "BH",
+      "category": "commercial",
+      "scope": [
+        "تصميم وتنفيذ مطعم",
+        "Restaurant design & fit-out"
+      ],
+      "summary": [
+        [
+          "مطعم بفضاء واسع وجدران تحاكية داخلية وجلسات مفتوحة؛ صُمم ليستوعب العائلات مع الحفاظ على هوية المكان.",
+          "A restaurant with generous space, evocative internal walls and open seating, planned for families."
+        ],
+        [
+          "A restaurant with generous space, evocative internal walls and open seating, planned for families."
+        ]
+      ],
+      "areaSqm": 180,
+      "city": [
+        [
+          "البحرين",
+          "Bahrain"
+        ]
+      ]
+    },
+    {
+      "name": [
+        "تنسيق BIM — مولى الكويت",
+        "Kuwait Mall — BIM Coordination"
+      ],
+      "photo": "kw-bim-mall.jpg",
+      "region": "KW",
+      "category": "bim",
+      "scope": [
+        "تنسيق BIM و Clash Detection",
+        "BIM coordination & clash detection"
+      ],
+      "summary": [
+        [
+          "نموذج BIM منسّق لمولى الكويت يتضمن الأنفاق والطوابق والممرات والخدمات المشتركة مع تقرير تعارضات وحلول.",
+          "A coordinated BIM model for Kuwait Mall covering basements, levels, corridors and shared services with a clash report and resolved solutions."
+        ],
+        [
+          "A coordinated BIM model for Kuwait Mall covering basements, levels, corridors and shared services with a clash report and resolved solutions."
+        ]
+      ],
+      "areaSqm": 52000,
+      "engineeringRecord": true,
+      "city": [
+        [
+          "مدينة الكويت",
+          "Kuwait City"
+        ]
+      ]
+    },
+    {
+      "name": [
+        "برج سعودي — تنسيق BIM",
+        "Saudi Tower BIM Coordination"
+      ],
+      "photo": "sa-bim-tower.jpg",
+      "region": "SA",
+      "category": "bim",
+      "scope": [
+        "تنسيق BIM و Clash Detection",
+        "BIM coordination & clash detection"
+      ],
+      "summary": [
+        [
+          "نموذج BIM منسّق برج سعودي شامل الأنفاق والطوابق والخدمات المشتركة مع حصر كميات وتقرير تعارضات.",
+          "A comprehensive BIM model of a Saudi tower covering basements, levels and shared services with quantity take-off and clash reporting."
+        ],
+        [
+          "A comprehensive BIM model of a Saudi tower covering basements, levels and shared services with quantity take-off and clash reporting."
+        ]
+      ],
+      "areaSqm": 88000,
+      "engineeringRecord": true,
+      "city": [
+        [
+          "الرياض",
+          "Riyadh"
+        ]
       ]
     }
   ]

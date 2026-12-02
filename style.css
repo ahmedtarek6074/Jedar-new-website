@@ -1719,7 +1719,7 @@ footer address {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
-  max-width: 980px;
+  max-width: 1220px;
   margin-block: 22px 16px;
 }
 .leadership > p { max-width: 72ch; }

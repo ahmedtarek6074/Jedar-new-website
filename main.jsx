@@ -140,11 +140,13 @@ function ProjectCard({p, ar, onSelect}) {
   const place = projectPlace(p, i);
   const img = photos[`./assets/${p.photo}`];
   const area = Number.isFinite(p.areaSqm) && p.areaSqm > 0 ? `≈ ${new Intl.NumberFormat(ar ? 'ar-EG' : 'en').format(p.areaSqm)} ${ar ? 'م²' : 'm²'}` : '';
+  const title = String(p.name[i] || '').split(' — ')[0];
+  const ariaLabel = [title, place, area].filter(Boolean).join(ar ? '، ' : ', ');
   return (
     <button
       type="button"
       className="card" data-fitout={isFitOut(p) || undefined}
-      aria-label={[p.name[i], place, p.scope[i], area].filter(Boolean).join(ar ? '، ' : ', ')}
+      aria-label={ariaLabel}
       aria-haspopup="dialog"
       onClick={() => onSelect(p)}
     >
@@ -161,8 +163,7 @@ function ProjectCard({p, ar, onSelect}) {
           {area && <small className="card-area">{area}</small>}
           {p.engineeringRecord && <small>{ar ? "صورة توضيحية" : "Illustrative image"}</small>}
         </div>
-        <h3>{p.name[i]}</h3>
-        <span>{p.scope[i]}</span>
+        <h3>{title}</h3>
       </div>
       <span className="arrow" aria-hidden="true"><FiArrowUpRight className="flip-rtl" /></span>
     </button>
@@ -215,7 +216,7 @@ function ProjectModal({project, ar, t, onClose, onInquire}) {
         <div className="modal-body">
           {project.engineeringRecord && <small>{ar ? "صورة توضيحية لنطاق العمل" : "Illustrative image of the project scope"}</small>}
           <span className="kicker">{categories[project.category][i]}</span>
-          <h2 id="project-modal-title">{project.name[i]}</h2>
+          <h2 id="project-modal-title">{String(project.name[i] || '').split(' — ')[0]}</h2>
           <div className="modal-meta">
             {place && <span><FiMapPin aria-hidden="true" />{place}</span>}
             {Number.isFinite(project.areaSqm) && project.areaSqm > 0 && (

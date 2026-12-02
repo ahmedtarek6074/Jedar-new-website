@@ -1895,8 +1895,8 @@ img, picture, svg, video, canvas { max-width: 100%; height: auto; }
 
 /* extra small phones */
 @media (max-width: 400px) {
-  .partner-marks { grid-template-columns: repeat(2, 1fr) !important; }
+  .partner-marks { grid-template-columns: repeat(3, 1fr) !important; }
   .partner-marks img { max-width: 3.4rem !important; height: 1.15rem !important; }
-  .partner-marks li strong { font-size: 8.5px !important; }
+  .partner-marks li strong { font-size: 9px !important; }
   .leadership-stats { grid-template-columns: repeat(2, 1fr) !important; }
 }

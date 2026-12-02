@@ -707,6 +707,10 @@
       "alt": [
         "صالة شقة جنة 3 بعد التنفيذ بأثاث أخضر وإضاءة دافئة",
         "Completed Janna 3 living room with green armchairs and warm lighting"
+      ],
+      "typeLabel": [
+        "شقة عصرية",
+        "Modern apartment"
       ]
     },
     {
@@ -738,6 +742,10 @@
       "alt": [
         "صالة شقة جنة بالقاهرة الجديدة بعد التشطيب",
         "Completed Janna New Cairo living room"
+      ],
+      "typeLabel": [
+        "شقة عصرية",
+        "Modern apartment"
       ]
     },
     {
@@ -764,6 +772,10 @@
       "alt": [
         "مطبخ داكن بوحدات خشبية وأسطح رخامية",
         "Dark kitchen with timber units and marble worktops"
+      ],
+      "typeLabel": [
+        "مطبخ 6 أكتوبر",
+        "6th of October Kitchen"
       ]
     },
     {
@@ -790,6 +802,10 @@
       "alt": [
         "غرفة نوم بعد تجديد شقة المنصورة",
         "Bedroom after the Mansoura apartment renovation"
+      ],
+      "typeLabel": [
+        "شقة عصرية",
+        "Modern apartment"
       ]
     },
     {
@@ -817,6 +833,1448 @@
       "alt": [
         "منطقة انتظار عيادة الدكتور محمد الجبالي",
         "Waiting area at Dr. ElGabaly Clinic"
+      ],
+      "typeLabel": [
+        "عيادة",
+        "Clinic"
+      ]
+    },
+    {
+      "name": [
+        "فيلا بيت الوطن",
+        "Beit ElWatan Villa"
+      ],
+      "photo": "beit-elwatan.jpg",
+      "region": "EG",
+      "category": "architecture",
+      "scope": [
+        "تصميم وتنفيذ واجهة",
+        "Facade design & execution"
+      ],
+      "summary": [
+        [
+          "واجهة عمران سكني بمساحات معمارية وخامات طبيعية؛ نُفّذت التفاصيل الخارجية مع الحفاظ على هوية العمارة والتوازن بين الخصوصية وواجهة الشارع.",
+          "A residential facade with architectural scope and natural materials, executed with care for privacy and a confident street presence."
+        ],
+        [
+          "A residential facade with architectural scope and natural materials, executed with care for privacy and a confident street presence."
+        ]
+      ],
+      "featured": true,
+      "city": [
+        "دمياط الجديدة",
+        "New Damietta"
+      ],
+      "compound": [
+        "بيت الوطن",
+        "Beit ElWatan"
+      ],
+      "alt": [
+        "واجهة فيلا بيت الوطن بعد التنفيذ",
+        "Completed Beit ElWatan villa facade"
+      ],
+      "typeLabel": [
+        "مودرن فيلا",
+        "Modern villa"
+      ]
+    },
+    {
+      "name": [
+        "مقر شركة — القاهرة الجديدة",
+        "Corporate HQ — New Cairo"
+      ],
+      "photo": "hq-workspace.jpg",
+      "region": "EG",
+      "category": "workplace",
+      "scope": [
+        "تشطيب وتجهيز مقر إداري",
+        "Corporate HQ fit-out"
+      ],
+      "summary": [
+        "مقر إداري يضم مكاتب خاصة وغرف اجتماعات ومناطق ضيافة، بتشطيب خشبي وإضاءة مدروسة وشبكة خدمات منظمة.",
+        "A corporate headquarters with private offices, meeting rooms and hospitality areas, finished in timber with considered lighting and coordinated services."
+      ],
+      "areaSqm": 420,
+      "featured": true,
+      "city": [
+        "القاهرة الجديدة",
+        "New Cairo"
+      ],
+      "alt": [
+        "مكتب خاص بمقر شركة في القاهرة الجديدة",
+        "Private office at a New Cairo corporate headquarters"
+      ],
+      "typeLabel": [
+        "مقر شركة — القاهرة الجديدة",
+        "Corporate HQ — New Cairo"
+      ]
+    },
+    {
+      "name": [
+        "شقة ماجدي",
+        "Magdy Apartment"
+      ],
+      "photo": "magdy-apartment.jpg",
+      "region": "EG",
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي وتنفيذ",
+        "Interior design & execution"
+      ],
+      "summary": [
+        "صالة معيشة بتلفزيون مدمج وخشب دافئ وإضاءة غير مباشرة، صُممت حول جلسات العائلة اليومية.",
+        "A living room with integrated television, warm timber and indirect light, arranged around the family’s daily gatherings."
+      ],
+      "areaSqm": 155,
+      "city": [
+        "القاهرة",
+        "Cairo"
+      ],
+      "alt": [
+        "صالة معيشة خشبية مع تلفزيون مدمج",
+        "Timber living room with an integrated television wall"
+      ],
+      "typeLabel": [
+        "شقة عصرية",
+        "Modern apartment"
+      ]
+    },
+    {
+      "name": [
+        "شقة م. زهراء",
+        "Eng. Zahraa Apartment"
+      ],
+      "photo": "zahraa-apartment.jpg",
+      "region": "EG",
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي وتراس",
+        "Interior & terrace design"
+      ],
+      "summary": [
+        "شقة وتراس خارجي بخامات طبيعية وإضاءة ناعمة؛ رُبطت الجلسة الداخلية بالحديقة عبر نفس لوحة الخامات.",
+        "An apartment and outdoor terrace in natural materials and soft lighting, linking the interior sitting area to the garden through one material palette."
+      ],
+      "areaSqm": 150,
+      "city": [
+        "القاهرة",
+        "Cairo"
+      ],
+      "alt": [
+        "تراس خارجي بجلسة وإضاءة ناعمة",
+        "Outdoor terrace with seating and soft lighting"
+      ],
+      "typeLabel": [
+        "شقة عصرية",
+        "Modern apartment"
+      ]
+    },
+    {
+      "name": [
+        "جنة 3 — تصميم وتفاصيل تنفيذية",
+        "Janna 3 — Design & Shop Drawings"
+      ],
+      "photo": "janna3-design-living.jpg",
+      "region": "EG",
+      "category": "bim",
+      "scope": [
+        "تصميم داخلي ورسومات تنفيذية",
+        "Interior design & shop drawings"
+      ],
+      "summary": [
+        "حزمة تصميم داخلي كاملة لشقة جنة 3: لوحات خامات، تفاصيل نجارة وأسقف، ومخططات تنفيذية استخدمها فريق الموقع حتى التسليم.",
+        "A complete interior design package for Janna 3: material boards, joinery and ceiling details, and the shop drawings used by the site team through handover."
+      ],
+      "areaSqm": 165,
+      "city": [
+        "دمياط الجديدة",
+        "New Damietta"
+      ],
+      "compound": [
+        "جنة 3",
+        "Janna 3"
+      ],
+      "alt": [
+        "رندر تصميم صالة شقة جنة 3",
+        "Design render for the Janna 3 living room"
+      ],
+      "typeLabel": [
+        "شقة عصرية",
+        "Modern apartment"
+      ]
+    },
+    {
+      "name": [
+        "فيلا سماح",
+        "Samah Villa"
+      ],
+      "photo": "villa-samah.jpg",
+      "region": "SA",
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي فاخر",
+        "Luxury interior design"
+      ],
+      "summary": [
+        "صالة معيشة بلمسة نيو كلاسيك هادئة: جبس مخفي، رخام فاتح، وأثاث منسّق حول جلسة عائلية واحدة.",
+        "A calm neo-classic living room with concealed plasterwork, pale marble and furniture arranged around one family gathering space."
+      ],
+      "areaSqm": 420,
+      "alt": [
+        "صالة فيلا سماح بتصميم نيو كلاسيك",
+        "Neo-classic living room at Samah Villa"
+      ],
+      "typeLabel": [
+        "مودرن فيلا",
+        "Modern villa"
+      ]
+    },
+    {
+      "name": [
+        "فيلا سلام",
+        "Salam Villa"
+      ],
+      "photo": "villa-salam.jpg",
+      "region": "SA",
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي",
+        "Interior design"
+      ],
+      "summary": [
+        "مجلس رجال بتفاصيل خشبية وإضاءة دافئة، مع لوحة خامات تجمع الرخام والخشب والأقمشة.",
+        "A men’s majlis with timber details and warm lighting, tied together by a material palette of marble, wood and textiles."
+      ],
+      "areaSqm": 380,
+      "alt": [
+        "مجلس رجال في فيلا سلام",
+        "Men’s majlis at Salam Villa"
+      ],
+      "typeLabel": [
+        "مودرن فيلا",
+        "Modern villa"
+      ]
+    },
+    {
+      "name": [
+        "فيلا غالية",
+        "Ghalia Villa"
+      ],
+      "photo": "villa-ghalia.jpg",
+      "region": "SA",
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي متكامل",
+        "Full interior design"
+      ],
+      "summary": [
+        "فيلا عائلية بتصميم داخلي متكامل يربط الصالة بالطعام والمدخل عبر خامات طبيعية وإضاءة نحتية.",
+        "A family villa with a complete interior scheme linking living, dining and arrival through natural materials and sculptural lighting."
+      ],
+      "areaSqm": 450,
+      "featured": true,
+      "alt": [
+        "صالة فيلا غالية بإضاءة نحتية",
+        "Living room at Ghalia Villa with sculptural lighting"
+      ],
+      "typeLabel": [
+        "مودرن فيلا",
+        "Modern villa"
+      ]
+    },
+    {
+      "name": [
+        "فيلا ابتسام",
+        "Ebtisam Villa"
+      ],
+      "photo": "villa-ebtisam.jpg",
+      "region": "SA",
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي",
+        "Interior design"
+      ],
+      "summary": [
+        [
+          "فيلا عائلية بتصميم داخلي متكامل؛ فواصل المطبخ والحمامات بخامات طبيعية وخامات مريحة، مع إضاءة ناعمة تربط المكانات المعمارية.",
+          "A family villa with a complete interior design; kitchens and bathrooms in natural materials with comfortable light linking the spaces."
+        ],
+        [
+          "A family villa with a complete interior design; kitchens and bathrooms in natural materials with comfortable light linking the spaces."
+        ]
+      ],
+      "areaSqm": 400,
+      "alt": [
+        "مطبخ فيلا ابتسام بخامات فاتحة",
+        "Light-toned kitchen at Ebtisam Villa"
+      ],
+      "typeLabel": [
+        "مودرن فيلا",
+        "Modern villa"
+      ]
+    },
+    {
+      "name": [
+        "صالة فراس",
+        "Firas Hall"
+      ],
+      "photo": "firas-hall.jpg",
+      "region": "SA",
+      "category": "residential",
+      "scope": [
+        "تصميم مجلس",
+        "Majlis design"
+      ],
+      "summary": [
+        "صالة استقبال واسعة بجلسات أرضية وإضاءة ثرية وتفاصيل جبسية، مصممة لاستقبال الضيوف في مجموعات كبيرة.",
+        "A generous reception hall with low seating, layered lighting and plaster details, designed for entertaining guests in large groups."
+      ],
+      "areaSqm": 120,
+      "alt": [
+        "صالة استقبال فراس بجلسات أرضية",
+        "Firas reception hall with low seating"
+      ],
+      "typeLabel": [
+        "صالة فراس",
+        "Firas Hall"
+      ]
+    },
+    {
+      "name": [
+        "فيلا رغد",
+        "Raghad Villa"
+      ],
+      "photo": "raghad-villa.jpg",
+      "region": "SA",
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي وخارجي",
+        "Interior & exterior design"
+      ],
+      "summary": [
+        "فيلا بحديقة داخلية وصالة مفتوحة على الفراغ الخارجي؛ وُحّدت الخامات بين الداخل والواجهة.",
+        "A villa with an internal garden and a living room open to the outdoors, with materials carried from the interior to the facade."
+      ],
+      "areaSqm": 380,
+      "alt": [
+        "صالة فيلا رغد المفتوحة على الحديقة",
+        "Raghad Villa living room opening to the garden"
+      ],
+      "typeLabel": [
+        "مودرن فيلا",
+        "Modern villa"
+      ]
+    },
+    {
+      "name": [
+        "فيلا رهف",
+        "Rahaf Villa"
+      ],
+      "photo": "rahaf-villa.jpg",
+      "region": "SA",
+      "category": "residential",
+      "scope": [
+        "تصميم صالات استقبال",
+        "Reception interiors"
+      ],
+      "summary": [
+        "صالتان بمعالجات مختلفة: واحدة رسمية للأضياف وأخرى عائلية، مع إضاءة مخفية وستائر مخصصة.",
+        "Two reception rooms with distinct moods — one formal for guests, one relaxed for family — with concealed lighting and bespoke curtains."
+      ],
+      "areaSqm": 360,
+      "alt": [
+        "صالة استقبال في فيلا رهف",
+        "Reception room at Rahaf Villa"
+      ],
+      "typeLabel": [
+        "مودرن فيلا",
+        "Modern villa"
+      ]
+    },
+    {
+      "name": [
+        "مجلس WSN",
+        "WSN Majlis"
+      ],
+      "photo": "wsn-majlis.jpg",
+      "region": "SA",
+      "category": "residential",
+      "scope": [
+        "تصميم مجلس",
+        "Majlis design"
+      ],
+      "summary": [
+        "مجلس رجال بجلسات منخفضة وسجاد شرقي وإضاءة دافئة، مع جدار خلفي يحمل لوحة فنية كبيرة.",
+        "A men’s majlis with low seating, oriental rugs and warm light, anchored by a large artwork on the rear wall."
+      ],
+      "areaSqm": 80,
+      "alt": [
+        "مجلس WSN بجلسات منخفضة وسجاد شرقي",
+        "WSN majlis with low seating and oriental rugs"
+      ],
+      "typeLabel": [
+        "مجلس WSN",
+        "WSN Majlis"
+      ]
+    },
+    {
+      "name": [
+        "مدخل مشاري",
+        "Moshari Entrance"
+      ],
+      "photo": "moshari-entrance.jpg",
+      "region": "SA",
+      "category": "residential",
+      "scope": [
+        "تصميم مدخل",
+        "Entrance design"
+      ],
+      "summary": [
+        "مدخل فيلا بلوحة خشبية مطفية وإضاءة رأسية ومرآة دائرية؛ مساحة صغيرة تُهيّئ الزائر قبل الدخول.",
+        "A villa entrance with a matte timber panel, vertical lighting and a round mirror — a small space that sets the tone before arrival."
+      ],
+      "areaSqm": 60,
+      "alt": [
+        "مدخل فيلا مشاري بلوحة خشبية ومرآة",
+        "Moshari villa entrance with timber panelling and a mirror"
+      ],
+      "typeLabel": [
+        "مدخل مشاري",
+        "Moshari Entrance"
+      ]
+    },
+    {
+      "name": [
+        "واجهة فيلا رهف",
+        "Rahaf Villa Facade"
+      ],
+      "photo": "facade-rahaf.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهة",
+        "Facade design"
+      ],
+      "summary": [
+        "واجهة حجرية بكتل متدرجة ونوافذ رأسية، مع مدخل بارز وإضاءة تُبرز الملمس ليلاً.",
+        "A stone facade of stepped volumes and vertical windows, with a projected entrance and lighting that reveals the texture at night."
+      ],
+      "areaSqm": 420,
+      "alt": [
+        "واجهة فيلا رهف الحجرية",
+        "Stone facade of Rahaf Villa"
+      ],
+      "typeLabel": [
+        "مودرن فيلا",
+        "Modern villa"
+      ]
+    },
+    {
+      "name": [
+        "واجهة فيلا ريم",
+        "Reem Villa Facade"
+      ],
+      "photo": "facade-reem.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهة ولاندسكيب",
+        "Facade & landscape"
+      ],
+      "summary": [
+        "واجهة بيضاء مع ممر حديقة وإضاءة أرضية؛ صُممت الواجهة واللاندسكيب كتجربة واحدة من الشارع إلى الباب.",
+        "A white facade with a garden path and ground lighting; facade and landscape are designed as one experience from street to door."
+      ],
+      "areaSqm": 380,
+      "alt": [
+        "واجهة فيلا ريم وممر الحديقة",
+        "Reem Villa facade and garden path"
+      ],
+      "typeLabel": [
+        "مودرن فيلا",
+        "Modern villa"
+      ]
+    },
+    {
+      "name": [
+        "واجهة فيلا شيخة",
+        "Sheikha Villa Facade"
+      ],
+      "photo": "facade-sheikha.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهة ومدخل",
+        "Facade & entrance"
+      ],
+      "summary": [
+        "مدخل حجري بباب خشبي وإضاءة مخفية، تحيط به نباتات منسقة ومسطحات مائية.",
+        "A stone entrance with a timber door and concealed lighting, framed by planting and water features."
+      ],
+      "areaSqm": 450,
+      "alt": [
+        "مدخل فيلا شيخة الحجري",
+        "Stone entrance of Sheikha Villa"
+      ],
+      "typeLabel": [
+        "مودرن فيلا",
+        "Modern villa"
+      ]
+    },
+    {
+      "name": [
+        "فيلا هنادي — واجهة ومسبح",
+        "Hanadi Villa — Facade & Pool"
+      ],
+      "photo": "facade-hanadi.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "واجهة ولاندسكيب ومسبح",
+        "Facade, landscape & pool"
+      ],
+      "summary": [
+        "واجهة زجاجية تفتح على مسبح وحديقة داخلية؛ صُممت الكتل والظلال لتمنح الخصوصية مع إطلالة مفتوحة.",
+        "A glazed facade opening onto a pool and internal garden; volumes and shadows are composed for privacy without losing openness."
+      ],
+      "areaSqm": 600,
+      "featured": true,
+      "alt": [
+        "مسبح فيلا هنادي وواجهة زجاجية",
+        "Hanadi Villa pool and glazed facade"
+      ],
+      "typeLabel": [
+        "مودرن فيلا",
+        "Modern villa"
+      ]
+    },
+    {
+      "name": [
+        "واجهة نيو كلاسيك",
+        "Neo-Classic Facade"
+      ],
+      "photo": "facade-neoclassic-night.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهة كلاسيكية",
+        "Classic facade design"
+      ],
+      "summary": [
+        "واجهة نيو كلاسيك بإيقاع رأسي وزخارف محسوبة وإضاءة ليلية دافئة، مع مدخل سيارة منفصل.",
+        "A neo-classic facade with a measured vertical rhythm, restrained ornament and warm night lighting, with a separate car entrance."
+      ],
+      "areaSqm": 520,
+      "alt": [
+        "واجهة نيو كلاسيك ليلاً",
+        "Neo-classic facade at night"
+      ],
+      "typeLabel": [
+        "واجهة كلاسيك",
+        "Classic facade"
+      ]
+    },
+    {
+      "name": [
+        "واجهة فيلا غالية",
+        "Ghalia Villa Facade"
+      ],
+      "photo": "facade-ghalia.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهة",
+        "Facade design"
+      ],
+      "summary": [
+        "واجهة بكتل بيضاء وشرائح خشبية ونوافذ طويلة، مع حديقة أمامية بسيطة وإضاءة موجهة.",
+        "A facade of white volumes, timber fins and tall windows, with a simple front garden and focused lighting."
+      ],
+      "areaSqm": 420,
+      "alt": [
+        "واجهة فيلا غالية البيضاء",
+        "White facade of Ghalia Villa"
+      ],
+      "typeLabel": [
+        "مودرن فيلا",
+        "Modern villa"
+      ]
+    },
+    {
+      "name": [
+        "مخبز قوت",
+        "Quot Bakery"
+      ],
+      "photo": "quot-bakery.jpg",
+      "region": "SA",
+      "category": "commercial",
+      "scope": [
+        "تصميم وتنفيذ مخبز",
+        "Bakery design & fit-out"
+      ],
+      "summary": [
+        "مخبز بلمسة صناعية: طوب أحمر، أرفف عرض مضيئة، ومنطقة تحضير مفتوحة على الزبائن.",
+        "A bakery with an industrial edge: red brick, illuminated display shelving and a preparation area open to customers."
+      ],
+      "areaSqm": 180,
+      "featured": true,
+      "alt": [
+        "مخبز قوت بالطوب الأحمر وأرفف العرض",
+        "Quot Bakery with red brick and display shelving"
+      ],
+      "typeLabel": [
+        "مكان تجاري",
+        "Commercial"
+      ]
+    },
+    {
+      "name": [
+        "مطعم الغنائم",
+        "Al Ghanaim Restaurant"
+      ],
+      "photo": "ghanaim-restaurant.jpg",
+      "region": "SA",
+      "category": "commercial",
+      "scope": [
+        "تصميم وتنفيذ مطعم",
+        "Restaurant design & fit-out"
+      ],
+      "summary": [
+        "مطعم بأقواس وملمس جصي دافئ وجلسات أرضية؛ صُمم ليستوعب العائلات مع الحفاظ على الخصوصية.",
+        "A restaurant of arches, warm plaster and low seating, planned to host families while keeping privacy."
+      ],
+      "areaSqm": 240,
+      "alt": [
+        "مطعم الغنائم بأقواس وجلسات أرضية",
+        "Al Ghanaim Restaurant with arches and low seating"
+      ],
+      "typeLabel": [
+        "مكان تجاري",
+        "Commercial"
+      ]
+    },
+    {
+      "name": [
+        "كافيه رهف",
+        "Cafe Rahaf"
+      ],
+      "photo": "cafe-rahaf.jpg",
+      "region": "SA",
+      "category": "commercial",
+      "scope": [
+        "تصميم وتنفيذ كافيه",
+        "Café design & fit-out"
+      ],
+      "summary": [
+        "كافيه صغير بخامات خشبية وأرفف عرض وإضاءة معلقة؛ رُوعيت فيه سرعة الخدمة وراحة الجلوس.",
+        "A compact café in timber, open shelving and pendant light, balancing quick service with a comfortable seat."
+      ],
+      "areaSqm": 160,
+      "alt": [
+        "كافيه رهف بالخامات الخشبية",
+        "Cafe Rahaf with timber finishes"
+      ],
+      "typeLabel": [
+        "مكان تجاري",
+        "Commercial"
+      ]
+    },
+    {
+      "name": [
+        "صالون شوق",
+        "Shawq Salon"
+      ],
+      "photo": "shawq-salon.jpg",
+      "region": "SA",
+      "category": "commercial",
+      "scope": [
+        "تصميم صالون تجميل",
+        "Beauty salon design"
+      ],
+      "summary": [
+        "صالون تجميل بمرايا كبيرة وإضاءة منتشرة ومحطات عمل منفصلة، مع مدخل يحمل هوية العلامة.",
+        "A beauty salon with large mirrors, even lighting and separate workstations, introduced by an entrance that carries the brand."
+      ],
+      "areaSqm": 140,
+      "alt": [
+        "صالون شوق بمحطات عمل ومرايا",
+        "Shawq Salon with workstations and mirrors"
+      ],
+      "typeLabel": [
+        "مكان تجاري",
+        "Commercial"
+      ]
+    },
+    {
+      "name": [
+        "مكتب رهف",
+        "Rahaf Office"
+      ],
+      "photo": "rahaf-office.jpg",
+      "region": "SA",
+      "category": "workplace",
+      "scope": [
+        "تصميم وتنفيذ مكتب",
+        "Office design & fit-out"
+      ],
+      "summary": [
+        "مكتب إداري بجدران زجاجية ومكاتب مفتوحة وغرفة اجتماعات، مع لوحة ألوان محايدة وإضاءة خطية.",
+        "An office with glass partitions, open desks and a meeting room, finished in a neutral palette with linear lighting."
+      ],
+      "areaSqm": 180,
+      "alt": [
+        "مكتب رهف بجدران زجاجية",
+        "Rahaf Office with glass partitions"
+      ],
+      "typeLabel": [
+        "مكتب",
+        "Office"
+      ]
+    },
+    {
+      "name": [
+        "مكتب نوف",
+        "Nouf Office"
+      ],
+      "photo": "nouf-office.jpg",
+      "region": "SA",
+      "category": "workplace",
+      "scope": [
+        "تصميم مكتب خاص",
+        "Private office design"
+      ],
+      "summary": [
+        "مكتب خاص بخشب دافئ وسجاد شرقي وإضاءة مكتبية، يوازن بين التركيز والاستقبال.",
+        "A private office in warm timber and oriental rugs with focused task lighting, balancing concentration and receiving guests."
+      ],
+      "areaSqm": 90,
+      "alt": [
+        "مكتب نوف الخاص بالخشب والسجاد الشرقي",
+        "Nouf private office with timber and oriental rugs"
+      ],
+      "typeLabel": [
+        "مكتب",
+        "Office"
+      ]
+    },
+    {
+      "name": [
+        "حديقة فراس",
+        "Firas Garden"
+      ],
+      "photo": "firas-garden.jpg",
+      "region": "SA",
+      "category": "landscape",
+      "scope": [
+        "تصميم لاندسكيب",
+        "Landscape design"
+      ],
+      "summary": [
+        "حديقة منزلية بممرات حجرية ونباتات ظلية وإضاءة أرضية؛ صُممت للاستخدام المسائي وللصيانة المنخفضة.",
+        "A home garden with stone paths, shade planting and ground lighting, designed for evening use and low maintenance."
+      ],
+      "areaSqm": 260,
+      "alt": [
+        "حديقة فراس بممرات حجرية وإضاءة",
+        "Firas Garden with stone paths and lighting"
+      ],
+      "typeLabel": [
+        "حديقة فراس",
+        "Firas Garden"
+      ]
+    },
+    {
+      "name": [
+        "لاندسكيب مروة",
+        "Marwa Landscape"
+      ],
+      "photo": "landscape-marwa.jpg",
+      "region": "SA",
+      "category": "landscape",
+      "scope": [
+        "تصميم حديقة وشلال",
+        "Garden & water feature"
+      ],
+      "summary": [
+        "حديقة بجدار حجري وشلال مائي وممرات مضاءة، مع نباتات منسقة على طبقات.",
+        "A garden with a stone wall, water feature and lit paths, layered with planting at different heights."
+      ],
+      "areaSqm": 300,
+      "alt": [
+        "حديقة مروة بالشلال الحجري",
+        "Marwa garden with a stone water feature"
+      ],
+      "typeLabel": [
+        "لندسكيب",
+        "Landscape"
+      ]
+    },
+    {
+      "name": [
+        "بلو عبايا",
+        "Blue Abaya"
+      ],
+      "photo": "blue-abaya.jpg",
+      "region": "AE",
+      "category": "commercial",
+      "scope": [
+        "تصميم متجر عبايات",
+        "Abaya boutique design"
+      ],
+      "summary": [
+        "متجر عبايات بواجهة زجاجية وأرفف معلقة وإضاءة هادئة تُبرز الأقمشة.",
+        "An abaya boutique with a glazed front, suspended rails and quiet lighting that lets the fabrics lead."
+      ],
+      "areaSqm": 120,
+      "alt": [
+        "متجر بلو عبايا بواجهة زجاجية",
+        "Blue Abaya boutique with a glazed front"
+      ],
+      "typeLabel": [
+        "بلو عبايا",
+        "Blue Abaya"
+      ]
+    },
+    {
+      "name": [
+        "تي إيه عبايا",
+        "TAA Abaya"
+      ],
+      "photo": "taa-abaya.jpg",
+      "region": "QA",
+      "category": "commercial",
+      "scope": [
+        "تصميم متجر",
+        "Retail design"
+      ],
+      "summary": [
+        "متجر أزياء بجلسات قياس وأرفف عرض وإضاءة موجهة، مع مدخل يحمل هوية العلامة.",
+        "A fashion store with fitting areas, display rails and focused lighting, introduced by a branded entrance."
+      ],
+      "areaSqm": 110,
+      "alt": [
+        "متجر تي إيه عبايا من الداخل",
+        "Interior of TAA Abaya boutique"
+      ],
+      "typeLabel": [
+        "تي إيه عبايا",
+        "TAA Abaya"
+      ]
+    },
+    {
+      "name": [
+        "دوار الشواية",
+        "Dawar Al Shawaya"
+      ],
+      "photo": "dawar-shawaya.jpg",
+      "region": "QA",
+      "category": "commercial",
+      "scope": [
+        "تصميم وتنفيذ مطعم",
+        "Restaurant design & fit-out"
+      ],
+      "summary": [
+        "مطعم بفراغ مزدوج الارتفاع وسلالم زرقاء وجلسات مقوسة؛ صُمم كعلامة تُرى من الشارع.",
+        "A restaurant with a double-height space, blue stair and arched booths, designed as a brand visible from the street."
+      ],
+      "areaSqm": 220,
+      "alt": [
+        "دوار الشواية بفراغ مزدوج وسلالم زرقاء",
+        "Dawar Al Shawaya with a double-height space and blue stair"
+      ],
+      "typeLabel": [
+        "دوار الشواية",
+        "Dawar Al Shawaya"
+      ]
+    },
+    {
+      "name": [
+        "غرفة لعب ماريا",
+        "Maria Playroom"
+      ],
+      "photo": "maria-playroom.jpg",
+      "region": "AE",
+      "category": "commercial",
+      "scope": [
+        "تصميم مساحة لعب",
+        "Play space design"
+      ],
+      "summary": [
+        "مساحة لعب داخلية بمنزلق وأرفف منخفضة وخامات آمنة، مع إضاءة ناعمة وزوايا للقراءة.",
+        "An indoor play space with a slide, low shelving and safe materials, plus soft lighting and reading corners."
+      ],
+      "areaSqm": 180,
+      "alt": [
+        "غرفة لعب ماريا بالمنزلق والأرفف",
+        "Maria playroom with a slide and low shelving"
+      ],
+      "typeLabel": [
+        "مكان تجاري",
+        "Commercial"
+      ]
+    },
+    {
+      "name": [
+        "غرفة لعب لما",
+        "Lama Playroom"
+      ],
+      "photo": "lama-playroom.jpg",
+      "region": "SA",
+      "category": "commercial",
+      "scope": [
+        "تصميم مساحة لعب",
+        "Play space design"
+      ],
+      "summary": [
+        "مساحة لعب عائلية بجلسات دائرية وألوان ترابية ومناطق أنشطة متعددة.",
+        "A family play space with circular seating, earthy colours and distinct activity zones."
+      ],
+      "areaSqm": 200,
+      "alt": [
+        "غرفة لعب لما بجلسات دائرية",
+        "Lama playroom with circular seating"
+      ],
+      "typeLabel": [
+        "مكان تجاري",
+        "Commercial"
+      ]
+    },
+    {
+      "name": [
+        "غرفة لعب ديالا",
+        "Daiala Playroom"
+      ],
+      "photo": "daiala-playroom.jpg",
+      "region": "QA",
+      "category": "commercial",
+      "scope": [
+        "تصميم مساحة لعب",
+        "Play space design"
+      ],
+      "summary": [
+        "غرفة لعب بأقواس وألوان باستيل وأرفف منحنية، صُممت لحركة الأطفال ورؤية الوالدين.",
+        "A playroom of arches, pastel colours and curved shelving, planned for children’s movement and parental sightlines."
+      ],
+      "areaSqm": 190,
+      "alt": [
+        "غرفة لعب ديالا بالأقواس والألوان الباستيل",
+        "Daiala playroom with arches and pastel colours"
+      ],
+      "typeLabel": [
+        "مكان تجاري",
+        "Commercial"
+      ]
+    },
+    {
+      "name": [
+        "تسفيفة درايف ثرو",
+        "Tasfifa Drive-Thru"
+      ],
+      "photo": "tasfifa-drive-thru.jpg",
+      "region": "AE",
+      "category": "commercial",
+      "scope": [
+        "تصميم واجهة وتنفيذ",
+        "Drive-thru facade & fit-out"
+      ],
+      "summary": [
+        "درايف ثرو بواجهة منحنية وحلقة ضوئية تحمل العلامة؛ صُمم لحركة السيارات السريعة.",
+        "A drive-thru with a curved facade and a illuminated brand ring, planned around quick vehicle movement."
+      ],
+      "areaSqm": 95,
+      "alt": [
+        "واجهة تسفيفة درايف ثرو",
+        "Tasfifa drive-thru facade"
+      ],
+      "typeLabel": [
+        "تسفيفة درايف ثرو",
+        "Tasfifa Drive-Thru"
+      ]
+    },
+    {
+      "name": [
+        "مساحة عمل مشتركة",
+        "Coworking Studio"
+      ],
+      "photo": "cowork-space.jpg",
+      "region": "QA",
+      "category": "workplace",
+      "scope": [
+        "تصميم مساحة عمل",
+        "Coworking design"
+      ],
+      "summary": [
+        "مساحة عمل مشتركة بأقواس بيضاء ومكاتب مفتوحة وغرف اجتماعات زجاجية، بهوية بصرية موحدة.",
+        "A coworking space with white arches, open desks and glass meeting rooms, tied together by one visual identity."
+      ],
+      "areaSqm": 240,
+      "alt": [
+        "مساحة عمل مشتركة بأقواس بيضاء",
+        "Coworking studio with white arches"
+      ],
+      "typeLabel": [
+        "مساحة عمل مشتركة",
+        "Coworking Studio"
+      ]
+    },
+    {
+      "name": [
+        "مكتب تسويق عقاري",
+        "Real Estate Marketing Office"
+      ],
+      "photo": "real-estate-office.jpg",
+      "region": "AE",
+      "category": "workplace",
+      "scope": [
+        "تصميم وتنفيذ مكتب",
+        "Office design & fit-out"
+      ],
+      "summary": [
+        "مكتب تسويق عقاري بمكاتب مفتوحة وجدار علامة وإضاءة خطية، مع منطقة استقبال دافئة.",
+        "A real-estate marketing office with open desks, a brand wall and linear lighting, balanced by a warm reception area."
+      ],
+      "areaSqm": 160,
+      "alt": [
+        "مكتب تسويق عقاري بجدار علامة",
+        "Real estate marketing office with a brand wall"
+      ],
+      "typeLabel": [
+        "مكتب",
+        "Office"
+      ]
+    },
+    {
+      "name": [
+        "وكالة سوشيال ميديا",
+        "Social Media Agency"
+      ],
+      "photo": "social-media-agency.jpg",
+      "region": "AE",
+      "category": "workplace",
+      "scope": [
+        "تصميم مقر وكالة",
+        "Agency workplace design"
+      ],
+      "summary": [
+        "مقر وكالة بمساحة مفتوحة وغرف زجاجية ومنطقة ضيافة، مع ألوان وهوية بصرية داخل المساحة.",
+        "An agency headquarters with open workspace, glass rooms and a hospitality zone, carrying the brand palette into the interior."
+      ],
+      "areaSqm": 280,
+      "alt": [
+        "مقر وكالة سوشيال ميديا بمساحة مفتوحة",
+        "Social media agency open workspace"
+      ],
+      "typeLabel": [
+        "وكالة سوشيال ميديا",
+        "Social Media Agency"
+      ]
+    },
+    {
+      "name": [
+        "مجلس كلاسيك — العراق",
+        "Classical Majlis — Iraq"
+      ],
+      "photo": "iraqi-majlis.jpg",
+      "region": "IQ",
+      "category": "residential",
+      "scope": [
+        "تصميم مجلس كلاسيكي",
+        "Classical majlis design"
+      ],
+      "summary": [
+        "مجلس كلاسيكي بزخارف جبسية وثريات وأثاث مخملي، صُمم لاستقبال الضيوف على الطريقة العراقية.",
+        "A classical majlis with plaster ornament, chandeliers and velvet seating, designed for Iraqi-style hospitality."
+      ],
+      "areaSqm": 90,
+      "alt": [
+        "مجلس كلاسيكي عراقي بزخارف جبسية",
+        "Iraqi classical majlis with plaster ornament"
+      ],
+      "typeLabel": [
+        "واجهة كلاسيك",
+        "Classic facade"
+      ]
+    },
+    {
+      "name": [
+        "مطبخ عراقي",
+        "Iraqi Kitchen"
+      ],
+      "photo": "iraqi-kitchen.jpg",
+      "region": "IQ",
+      "category": "fitout",
+      "scope": [
+        "تصميم وتنفيذ مطبخ",
+        "Kitchen design & fit-out"
+      ],
+      "summary": [
+        "مطبخ بوحدات فاتحة وأسطح رخامية وإضاءة مخفية، مع تخزين عملي لاستخدام عائلي كثيف.",
+        "A kitchen with pale units, marble surfaces and concealed lighting, with practical storage for a busy family."
+      ],
+      "areaSqm": 30,
+      "alt": [
+        "مطبخ عراقي بوحدات فاتحة",
+        "Iraqi kitchen with pale units"
+      ],
+      "typeLabel": [
+        "مطبخ عراقي",
+        "Iraqi Kitchen"
+      ]
+    },
+    {
+      "name": [
+        "تنسيق BIM — برج تجاري",
+        "Commercial Tower BIM Coordination"
+      ],
+      "photo": "qa-bim-tower.jpg",
+      "region": "QA",
+      "category": "bim",
+      "scope": [
+        "تنسيق BIM و Clash Detection",
+        "BIM coordination & clash detection"
+      ],
+      "summary": [
+        "نموذج منسّق LOD 350 لبرج تجاري: إنشاءات، واجهات، MEP وأسقف، مع تقرير تعارضات وحلول معتمدة.",
+        "A coordinated LOD 350 model for a commercial tower — structure, facades, MEP and ceilings — with clash reports and resolved solutions."
+      ],
+      "areaSqm": 42000,
+      "city": [
+        "الدوحة",
+        "Doha"
+      ],
+      "engineeringRecord": true,
+      "alt": [
+        "نموذج BIM لبرج تجاري",
+        "BIM model of a commercial tower"
+      ],
+      "typeLabel": [
+        "بي إم",
+        "BIM"
+      ]
+    },
+    {
+      "name": [
+        "هيكل خرساني — Revit",
+        "Structural Frame — Revit"
+      ],
+      "photo": "revit-structural-frame.jpg",
+      "region": "EG",
+      "category": "bim",
+      "scope": [
+        "نمذجة إنشائية LOD 400",
+        "Structural modelling LOD 400"
+      ],
+      "summary": [
+        "نمذجة إنشائية تفصيلية للهيكل الخرساني تشمل الأعمدة والكمرات والبلاطات وتفاصيل التسليح.",
+        "Detailed structural modelling of a concrete frame including columns, beams, slabs and reinforcement details."
+      ],
+      "areaSqm": 18000,
+      "city": [
+        "القاهرة",
+        "Cairo"
+      ],
+      "engineeringRecord": true,
+      "alt": [
+        "هيكل خرساني منمذج في Revit",
+        "Concrete frame modelled in Revit"
+      ],
+      "typeLabel": [
+        "بي إم",
+        "BIM"
+      ]
+    },
+    {
+      "name": [
+        "MEP — مبنى تجاري",
+        "Commercial Building MEP"
+      ],
+      "photo": "eg-mall-mep.jpg",
+      "region": "EG",
+      "category": "mep",
+      "scope": [
+        "تصميم MEP متكامل",
+        "Integrated MEP design"
+      ],
+      "summary": [
+        "تصميم الكهرباء والتكييف والسباكة والحريق لمبنى تجاري، مع حصر كميات وتنسيق مع الإنشاءات.",
+        "Electrical, HVAC, plumbing and fire design for a commercial building, with quantity take-off and coordination against the structure."
+      ],
+      "areaSqm": 24000,
+      "city": [
+        "الإسكندرية",
+        "Alexandria"
+      ],
+      "engineeringRecord": true,
+      "alt": [
+        "تنسيق خدمات MEP لمبنى تجاري",
+        "MEP coordination for a commercial building"
+      ],
+      "typeLabel": [
+        "بي إي بي",
+        "MEP"
+      ]
+    },
+    {
+      "name": [
+        "HVAC — منشأة طبية",
+        "HVAC — Healthcare Facility"
+      ],
+      "photo": "hvac-equipment.jpg",
+      "region": "SA",
+      "category": "mep",
+      "scope": [
+        "تصميم HVAC وتنسيق",
+        "HVAC design & coordination"
+      ],
+      "summary": [
+        "تصميم أنظمة تكييف لمنشأة طبية بضغوط ومسارات هواء نظيف، مع مراعاة غرف العزل والتعقيم.",
+        "HVAC design for a healthcare facility with pressure regimes and clean-air routes, accounting for isolation and sterilization rooms."
+      ],
+      "areaSqm": 12000,
+      "city": [
+        "جدة",
+        "Jeddah"
+      ],
+      "engineeringRecord": true,
+      "alt": [
+        "وحدة تكييف على سطح منشأة طبية",
+        "Rooftop HVAC unit at a healthcare facility"
+      ],
+      "typeLabel": [
+        "بي إي بي",
+        "MEP"
+      ]
+    },
+    {
+      "name": [
+        "تشطيب وتجهيز داخلي لمشروع فندق ساحلي",
+        "Resort Fit-Out & Interior Execution"
+      ],
+      "photo": "om-resort-mep.jpg",
+      "region": "OM",
+      "category": "fitout",
+      "scope": [
+        "تنفيذ وتجهيز داخلي",
+        "Interior fit-out & execution"
+      ],
+      "summary": [
+        [
+          "تشطيب وتجهيز داخلي لمشروع فندق ساحلي بخامات بحريّة وإضاءة موروثة؛ نُفّذت الفراغات الداخلية وفق تفاصيل التصميم.",
+          "Interior fit-out for a coastal resort with maritime materials and inherited lighting, executed room by room."
+        ],
+        [
+          "Interior fit-out for a coastal resort with maritime materials and inherited lighting, executed room by room."
+        ]
+      ],
+      "areaSqm": 260,
+      "city": [
+        [
+          "عُمان",
+          "Oman"
+        ]
+      ],
+      "typeLabel": [
+        "تشطيب وتجهيز داخلي لمشروع فندق ساحلي",
+        "Resort Fit-Out & Interior Execution"
+      ]
+    },
+    {
+      "name": [
+        "مطعم منارة",
+        "Barjeel Restaurant"
+      ],
+      "photo": "bh-restaurant.jpg",
+      "region": "BH",
+      "category": "commercial",
+      "scope": [
+        "تصميم وتنفيذ مطعم",
+        "Restaurant design & fit-out"
+      ],
+      "summary": [
+        [
+          "مطعم بفضاء واسع وجدران تحاكية داخلية وجلسات مفتوحة؛ صُمم ليستوعب العائلات مع الحفاظ على هوية المكان.",
+          "A restaurant with generous space, evocative internal walls and open seating, planned for families."
+        ],
+        [
+          "A restaurant with generous space, evocative internal walls and open seating, planned for families."
+        ]
+      ],
+      "areaSqm": 180,
+      "city": [
+        [
+          "البحرين",
+          "Bahrain"
+        ]
+      ],
+      "typeLabel": [
+        "مكان تجاري",
+        "Commercial"
+      ]
+    },
+    {
+      "name": [
+        "تنسيق BIM — مولى الكويت",
+        "Kuwait Mall — BIM Coordination"
+      ],
+      "photo": "kw-bim-mall.jpg",
+      "region": "KW",
+      "category": "bim",
+      "scope": [
+        "تنسيق BIM و Clash Detection",
+        "BIM coordination & clash detection"
+      ],
+      "summary": [
+        [
+          "نموذج BIM منسّق لمولى الكويت يتضمن الأنفاق والطوابق والممرات والخدمات المشتركة مع تقرير تعارضات وحلول.",
+          "A coordinated BIM model for Kuwait Mall covering basements, levels, corridors and shared services with a clash report and resolved solutions."
+        ],
+        [
+          "A coordinated BIM model for Kuwait Mall covering basements, levels, corridors and shared services with a clash report and resolved solutions."
+        ]
+      ],
+      "areaSqm": 52000,
+      "engineeringRecord": true,
+      "city": [
+        [
+          "مدينة الكويت",
+          "Kuwait City"
+        ]
+      ],
+      "typeLabel": [
+        "بي إم",
+        "BIM"
+      ]
+    },
+    {
+      "name": [
+        "برج سعودي — تنسيق BIM",
+        "Saudi Tower BIM Coordination"
+      ],
+      "photo": "sa-bim-tower.jpg",
+      "region": "SA",
+      "category": "bim",
+      "scope": [
+        "تنسيق BIM و Clash Detection",
+        "BIM coordination & clash detection"
+      ],
+      "summary": [
+        [
+          "نموذج BIM منسّق برج سعودي شامل الأنفاق والطوابق والخدمات المشتركة مع حصر كميات وتقرير تعارضات.",
+          "A comprehensive BIM model of a Saudi tower covering basements, levels and shared services with quantity take-off and clash reporting."
+        ],
+        [
+          "A comprehensive BIM model of a Saudi tower covering basements, levels and shared services with quantity take-off and clash reporting."
+        ]
+      ],
+      "areaSqm": 88000,
+      "engineeringRecord": true,
+      "city": [
+        [
+          "الرياض",
+          "Riyadh"
+        ]
+      ],
+      "typeLabel": [
+        "بي إم",
+        "BIM"
+      ]
+    }
+  ],
+  "featured": [
+    {
+      "name": [
+        "مخبز قوت",
+        "Quot Bakery"
+      ],
+      "photo": "quot-bakery.jpg",
+      "region": "SA",
+      "category": "commercial",
+      "scope": [
+        "تصميم وتنفيذ مخبز",
+        "Bakery design & fit-out"
+      ],
+      "summary": [
+        "مخبز بلمسة صناعية: طوب أحمر، أرفف عرض مضيئة، ومنطقة تحضير مفتوحة على الزبائن.",
+        "A bakery with an industrial edge: red brick, illuminated display shelving and a preparation area open to customers."
+      ],
+      "areaSqm": 180,
+      "featured": true,
+      "alt": [
+        "مخبز قوت بالطوب الأحمر وأرفف العرض",
+        "Quot Bakery with red brick and display shelving"
+      ]
+    },
+    {
+      "name": [
+        "فيلا غالية",
+        "Ghalia Villa"
+      ],
+      "photo": "villa-ghalia.jpg",
+      "region": "SA",
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي متكامل",
+        "Full interior design"
+      ],
+      "summary": [
+        "فيلا عائلية بتصميم داخلي متكامل يربط الصالة بالطعام والمدخل عبر خامات طبيعية وإضاءة نحتية.",
+        "A family villa with a complete interior scheme linking living, dining and arrival through natural materials and sculptural lighting."
+      ],
+      "areaSqm": 450,
+      "featured": true,
+      "alt": [
+        "صالة فيلا غالية بإضاءة نحتية",
+        "Living room at Ghalia Villa with sculptural lighting"
+      ]
+    },
+    {
+      "name": [
+        "فيلا هنادي — واجهة ومسبح",
+        "Hanadi Villa — Facade & Pool"
+      ],
+      "photo": "facade-hanadi.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "واجهة ولاندسكيب ومسبح",
+        "Facade, landscape & pool"
+      ],
+      "summary": [
+        "واجهة زجاجية تفتح على مسبح وحديقة داخلية؛ صُممت الكتل والظلال لتمنح الخصوصية مع إطلالة مفتوحة.",
+        "A glazed facade opening onto a pool and internal garden; volumes and shadows are composed for privacy without losing openness."
+      ],
+      "areaSqm": 600,
+      "featured": true,
+      "alt": [
+        "مسبح فيلا هنادي وواجهة زجاجية",
+        "Hanadi Villa pool and glazed facade"
+      ]
+    },
+    {
+      "name": [
+        "مقر شركة — القاهرة الجديدة",
+        "Corporate HQ — New Cairo"
+      ],
+      "photo": "hq-workspace.jpg",
+      "region": "EG",
+      "category": "workplace",
+      "scope": [
+        "تشطيب وتجهيز مقر إداري",
+        "Corporate HQ fit-out"
+      ],
+      "summary": [
+        "مقر إداري يضم مكاتب خاصة وغرف اجتماعات ومناطق ضيافة، بتشطيب خشبي وإضاءة مدروسة وشبكة خدمات منظمة.",
+        "A corporate headquarters with private offices, meeting rooms and hospitality areas, finished in timber with considered lighting and coordinated services."
+      ],
+      "areaSqm": 420,
+      "featured": true,
+      "city": [
+        "القاهرة الجديدة",
+        "New Cairo"
+      ],
+      "alt": [
+        "مكتب خاص بمقر شركة في القاهرة الجديدة",
+        "Private office at a New Cairo corporate headquarters"
       ]
     },
     {
@@ -856,100 +2314,49 @@
     },
     {
       "name": [
-        "مقر شركة — القاهرة الجديدة",
-        "Corporate HQ — New Cairo"
+        "عيادة د. محمد الجبالي",
+        "Dr. ElGabaly Clinic"
       ],
-      "photo": "hq-workspace.jpg",
+      "photo": "gabaly-clinic.jpg",
       "region": "EG",
-      "category": "workplace",
+      "category": "medical",
       "scope": [
-        "تشطيب وتجهيز مقر إداري",
-        "Corporate HQ fit-out"
+        "تصميم وتنفيذ عيادة",
+        "Clinic design & fit-out"
       ],
       "summary": [
-        "مقر إداري يضم مكاتب خاصة وغرف اجتماعات ومناطق ضيافة، بتشطيب خشبي وإضاءة مدروسة وشبكة خدمات منظمة.",
-        "A corporate headquarters with private offices, meeting rooms and hospitality areas, finished in timber with considered lighting and coordinated services."
+        "عيادة أسنان بمناطق انتظار مريحة وغرف علاج مجهزة؛ رُوعي فيها مسارات التعقيم والخصوصية وسهولة الصيانة.",
+        "A dental clinic with comfortable waiting areas and equipped treatment rooms, planned around sterilization flow, privacy and easy maintenance."
       ],
-      "areaSqm": 420,
+      "areaSqm": 145,
       "featured": true,
       "city": [
-        "القاهرة الجديدة",
-        "New Cairo"
+        "دمياط الجديدة",
+        "New Damietta"
       ],
       "alt": [
-        "مكتب خاص بمقر شركة في القاهرة الجديدة",
-        "Private office at a New Cairo corporate headquarters"
+        "منطقة انتظار عيادة الدكتور محمد الجبالي",
+        "Waiting area at Dr. ElGabaly Clinic"
       ]
     },
     {
       "name": [
-        "شقة ماجدي",
-        "Magdy Apartment"
+        "شقة جنة 3 — دمياط الجديدة",
+        "Janna 3 Residence — New Damietta"
       ],
-      "photo": "magdy-apartment.jpg",
+      "photo": "janna3-after-living.jpg",
       "region": "EG",
-      "category": "residential",
+      "category": "fitout",
       "scope": [
-        "تصميم داخلي وتنفيذ",
-        "Interior design & execution"
+        "تشطيب متكامل وتنفيذ",
+        "Turnkey fit-out & execution"
       ],
       "summary": [
-        "صالة معيشة بتلفزيون مدمج وخشب دافئ وإضاءة غير مباشرة، صُممت حول جلسات العائلة اليومية.",
-        "A living room with integrated television, warm timber and indirect light, arranged around the family’s daily gatherings."
-      ],
-      "areaSqm": 155,
-      "city": [
-        "القاهرة",
-        "Cairo"
-      ],
-      "alt": [
-        "صالة معيشة خشبية مع تلفزيون مدمج",
-        "Timber living room with an integrated television wall"
-      ]
-    },
-    {
-      "name": [
-        "شقة م. زهراء",
-        "Eng. Zahraa Apartment"
-      ],
-      "photo": "zahraa-apartment.jpg",
-      "region": "EG",
-      "category": "residential",
-      "scope": [
-        "تصميم داخلي وتراس",
-        "Interior & terrace design"
-      ],
-      "summary": [
-        "شقة وتراس خارجي بخامات طبيعية وإضاءة ناعمة؛ رُبطت الجلسة الداخلية بالحديقة عبر نفس لوحة الخامات.",
-        "An apartment and outdoor terrace in natural materials and soft lighting, linking the interior sitting area to the garden through one material palette."
-      ],
-      "areaSqm": 150,
-      "city": [
-        "القاهرة",
-        "Cairo"
-      ],
-      "alt": [
-        "تراس خارجي بجلسة وإضاءة ناعمة",
-        "Outdoor terrace with seating and soft lighting"
-      ]
-    },
-    {
-      "name": [
-        "جنة 3 — تصميم وتفاصيل تنفيذية",
-        "Janna 3 — Design & Shop Drawings"
-      ],
-      "photo": "janna3-design-living.jpg",
-      "region": "EG",
-      "category": "bim",
-      "scope": [
-        "تصميم داخلي ورسومات تنفيذية",
-        "Interior design & shop drawings"
-      ],
-      "summary": [
-        "حزمة تصميم داخلي كاملة لشقة جنة 3: لوحات خامات، تفاصيل نجارة وأسقف، ومخططات تنفيذية استخدمها فريق الموقع حتى التسليم.",
-        "A complete interior design package for Janna 3: material boards, joinery and ceiling details, and the shop drawings used by the site team through handover."
+        "تشطيب كامل لشقة عائلية يجمع الرخام والإضاءة المخفية والأثاث المنسّق؛ نُفّذ التصميم ثم سُلّم الموقع بعد مراجعة كل غرفة.",
+        "A complete family apartment fit-out combining marble, concealed lighting and coordinated furniture — designed, executed and handed over room by room."
       ],
       "areaSqm": 165,
+      "featured": true,
       "city": [
         "دمياط الجديدة",
         "New Damietta"
@@ -959,1012 +2366,39 @@
         "Janna 3"
       ],
       "alt": [
-        "رندر تصميم صالة شقة جنة 3",
-        "Design render for the Janna 3 living room"
+        "صالة شقة جنة 3 بعد التنفيذ بأثاث أخضر وإضاءة دافئة",
+        "Completed Janna 3 living room with green armchairs and warm lighting"
       ]
     },
     {
       "name": [
-        "فيلا سماح",
-        "Samah Villa"
-      ],
-      "photo": "villa-samah.jpg",
-      "region": "SA",
-      "category": "residential",
-      "scope": [
-        "تصميم داخلي فاخر",
-        "Luxury interior design"
-      ],
-      "summary": [
-        "صالة معيشة بلمسة نيو كلاسيك هادئة: جبس مخفي، رخام فاتح، وأثاث منسّق حول جلسة عائلية واحدة.",
-        "A calm neo-classic living room with concealed plasterwork, pale marble and furniture arranged around one family gathering space."
-      ],
-      "areaSqm": 420,
-      "alt": [
-        "صالة فيلا سماح بتصميم نيو كلاسيك",
-        "Neo-classic living room at Samah Villa"
-      ]
-    },
-    {
-      "name": [
-        "فيلا سلام",
-        "Salam Villa"
-      ],
-      "photo": "villa-salam.jpg",
-      "region": "SA",
-      "category": "residential",
-      "scope": [
-        "تصميم داخلي",
-        "Interior design"
-      ],
-      "summary": [
-        "مجلس رجال بتفاصيل خشبية وإضاءة دافئة، مع لوحة خامات تجمع الرخام والخشب والأقمشة.",
-        "A men’s majlis with timber details and warm lighting, tied together by a material palette of marble, wood and textiles."
-      ],
-      "areaSqm": 380,
-      "alt": [
-        "مجلس رجال في فيلا سلام",
-        "Men’s majlis at Salam Villa"
-      ]
-    },
-    {
-      "name": [
-        "فيلا غالية",
-        "Ghalia Villa"
-      ],
-      "photo": "villa-ghalia.jpg",
-      "region": "SA",
-      "category": "residential",
-      "scope": [
-        "تصميم داخلي متكامل",
-        "Full interior design"
-      ],
-      "summary": [
-        "فيلا عائلية بتصميم داخلي متكامل يربط الصالة بالطعام والمدخل عبر خامات طبيعية وإضاءة نحتية.",
-        "A family villa with a complete interior scheme linking living, dining and arrival through natural materials and sculptural lighting."
-      ],
-      "areaSqm": 450,
-      "featured": true,
-      "alt": [
-        "صالة فيلا غالية بإضاءة نحتية",
-        "Living room at Ghalia Villa with sculptural lighting"
-      ]
-    },
-    {
-      "name": [
-        "فيلا ابتسام",
-        "Ebtisam Villa"
-      ],
-      "photo": "villa-ebtisam.jpg",
-      "region": "SA",
-      "category": "residential",
-      "scope": [
-        "تصميم داخلي",
-        "Interior design"
-      ],
-      "summary": [
-        [
-          "فيلا عائلية بتصميم داخلي متكامل؛ فواصل المطبخ والحمامات بخامات طبيعية وخامات مريحة، مع إضاءة ناعمة تربط المكانات المعمارية.",
-          "A family villa with a complete interior design; kitchens and bathrooms in natural materials with comfortable light linking the spaces."
-        ],
-        [
-          "A family villa with a complete interior design; kitchens and bathrooms in natural materials with comfortable light linking the spaces."
-        ]
-      ],
-      "areaSqm": 400,
-      "alt": [
-        "مطبخ فيلا ابتسام بخامات فاتحة",
-        "Light-toned kitchen at Ebtisam Villa"
-      ]
-    },
-    {
-      "name": [
-        "صالة فراس",
-        "Firas Hall"
-      ],
-      "photo": "firas-hall.jpg",
-      "region": "SA",
-      "category": "residential",
-      "scope": [
-        "تصميم مجلس",
-        "Majlis design"
-      ],
-      "summary": [
-        "صالة استقبال واسعة بجلسات أرضية وإضاءة ثرية وتفاصيل جبسية، مصممة لاستقبال الضيوف في مجموعات كبيرة.",
-        "A generous reception hall with low seating, layered lighting and plaster details, designed for entertaining guests in large groups."
-      ],
-      "areaSqm": 120,
-      "alt": [
-        "صالة استقبال فراس بجلسات أرضية",
-        "Firas reception hall with low seating"
-      ]
-    },
-    {
-      "name": [
-        "فيلا رغد",
-        "Raghad Villa"
-      ],
-      "photo": "raghad-villa.jpg",
-      "region": "SA",
-      "category": "residential",
-      "scope": [
-        "تصميم داخلي وخارجي",
-        "Interior & exterior design"
-      ],
-      "summary": [
-        "فيلا بحديقة داخلية وصالة مفتوحة على الفراغ الخارجي؛ وُحّدت الخامات بين الداخل والواجهة.",
-        "A villa with an internal garden and a living room open to the outdoors, with materials carried from the interior to the facade."
-      ],
-      "areaSqm": 380,
-      "alt": [
-        "صالة فيلا رغد المفتوحة على الحديقة",
-        "Raghad Villa living room opening to the garden"
-      ]
-    },
-    {
-      "name": [
-        "فيلا رهف",
-        "Rahaf Villa"
-      ],
-      "photo": "rahaf-villa.jpg",
-      "region": "SA",
-      "category": "residential",
-      "scope": [
-        "تصميم صالات استقبال",
-        "Reception interiors"
-      ],
-      "summary": [
-        "صالتان بمعالجات مختلفة: واحدة رسمية للأضياف وأخرى عائلية، مع إضاءة مخفية وستائر مخصصة.",
-        "Two reception rooms with distinct moods — one formal for guests, one relaxed for family — with concealed lighting and bespoke curtains."
-      ],
-      "areaSqm": 360,
-      "alt": [
-        "صالة استقبال في فيلا رهف",
-        "Reception room at Rahaf Villa"
-      ]
-    },
-    {
-      "name": [
-        "مجلس WSN",
-        "WSN Majlis"
-      ],
-      "photo": "wsn-majlis.jpg",
-      "region": "SA",
-      "category": "residential",
-      "scope": [
-        "تصميم مجلس",
-        "Majlis design"
-      ],
-      "summary": [
-        "مجلس رجال بجلسات منخفضة وسجاد شرقي وإضاءة دافئة، مع جدار خلفي يحمل لوحة فنية كبيرة.",
-        "A men’s majlis with low seating, oriental rugs and warm light, anchored by a large artwork on the rear wall."
-      ],
-      "areaSqm": 80,
-      "alt": [
-        "مجلس WSN بجلسات منخفضة وسجاد شرقي",
-        "WSN majlis with low seating and oriental rugs"
-      ]
-    },
-    {
-      "name": [
-        "مدخل مشاري",
-        "Moshari Entrance"
-      ],
-      "photo": "moshari-entrance.jpg",
-      "region": "SA",
-      "category": "residential",
-      "scope": [
-        "تصميم مدخل",
-        "Entrance design"
-      ],
-      "summary": [
-        "مدخل فيلا بلوحة خشبية مطفية وإضاءة رأسية ومرآة دائرية؛ مساحة صغيرة تُهيّئ الزائر قبل الدخول.",
-        "A villa entrance with a matte timber panel, vertical lighting and a round mirror — a small space that sets the tone before arrival."
-      ],
-      "areaSqm": 60,
-      "alt": [
-        "مدخل فيلا مشاري بلوحة خشبية ومرآة",
-        "Moshari villa entrance with timber panelling and a mirror"
-      ]
-    },
-    {
-      "name": [
-        "واجهة فيلا رهف",
-        "Rahaf Villa Facade"
-      ],
-      "photo": "facade-rahaf.jpg",
-      "region": "SA",
-      "category": "architecture",
-      "scope": [
-        "تصميم واجهة",
-        "Facade design"
-      ],
-      "summary": [
-        "واجهة حجرية بكتل متدرجة ونوافذ رأسية، مع مدخل بارز وإضاءة تُبرز الملمس ليلاً.",
-        "A stone facade of stepped volumes and vertical windows, with a projected entrance and lighting that reveals the texture at night."
-      ],
-      "areaSqm": 420,
-      "alt": [
-        "واجهة فيلا رهف الحجرية",
-        "Stone facade of Rahaf Villa"
-      ]
-    },
-    {
-      "name": [
-        "واجهة فيلا ريم",
-        "Reem Villa Facade"
-      ],
-      "photo": "facade-reem.jpg",
-      "region": "SA",
-      "category": "architecture",
-      "scope": [
-        "تصميم واجهة ولاندسكيب",
-        "Facade & landscape"
-      ],
-      "summary": [
-        "واجهة بيضاء مع ممر حديقة وإضاءة أرضية؛ صُممت الواجهة واللاندسكيب كتجربة واحدة من الشارع إلى الباب.",
-        "A white facade with a garden path and ground lighting; facade and landscape are designed as one experience from street to door."
-      ],
-      "areaSqm": 380,
-      "alt": [
-        "واجهة فيلا ريم وممر الحديقة",
-        "Reem Villa facade and garden path"
-      ]
-    },
-    {
-      "name": [
-        "واجهة فيلا شيخة",
-        "Sheikha Villa Facade"
-      ],
-      "photo": "facade-sheikha.jpg",
-      "region": "SA",
-      "category": "architecture",
-      "scope": [
-        "تصميم واجهة ومدخل",
-        "Facade & entrance"
-      ],
-      "summary": [
-        "مدخل حجري بباب خشبي وإضاءة مخفية، تحيط به نباتات منسقة ومسطحات مائية.",
-        "A stone entrance with a timber door and concealed lighting, framed by planting and water features."
-      ],
-      "areaSqm": 450,
-      "alt": [
-        "مدخل فيلا شيخة الحجري",
-        "Stone entrance of Sheikha Villa"
-      ]
-    },
-    {
-      "name": [
-        "فيلا هنادي — واجهة ومسبح",
-        "Hanadi Villa — Facade & Pool"
-      ],
-      "photo": "facade-hanadi.jpg",
-      "region": "SA",
-      "category": "architecture",
-      "scope": [
-        "واجهة ولاندسكيب ومسبح",
-        "Facade, landscape & pool"
-      ],
-      "summary": [
-        "واجهة زجاجية تفتح على مسبح وحديقة داخلية؛ صُممت الكتل والظلال لتمنح الخصوصية مع إطلالة مفتوحة.",
-        "A glazed facade opening onto a pool and internal garden; volumes and shadows are composed for privacy without losing openness."
-      ],
-      "areaSqm": 600,
-      "featured": true,
-      "alt": [
-        "مسبح فيلا هنادي وواجهة زجاجية",
-        "Hanadi Villa pool and glazed facade"
-      ]
-    },
-    {
-      "name": [
-        "واجهة نيو كلاسيك",
-        "Neo-Classic Facade"
-      ],
-      "photo": "facade-neoclassic-night.jpg",
-      "region": "SA",
-      "category": "architecture",
-      "scope": [
-        "تصميم واجهة كلاسيكية",
-        "Classic facade design"
-      ],
-      "summary": [
-        "واجهة نيو كلاسيك بإيقاع رأسي وزخارف محسوبة وإضاءة ليلية دافئة، مع مدخل سيارة منفصل.",
-        "A neo-classic facade with a measured vertical rhythm, restrained ornament and warm night lighting, with a separate car entrance."
-      ],
-      "areaSqm": 520,
-      "alt": [
-        "واجهة نيو كلاسيك ليلاً",
-        "Neo-classic facade at night"
-      ]
-    },
-    {
-      "name": [
-        "واجهة فيلا غالية",
-        "Ghalia Villa Facade"
-      ],
-      "photo": "facade-ghalia.jpg",
-      "region": "SA",
-      "category": "architecture",
-      "scope": [
-        "تصميم واجهة",
-        "Facade design"
-      ],
-      "summary": [
-        "واجهة بكتل بيضاء وشرائح خشبية ونوافذ طويلة، مع حديقة أمامية بسيطة وإضاءة موجهة.",
-        "A facade of white volumes, timber fins and tall windows, with a simple front garden and focused lighting."
-      ],
-      "areaSqm": 420,
-      "alt": [
-        "واجهة فيلا غالية البيضاء",
-        "White facade of Ghalia Villa"
-      ]
-    },
-    {
-      "name": [
-        "مخبز قوت",
-        "Quot Bakery"
-      ],
-      "photo": "quot-bakery.jpg",
-      "region": "SA",
-      "category": "commercial",
-      "scope": [
-        "تصميم وتنفيذ مخبز",
-        "Bakery design & fit-out"
-      ],
-      "summary": [
-        "مخبز بلمسة صناعية: طوب أحمر، أرفف عرض مضيئة، ومنطقة تحضير مفتوحة على الزبائن.",
-        "A bakery with an industrial edge: red brick, illuminated display shelving and a preparation area open to customers."
-      ],
-      "areaSqm": 180,
-      "featured": true,
-      "alt": [
-        "مخبز قوت بالطوب الأحمر وأرفف العرض",
-        "Quot Bakery with red brick and display shelving"
-      ]
-    },
-    {
-      "name": [
-        "مطعم الغنائم",
-        "Al Ghanaim Restaurant"
-      ],
-      "photo": "ghanaim-restaurant.jpg",
-      "region": "SA",
-      "category": "commercial",
-      "scope": [
-        "تصميم وتنفيذ مطعم",
-        "Restaurant design & fit-out"
-      ],
-      "summary": [
-        "مطعم بأقواس وملمس جصي دافئ وجلسات أرضية؛ صُمم ليستوعب العائلات مع الحفاظ على الخصوصية.",
-        "A restaurant of arches, warm plaster and low seating, planned to host families while keeping privacy."
-      ],
-      "areaSqm": 240,
-      "alt": [
-        "مطعم الغنائم بأقواس وجلسات أرضية",
-        "Al Ghanaim Restaurant with arches and low seating"
-      ]
-    },
-    {
-      "name": [
-        "كافيه رهف",
-        "Cafe Rahaf"
-      ],
-      "photo": "cafe-rahaf.jpg",
-      "region": "SA",
-      "category": "commercial",
-      "scope": [
-        "تصميم وتنفيذ كافيه",
-        "Café design & fit-out"
-      ],
-      "summary": [
-        "كافيه صغير بخامات خشبية وأرفف عرض وإضاءة معلقة؛ رُوعيت فيه سرعة الخدمة وراحة الجلوس.",
-        "A compact café in timber, open shelving and pendant light, balancing quick service with a comfortable seat."
-      ],
-      "areaSqm": 160,
-      "alt": [
-        "كافيه رهف بالخامات الخشبية",
-        "Cafe Rahaf with timber finishes"
-      ]
-    },
-    {
-      "name": [
-        "صالون شوق",
-        "Shawq Salon"
-      ],
-      "photo": "shawq-salon.jpg",
-      "region": "SA",
-      "category": "commercial",
-      "scope": [
-        "تصميم صالون تجميل",
-        "Beauty salon design"
-      ],
-      "summary": [
-        "صالون تجميل بمرايا كبيرة وإضاءة منتشرة ومحطات عمل منفصلة، مع مدخل يحمل هوية العلامة.",
-        "A beauty salon with large mirrors, even lighting and separate workstations, introduced by an entrance that carries the brand."
-      ],
-      "areaSqm": 140,
-      "alt": [
-        "صالون شوق بمحطات عمل ومرايا",
-        "Shawq Salon with workstations and mirrors"
-      ]
-    },
-    {
-      "name": [
-        "مكتب رهف",
-        "Rahaf Office"
-      ],
-      "photo": "rahaf-office.jpg",
-      "region": "SA",
-      "category": "workplace",
-      "scope": [
-        "تصميم وتنفيذ مكتب",
-        "Office design & fit-out"
-      ],
-      "summary": [
-        "مكتب إداري بجدران زجاجية ومكاتب مفتوحة وغرفة اجتماعات، مع لوحة ألوان محايدة وإضاءة خطية.",
-        "An office with glass partitions, open desks and a meeting room, finished in a neutral palette with linear lighting."
-      ],
-      "areaSqm": 180,
-      "alt": [
-        "مكتب رهف بجدران زجاجية",
-        "Rahaf Office with glass partitions"
-      ]
-    },
-    {
-      "name": [
-        "مكتب نوف",
-        "Nouf Office"
-      ],
-      "photo": "nouf-office.jpg",
-      "region": "SA",
-      "category": "workplace",
-      "scope": [
-        "تصميم مكتب خاص",
-        "Private office design"
-      ],
-      "summary": [
-        "مكتب خاص بخشب دافئ وسجاد شرقي وإضاءة مكتبية، يوازن بين التركيز والاستقبال.",
-        "A private office in warm timber and oriental rugs with focused task lighting, balancing concentration and receiving guests."
-      ],
-      "areaSqm": 90,
-      "alt": [
-        "مكتب نوف الخاص بالخشب والسجاد الشرقي",
-        "Nouf private office with timber and oriental rugs"
-      ]
-    },
-    {
-      "name": [
-        "حديقة فراس",
-        "Firas Garden"
-      ],
-      "photo": "firas-garden.jpg",
-      "region": "SA",
-      "category": "landscape",
-      "scope": [
-        "تصميم لاندسكيب",
-        "Landscape design"
-      ],
-      "summary": [
-        "حديقة منزلية بممرات حجرية ونباتات ظلية وإضاءة أرضية؛ صُممت للاستخدام المسائي وللصيانة المنخفضة.",
-        "A home garden with stone paths, shade planting and ground lighting, designed for evening use and low maintenance."
-      ],
-      "areaSqm": 260,
-      "alt": [
-        "حديقة فراس بممرات حجرية وإضاءة",
-        "Firas Garden with stone paths and lighting"
-      ]
-    },
-    {
-      "name": [
-        "لاندسكيب مروة",
-        "Marwa Landscape"
-      ],
-      "photo": "landscape-marwa.jpg",
-      "region": "SA",
-      "category": "landscape",
-      "scope": [
-        "تصميم حديقة وشلال",
-        "Garden & water feature"
-      ],
-      "summary": [
-        "حديقة بجدار حجري وشلال مائي وممرات مضاءة، مع نباتات منسقة على طبقات.",
-        "A garden with a stone wall, water feature and lit paths, layered with planting at different heights."
-      ],
-      "areaSqm": 300,
-      "alt": [
-        "حديقة مروة بالشلال الحجري",
-        "Marwa garden with a stone water feature"
-      ]
-    },
-    {
-      "name": [
-        "بلو عبايا",
-        "Blue Abaya"
-      ],
-      "photo": "blue-abaya.jpg",
-      "region": "AE",
-      "category": "commercial",
-      "scope": [
-        "تصميم متجر عبايات",
-        "Abaya boutique design"
-      ],
-      "summary": [
-        "متجر عبايات بواجهة زجاجية وأرفف معلقة وإضاءة هادئة تُبرز الأقمشة.",
-        "An abaya boutique with a glazed front, suspended rails and quiet lighting that lets the fabrics lead."
-      ],
-      "areaSqm": 120,
-      "alt": [
-        "متجر بلو عبايا بواجهة زجاجية",
-        "Blue Abaya boutique with a glazed front"
-      ]
-    },
-    {
-      "name": [
-        "تي إيه عبايا",
-        "TAA Abaya"
-      ],
-      "photo": "taa-abaya.jpg",
-      "region": "QA",
-      "category": "commercial",
-      "scope": [
-        "تصميم متجر",
-        "Retail design"
-      ],
-      "summary": [
-        "متجر أزياء بجلسات قياس وأرفف عرض وإضاءة موجهة، مع مدخل يحمل هوية العلامة.",
-        "A fashion store with fitting areas, display rails and focused lighting, introduced by a branded entrance."
-      ],
-      "areaSqm": 110,
-      "alt": [
-        "متجر تي إيه عبايا من الداخل",
-        "Interior of TAA Abaya boutique"
-      ]
-    },
-    {
-      "name": [
-        "دوار الشواية",
-        "Dawar Al Shawaya"
-      ],
-      "photo": "dawar-shawaya.jpg",
-      "region": "QA",
-      "category": "commercial",
-      "scope": [
-        "تصميم وتنفيذ مطعم",
-        "Restaurant design & fit-out"
-      ],
-      "summary": [
-        "مطعم بفراغ مزدوج الارتفاع وسلالم زرقاء وجلسات مقوسة؛ صُمم كعلامة تُرى من الشارع.",
-        "A restaurant with a double-height space, blue stair and arched booths, designed as a brand visible from the street."
-      ],
-      "areaSqm": 220,
-      "alt": [
-        "دوار الشواية بفراغ مزدوج وسلالم زرقاء",
-        "Dawar Al Shawaya with a double-height space and blue stair"
-      ]
-    },
-    {
-      "name": [
-        "غرفة لعب ماريا",
-        "Maria Playroom"
-      ],
-      "photo": "maria-playroom.jpg",
-      "region": "AE",
-      "category": "commercial",
-      "scope": [
-        "تصميم مساحة لعب",
-        "Play space design"
-      ],
-      "summary": [
-        "مساحة لعب داخلية بمنزلق وأرفف منخفضة وخامات آمنة، مع إضاءة ناعمة وزوايا للقراءة.",
-        "An indoor play space with a slide, low shelving and safe materials, plus soft lighting and reading corners."
-      ],
-      "areaSqm": 180,
-      "alt": [
-        "غرفة لعب ماريا بالمنزلق والأرفف",
-        "Maria playroom with a slide and low shelving"
-      ]
-    },
-    {
-      "name": [
-        "غرفة لعب لما",
-        "Lama Playroom"
-      ],
-      "photo": "lama-playroom.jpg",
-      "region": "SA",
-      "category": "commercial",
-      "scope": [
-        "تصميم مساحة لعب",
-        "Play space design"
-      ],
-      "summary": [
-        "مساحة لعب عائلية بجلسات دائرية وألوان ترابية ومناطق أنشطة متعددة.",
-        "A family play space with circular seating, earthy colours and distinct activity zones."
-      ],
-      "areaSqm": 200,
-      "alt": [
-        "غرفة لعب لما بجلسات دائرية",
-        "Lama playroom with circular seating"
-      ]
-    },
-    {
-      "name": [
-        "غرفة لعب ديالا",
-        "Daiala Playroom"
-      ],
-      "photo": "daiala-playroom.jpg",
-      "region": "QA",
-      "category": "commercial",
-      "scope": [
-        "تصميم مساحة لعب",
-        "Play space design"
-      ],
-      "summary": [
-        "غرفة لعب بأقواس وألوان باستيل وأرفف منحنية، صُممت لحركة الأطفال ورؤية الوالدين.",
-        "A playroom of arches, pastel colours and curved shelving, planned for children’s movement and parental sightlines."
-      ],
-      "areaSqm": 190,
-      "alt": [
-        "غرفة لعب ديالا بالأقواس والألوان الباستيل",
-        "Daiala playroom with arches and pastel colours"
-      ]
-    },
-    {
-      "name": [
-        "تسفيفة درايف ثرو",
-        "Tasfifa Drive-Thru"
-      ],
-      "photo": "tasfifa-drive-thru.jpg",
-      "region": "AE",
-      "category": "commercial",
-      "scope": [
-        "تصميم واجهة وتنفيذ",
-        "Drive-thru facade & fit-out"
-      ],
-      "summary": [
-        "درايف ثرو بواجهة منحنية وحلقة ضوئية تحمل العلامة؛ صُمم لحركة السيارات السريعة.",
-        "A drive-thru with a curved facade and a illuminated brand ring, planned around quick vehicle movement."
-      ],
-      "areaSqm": 95,
-      "alt": [
-        "واجهة تسفيفة درايف ثرو",
-        "Tasfifa drive-thru facade"
-      ]
-    },
-    {
-      "name": [
-        "مساحة عمل مشتركة",
-        "Coworking Studio"
-      ],
-      "photo": "cowork-space.jpg",
-      "region": "QA",
-      "category": "workplace",
-      "scope": [
-        "تصميم مساحة عمل",
-        "Coworking design"
-      ],
-      "summary": [
-        "مساحة عمل مشتركة بأقواس بيضاء ومكاتب مفتوحة وغرف اجتماعات زجاجية، بهوية بصرية موحدة.",
-        "A coworking space with white arches, open desks and glass meeting rooms, tied together by one visual identity."
-      ],
-      "areaSqm": 240,
-      "alt": [
-        "مساحة عمل مشتركة بأقواس بيضاء",
-        "Coworking studio with white arches"
-      ]
-    },
-    {
-      "name": [
-        "مكتب تسويق عقاري",
-        "Real Estate Marketing Office"
-      ],
-      "photo": "real-estate-office.jpg",
-      "region": "AE",
-      "category": "workplace",
-      "scope": [
-        "تصميم وتنفيذ مكتب",
-        "Office design & fit-out"
-      ],
-      "summary": [
-        "مكتب تسويق عقاري بمكاتب مفتوحة وجدار علامة وإضاءة خطية، مع منطقة استقبال دافئة.",
-        "A real-estate marketing office with open desks, a brand wall and linear lighting, balanced by a warm reception area."
-      ],
-      "areaSqm": 160,
-      "alt": [
-        "مكتب تسويق عقاري بجدار علامة",
-        "Real estate marketing office with a brand wall"
-      ]
-    },
-    {
-      "name": [
-        "وكالة سوشيال ميديا",
-        "Social Media Agency"
-      ],
-      "photo": "social-media-agency.jpg",
-      "region": "AE",
-      "category": "workplace",
-      "scope": [
-        "تصميم مقر وكالة",
-        "Agency workplace design"
-      ],
-      "summary": [
-        "مقر وكالة بمساحة مفتوحة وغرف زجاجية ومنطقة ضيافة، مع ألوان وهوية بصرية داخل المساحة.",
-        "An agency headquarters with open workspace, glass rooms and a hospitality zone, carrying the brand palette into the interior."
-      ],
-      "areaSqm": 280,
-      "alt": [
-        "مقر وكالة سوشيال ميديا بمساحة مفتوحة",
-        "Social media agency open workspace"
-      ]
-    },
-    {
-      "name": [
-        "مجلس كلاسيك — العراق",
-        "Classical Majlis — Iraq"
-      ],
-      "photo": "iraqi-majlis.jpg",
-      "region": "IQ",
-      "category": "residential",
-      "scope": [
-        "تصميم مجلس كلاسيكي",
-        "Classical majlis design"
-      ],
-      "summary": [
-        "مجلس كلاسيكي بزخارف جبسية وثريات وأثاث مخملي، صُمم لاستقبال الضيوف على الطريقة العراقية.",
-        "A classical majlis with plaster ornament, chandeliers and velvet seating, designed for Iraqi-style hospitality."
-      ],
-      "areaSqm": 90,
-      "alt": [
-        "مجلس كلاسيكي عراقي بزخارف جبسية",
-        "Iraqi classical majlis with plaster ornament"
-      ]
-    },
-    {
-      "name": [
-        "مطبخ عراقي",
-        "Iraqi Kitchen"
-      ],
-      "photo": "iraqi-kitchen.jpg",
-      "region": "IQ",
+        "شقة جنة — القاهرة الجديدة",
+        "Janna Residence — New Cairo"
+      ],
+      "photo": "janna-cairo-living.jpg",
+      "region": "EG",
       "category": "fitout",
       "scope": [
-        "تصميم وتنفيذ مطبخ",
-        "Kitchen design & fit-out"
+        "تشطيب وتصميم داخلي",
+        "Interior fit-out"
       ],
       "summary": [
-        "مطبخ بوحدات فاتحة وأسطح رخامية وإضاءة مخفية، مع تخزين عملي لاستخدام عائلي كثيف.",
-        "A kitchen with pale units, marble surfaces and concealed lighting, with practical storage for a busy family."
+        "شقة عائلية في كمبوند جنة بتشطيب هادئ وخامات دافئة؛ رُوعي فيها التخزين والإضاءة اليومية ومساحات الاستقبال.",
+        "A family apartment in Janna with calm finishes and warm materials, shaped around storage, everyday light and generous reception spaces."
       ],
-      "areaSqm": 30,
+      "areaSqm": 185,
+      "featured": true,
+      "district": [
+        "القاهرة الجديدة",
+        "New Cairo"
+      ],
+      "compound": [
+        "جنة",
+        "Janna"
+      ],
       "alt": [
-        "مطبخ عراقي بوحدات فاتحة",
-        "Iraqi kitchen with pale units"
-      ]
-    },
-    {
-      "name": [
-        "تنسيق BIM — برج تجاري",
-        "Commercial Tower BIM Coordination"
-      ],
-      "photo": "qa-bim-tower.jpg",
-      "region": "QA",
-      "category": "bim",
-      "scope": [
-        "تنسيق BIM و Clash Detection",
-        "BIM coordination & clash detection"
-      ],
-      "summary": [
-        "نموذج منسّق LOD 350 لبرج تجاري: إنشاءات، واجهات، MEP وأسقف، مع تقرير تعارضات وحلول معتمدة.",
-        "A coordinated LOD 350 model for a commercial tower — structure, facades, MEP and ceilings — with clash reports and resolved solutions."
-      ],
-      "areaSqm": 42000,
-      "city": [
-        "الدوحة",
-        "Doha"
-      ],
-      "engineeringRecord": true,
-      "alt": [
-        "نموذج BIM لبرج تجاري",
-        "BIM model of a commercial tower"
-      ]
-    },
-    {
-      "name": [
-        "هيكل خرساني — Revit",
-        "Structural Frame — Revit"
-      ],
-      "photo": "revit-structural-frame.jpg",
-      "region": "EG",
-      "category": "bim",
-      "scope": [
-        "نمذجة إنشائية LOD 400",
-        "Structural modelling LOD 400"
-      ],
-      "summary": [
-        "نمذجة إنشائية تفصيلية للهيكل الخرساني تشمل الأعمدة والكمرات والبلاطات وتفاصيل التسليح.",
-        "Detailed structural modelling of a concrete frame including columns, beams, slabs and reinforcement details."
-      ],
-      "areaSqm": 18000,
-      "city": [
-        "القاهرة",
-        "Cairo"
-      ],
-      "engineeringRecord": true,
-      "alt": [
-        "هيكل خرساني منمذج في Revit",
-        "Concrete frame modelled in Revit"
-      ]
-    },
-    {
-      "name": [
-        "MEP — مبنى تجاري",
-        "Commercial Building MEP"
-      ],
-      "photo": "eg-mall-mep.jpg",
-      "region": "EG",
-      "category": "mep",
-      "scope": [
-        "تصميم MEP متكامل",
-        "Integrated MEP design"
-      ],
-      "summary": [
-        "تصميم الكهرباء والتكييف والسباكة والحريق لمبنى تجاري، مع حصر كميات وتنسيق مع الإنشاءات.",
-        "Electrical, HVAC, plumbing and fire design for a commercial building, with quantity take-off and coordination against the structure."
-      ],
-      "areaSqm": 24000,
-      "city": [
-        "الإسكندرية",
-        "Alexandria"
-      ],
-      "engineeringRecord": true,
-      "alt": [
-        "تنسيق خدمات MEP لمبنى تجاري",
-        "MEP coordination for a commercial building"
-      ]
-    },
-    {
-      "name": [
-        "HVAC — منشأة طبية",
-        "HVAC — Healthcare Facility"
-      ],
-      "photo": "hvac-equipment.jpg",
-      "region": "SA",
-      "category": "mep",
-      "scope": [
-        "تصميم HVAC وتنسيق",
-        "HVAC design & coordination"
-      ],
-      "summary": [
-        "تصميم أنظمة تكييف لمنشأة طبية بضغوط ومسارات هواء نظيف، مع مراعاة غرف العزل والتعقيم.",
-        "HVAC design for a healthcare facility with pressure regimes and clean-air routes, accounting for isolation and sterilization rooms."
-      ],
-      "areaSqm": 12000,
-      "city": [
-        "جدة",
-        "Jeddah"
-      ],
-      "engineeringRecord": true,
-      "alt": [
-        "وحدة تكييف على سطح منشأة طبية",
-        "Rooftop HVAC unit at a healthcare facility"
-      ]
-    },
-    {
-      "name": [
-        "تشطيب وتجهيز داخلي لمشروع فندق ساحلي",
-        "Resort Fit-Out & Interior Execution"
-      ],
-      "photo": "om-resort-mep.jpg",
-      "region": "OM",
-      "category": "fitout",
-      "scope": [
-        "تنفيذ وتجهيز داخلي",
-        "Interior fit-out & execution"
-      ],
-      "summary": [
-        [
-          "تشطيب وتجهيز داخلي لمشروع فندق ساحلي بخامات بحريّة وإضاءة موروثة؛ نُفّذت الفراغات الداخلية وفق تفاصيل التصميم.",
-          "Interior fit-out for a coastal resort with maritime materials and inherited lighting, executed room by room."
-        ],
-        [
-          "Interior fit-out for a coastal resort with maritime materials and inherited lighting, executed room by room."
-        ]
-      ],
-      "areaSqm": 260,
-      "city": [
-        [
-          "عُمان",
-          "Oman"
-        ]
-      ]
-    },
-    {
-      "name": [
-        "مطعم منارة",
-        "Barjeel Restaurant"
-      ],
-      "photo": "bh-restaurant.jpg",
-      "region": "BH",
-      "category": "commercial",
-      "scope": [
-        "تصميم وتنفيذ مطعم",
-        "Restaurant design & fit-out"
-      ],
-      "summary": [
-        [
-          "مطعم بفضاء واسع وجدران تحاكية داخلية وجلسات مفتوحة؛ صُمم ليستوعب العائلات مع الحفاظ على هوية المكان.",
-          "A restaurant with generous space, evocative internal walls and open seating, planned for families."
-        ],
-        [
-          "A restaurant with generous space, evocative internal walls and open seating, planned for families."
-        ]
-      ],
-      "areaSqm": 180,
-      "city": [
-        [
-          "البحرين",
-          "Bahrain"
-        ]
-      ]
-    },
-    {
-      "name": [
-        "تنسيق BIM — مولى الكويت",
-        "Kuwait Mall — BIM Coordination"
-      ],
-      "photo": "kw-bim-mall.jpg",
-      "region": "KW",
-      "category": "bim",
-      "scope": [
-        "تنسيق BIM و Clash Detection",
-        "BIM coordination & clash detection"
-      ],
-      "summary": [
-        [
-          "نموذج BIM منسّق لمولى الكويت يتضمن الأنفاق والطوابق والممرات والخدمات المشتركة مع تقرير تعارضات وحلول.",
-          "A coordinated BIM model for Kuwait Mall covering basements, levels, corridors and shared services with a clash report and resolved solutions."
-        ],
-        [
-          "A coordinated BIM model for Kuwait Mall covering basements, levels, corridors and shared services with a clash report and resolved solutions."
-        ]
-      ],
-      "areaSqm": 52000,
-      "engineeringRecord": true,
-      "city": [
-        [
-          "مدينة الكويت",
-          "Kuwait City"
-        ]
-      ]
-    },
-    {
-      "name": [
-        "برج سعودي — تنسيق BIM",
-        "Saudi Tower BIM Coordination"
-      ],
-      "photo": "sa-bim-tower.jpg",
-      "region": "SA",
-      "category": "bim",
-      "scope": [
-        "تنسيق BIM و Clash Detection",
-        "BIM coordination & clash detection"
-      ],
-      "summary": [
-        [
-          "نموذج BIM منسّق برج سعودي شامل الأنفاق والطوابق والخدمات المشتركة مع حصر كميات وتقرير تعارضات.",
-          "A comprehensive BIM model of a Saudi tower covering basements, levels and shared services with quantity take-off and clash reporting."
-        ],
-        [
-          "A comprehensive BIM model of a Saudi tower covering basements, levels and shared services with quantity take-off and clash reporting."
-        ]
-      ],
-      "areaSqm": 88000,
-      "engineeringRecord": true,
-      "city": [
-        [
-          "الرياض",
-          "Riyadh"
-        ]
+        "صالة شقة جنة بالقاهرة الجديدة بعد التشطيب",
+        "Completed Janna New Cairo living room"
       ]
     }
   ]

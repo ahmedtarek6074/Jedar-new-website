@@ -140,7 +140,7 @@ function ProjectCard({p, ar, onSelect}) {
   const place = projectPlace(p, i);
   const img = photos[`./assets/${p.photo}`];
   const area = Number.isFinite(p.areaSqm) && p.areaSqm > 0 ? `≈ ${new Intl.NumberFormat(ar ? 'ar-EG' : 'en').format(p.areaSqm)} ${ar ? 'م²' : 'm²'}` : '';
-  const title = String(p.name[i] || '').split(' — ')[0];
+  const title = (p.typeLabel && p.typeLabel[i]) || String(p.name[i] || '').split(' — ')[0];
   const ariaLabel = [title, place, area].filter(Boolean).join(ar ? '، ' : ', ');
   return (
     <button

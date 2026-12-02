@@ -1,7 +1,7 @@
 import React, {useId, useState} from 'react';
 import {FiChevronsLeft, FiChevronsRight} from 'react-icons/fi';
-import design from './assets/janna3-design-living.jpg';
-import execution from './assets/janna3-after-living.jpg';
+import design from './assets/studio-work-7.jpg';
+import execution from './assets/bakery-lines.jpg';
 
 export function CoordinationStudy({ar}) {
   const [split, setSplit] = useState(50);
@@ -12,8 +12,8 @@ export function CoordinationStudy({ar}) {
     <section className="coord-study wrap" aria-labelledby={id + '-title'}>
       <div className="study-intro">
         <span className="kicker">{ar ? 'من الرندر إلى الموقع' : 'Design versus execution'}</span>
-        <h2 id={id + '-title'}>{ar ? 'جنة 3: نفس المساحة، كما صُممت وكما نُفّذت' : 'Janna 3: the same room, designed and delivered'}</h2>
-        <p>{ar ? 'حرّك الفاصل لمقارنة رندر التصميم بصورة الموقع بعد التشطيب — نفس الجلسات والألوان والإضاءة، لكن بخامات حقيقية وتفاصيل منفذة.' : 'Slide across the same view to compare the design render with the completed site photograph — the same seating, colours and lighting, now built in real materials.'}</p>
+        <h2 id={id + '-title'}>{ar ? 'تصميم مخبز قوت' : 'Inside Quot Bakery'}</h2>
+        <p>{ar ? 'حرّك الفاصل لمقارنة رندر التصميم بصورة التنفيذ — Commercial interiors designed around the visitor.' : 'Slide across the same view to compare the design with the finished execution — commercial interiors designed around the visitor.'}</p>
         <ul className="study-key">
           <li><i className="key-design" />{ar ? 'لوحة التصميم' : 'Design package'}</li>
           <li><i className="key-built" />{ar ? 'تنفيذ وتسليم' : 'Built & handed over'}</li>

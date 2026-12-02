@@ -223,7 +223,6 @@ function ProjectModal({project, ar, t, onClose, onInquire}) {
             <span><FiLayers aria-hidden="true" />{project.scope[i]}</span>
           </div>
           <p>{project.summary[i]}</p>
-          {project.photo==='hvac-equipment.jpg' && <a className="text-link" href="https://commons.wikimedia.org/wiki/File:130420-F-ZZ999-101_(15718415681),_rooftop_HVAC.jpg" target="_blank" rel="noopener noreferrer">{ar?'مصدر الصورة التوضيحية':'Reference photograph'} · Wikimedia Commons</a>}
           {project.category === 'bim' && <section className="bim-refs"><h3>{ar ? 'نماذج مرجعية من Autodesk' : 'Autodesk reference models'}</h3>
             {[
               ['Revit','revit-example','https://help.autodesk.com/cloudhelp/2026/ENU/Revit-GetStarted/files/GUID-61EF2F22-3A1F-4317-B925-1E85F138BE88.htm'],

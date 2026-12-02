@@ -729,7 +729,7 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
                   onError={(event) => { event.currentTarget.style.display = 'none'; }}
                 />
               )}
-              <strong>{partner.name[i]}</strong>
+              <strong className={partner.logo ? undefined : 'partner-word'}>{partner.name[i]}</strong>
             </li>
           ))}
         </ul>

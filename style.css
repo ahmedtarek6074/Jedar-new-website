@@ -1886,6 +1886,7 @@ img, picture, svg, video, canvas { max-width: 100%; height: auto; }
   .partner-marks li { padding: 9px 4px !important; min-height: 58px !important; }
   .partner-marks img { max-width: 3.8rem !important; height: 1.25rem !important; }
   .partner-marks li strong { font-size: 9px !important; }
+  .partner-marks li strong.partner-word { font-size: 10px !important; }
   /* process */
   .flow-chart { grid-template-columns: 1fr !important; }
   .process-stages li { padding-block: 12px !important; }
@@ -1898,5 +1899,6 @@ img, picture, svg, video, canvas { max-width: 100%; height: auto; }
   .partner-marks { grid-template-columns: repeat(3, 1fr) !important; }
   .partner-marks img { max-width: 3.4rem !important; height: 1.15rem !important; }
   .partner-marks li strong { font-size: 9px !important; }
+  .partner-marks li strong.partner-word { font-size: 9.5px !important; }
   .leadership-stats { grid-template-columns: repeat(2, 1fr) !important; }
 }

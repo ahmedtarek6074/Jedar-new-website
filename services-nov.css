@@ -154,5 +154,5 @@ main:has(.feature)>section+section{border-block-start:1px solid #c6bcae}
 .key-design{background:#e9e1d2}.key-built{background:#cfe2d6}
 .coord-study .study-key i{width:22px;height:10px;border-radius:2px}
 .coord-study .study-tags span{font-size:clamp(11px,1.1vw,13px);font-weight:750;letter-spacing:.02em}
-.partner-marks{gap:1.25rem 1.75rem}.partner-marks li{padding:.6rem .15rem}.partner-marks img{max-width:6.6rem;height:2.65rem;margin-bottom:.5rem}
+.partner-marks{gap:1.25rem 1.75rem}.partner-marks li{padding:.6rem .15rem}.partner-marks img{max-width:5.4rem;height:2.1rem;margin-bottom:.5rem}
 @media(max-width:650px){.coord-study .study-stage{aspect-ratio:1.32}.partner-marks{gap:.9rem}}

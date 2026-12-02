@@ -723,7 +723,7 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
         <ul className="partner-marks" aria-label={t.partners}>
           {company.partners.map((partner) => (
             <li key={partner.name[1]}>
-              {partner.logo && <img src={partner.logo} alt="" loading="lazy" decoding="async" width="144" height="66" />}
+              {partner.logo && <img src={partner.logo} alt="" loading="lazy" decoding="async" width="110" height="50" />}
               <strong>{partner.name[i]}</strong>
               <span>{partner.country[i]}</span>
             </li>

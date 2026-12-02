@@ -46,8 +46,8 @@
   padding: 1.35rem .25rem;
 }
 .partner-marks img {
-  width: min(8.75rem, 85%);
-  height: 3.6rem;
+  width: min(5.5rem, 80%);
+  height: 2.1rem;
   object-fit: contain;
   margin-block: auto 1rem;
 }

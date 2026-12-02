@@ -532,7 +532,8 @@
       "sector": [
         "مجتمعات عمرانية",
         "Urban Development"
-      ]
+      ],
+      "logo": "/partners/sodic.png"
     },
     {
       "name": [
@@ -546,7 +547,8 @@
       "sector": [
         "تطوير عمراني",
         "Master Developments"
-      ]
+      ],
+      "logo": "/partners/emaar-misr.svg"
     },
     {
       "name": [
@@ -560,7 +562,8 @@
       "sector": [
         "مشاريع سكنية كبرى",
         "Giga-Projects"
-      ]
+      ],
+      "logo": "/partners/roshn.png"
     },
     {
       "name": [
@@ -604,7 +607,8 @@
       "sector": [
         "ضيافة وتطوير",
         "Hospitality & Retail"
-      ]
+      ],
+      "logo": "/partners/emaar.svg"
     },
     {
       "name": [
@@ -618,7 +622,8 @@
       "sector": [
         "تطوير مستدام",
         "Sustainable Urbanism"
-      ]
+      ],
+      "logo": "/partners/msheireb.png"
     },
     {
       "name": [
@@ -632,7 +637,8 @@
       "sector": [
         "بنية تحتية وعمران",
         "Infrastructure & Real Estate"
-      ]
+      ],
+      "logo": "/partners/qatari-diar.svg"
     },
     {
       "name": [
@@ -646,7 +652,8 @@
       "sector": [
         "سياحة وضيافة",
         "Tourism & Hospitality"
-      ]
+      ],
+      "logo": "/partners/omran.svg"
     },
     {
       "name": [
@@ -660,7 +667,8 @@
       "sector": [
         "واجهات بحرية",
         "Waterfront Developments"
-      ]
+      ],
+      "logo": "/partners/al-mouj.svg"
     },
     {
       "name": [
@@ -674,7 +682,53 @@
       "sector": [
         "مقاولات عامة",
         "General contracting"
-      ]
+      ],
+      "logo": "/partners/ashada.png"
+    },
+    {
+      "name": [
+        "ميفيديا",
+        "Mivida"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "تطوير عقاري / كمبوند",
+        "Real Estate / Compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "وصال",
+        "Wasal"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "تطوير عقاري / كمبوند",
+        "Real Estate / Compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "جنة",
+        "Janna"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "تطوير عقاري / كمبوند",
+        "Real Estate / Compound"
+      ],
+      "compound": true
     }
   ],
   "projects": [

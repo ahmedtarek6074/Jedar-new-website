@@ -1837,3 +1837,65 @@ footer address {
 @media (max-width: 680px) {
   .partner-marks { grid-template-columns: repeat(3, 1fr); }
 }
+/* =============================================================
+   Responsive + smaller sizes layer (appended last)
+   Goal: everything scales down, especially on mobile.
+   ============================================================= */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+img, picture, svg, video, canvas { max-width: 100%; height: auto; }
+.wrap { width: min(1120px, 92%); }
+
+/* Slightly tighter containers + smaller base sizing */
+.section-pad { padding-block: clamp(32px, 5vw, 72px); }
+.partners-band { padding-block: clamp(28px, 4vw, 64px); gap: 20px; }
+.leadership-grid { max-width: 1080px; }
+
+/* ---- Mobile: smaller sizes, simpler layout ---- */
+@media (max-width: 768px) {
+  html { font-size: 15px; }
+  body { line-height: 1.6; }
+  .wrap { width: min(100%, 94vw); }
+  h1 { font-size: clamp(26px, 7vw, 44px) !important; line-height: 1.15 !important; }
+  h2 { font-size: clamp(22px, 5.5vw, 34px) !important; }
+  h3 { font-size: clamp(16px, 4.2vw, 22px) !important; }
+  p, li, .process-stages p, .leader-card p, .about-copy p, .hero-lead { font-size: 14px !important; line-height: 1.55 !important; }
+  .kicker { font-size: 11px !important; }
+  .feature { min-height: 70svh !important; }
+  .feature h1, .page-hero h1 { font-size: clamp(28px, 8vw, 46px) !important; }
+  .hero-inner { padding-block: 96px 28px !important; }
+  .hero-actions a { padding: 10px 16px !important; font-size: 13px !important; }
+  /* stats smaller */
+  .stats-bar { padding-block: 16px !important; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 12px !important; padding-block: 16px !important; }
+  .stat-item strong { font-size: clamp(18px, 5vw, 26px) !important; }
+  .stat-item span { font-size: 11px !important; }
+  /* cards smaller */
+  .card { border-radius: 12px !important; }
+  .detail { padding: 12px !important; }
+  .detail h3 { font-size: 15px !important; }
+  .card-tags small { font-size: 10px !important; padding: 2px 7px !important; }
+  /* leadership */
+  .leadership-grid { grid-template-columns: 1fr !important; gap: 12px !important; max-width: 100% !important; }
+  .leader-copy { padding: 12px 14px 16px !important; }
+  .leadership-stats { grid-template-columns: repeat(2, 1fr) !important; gap: 8px !important; }
+  .leadership-stats strong { font-size: 18px !important; }
+  .leadership-stats span { font-size: 11px !important; }
+  /* partners smaller */
+  .partner-marks { grid-template-columns: repeat(2, 1fr) !important; gap: 8px !important; }
+  .partner-marks li { padding: 8px 6px !important; }
+  .partner-marks img { max-width: 4.4rem !important; height: 1.7rem !important; }
+  .partner-marks li strong { font-size: 11px !important; }
+  /* process */
+  .flow-chart { grid-template-columns: 1fr !important; }
+  .process-stages li { padding-block: 12px !important; }
+  /* buttons */
+  .btn-primary, .btn-outline, .calc-btn { padding: 10px 16px !important; font-size: 13px !important; }
+}
+
+/* extra small phones */
+@media (max-width: 400px) {
+  .partner-marks { grid-template-columns: repeat(2, 1fr) !important; }
+  .partner-marks img { max-width: 3.6rem !important; height: 1.4rem !important; }
+  .leadership-stats { grid-template-columns: 1fr !important; }
+}

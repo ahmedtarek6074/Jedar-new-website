@@ -1028,7 +1028,7 @@
         "جنة 3 — تصميم وتفاصيل تنفيذية",
         "Janna 3 — Design & Shop Drawings"
       ],
-      "photo": "janna3-design-living.jpg",
+      "photo": "revit-structural-frame.jpg",
       "region": "EG",
       "category": "bim",
       "scope": [
@@ -1049,8 +1049,8 @@
         "Janna 3"
       ],
       "alt": [
-        "رندر تصميم صالة شقة جنة 3",
-        "Design render for the Janna 3 living room"
+        "مخرجات Revit من برنامج التصميم الهندسي",
+        "Revit output from a BIM authoring tool"
       ],
       "typeLabel": [
         "شقة عصرية",
@@ -1980,7 +1980,7 @@
         "تنسيق BIM — برج تجاري",
         "Commercial Tower BIM Coordination"
       ],
-      "photo": "qa-bim-tower.jpg",
+      "photo": "revit-structural-frame.jpg",
       "region": "QA",
       "category": "bim",
       "scope": [
@@ -1998,8 +1998,8 @@
       ],
       "engineeringRecord": true,
       "alt": [
-        "نموذج BIM لبرج تجاري",
-        "BIM model of a commercial tower"
+        "مخرجات Revit من برنامج التصميم الهندسي",
+        "Revit output from a BIM authoring tool"
       ],
       "typeLabel": [
         "بي إم",
@@ -2029,8 +2029,8 @@
       ],
       "engineeringRecord": true,
       "alt": [
-        "هيكل خرساني منمذج في Revit",
-        "Concrete frame modelled in Revit"
+        "مخرجات Revit من برنامج التصميم الهندسي",
+        "Revit output from a BIM authoring tool"
       ],
       "typeLabel": [
         "بي إم",
@@ -2170,7 +2170,7 @@
         "تنسيق BIM — مولى الكويت",
         "Kuwait Mall — BIM Coordination"
       ],
-      "photo": "kw-bim-mall.jpg",
+      "photo": "revit-structural-frame.jpg",
       "region": "KW",
       "category": "bim",
       "scope": [
@@ -2197,6 +2197,10 @@
       "typeLabel": [
         "بي إم",
         "BIM"
+      ],
+      "alt": [
+        "مخرجات Revit من برنامج التصميم الهندسي",
+        "Revit output from a BIM authoring tool"
       ]
     },
     {
@@ -2204,7 +2208,7 @@
         "برج سعودي — تنسيق BIM",
         "Saudi Tower BIM Coordination"
       ],
-      "photo": "sa-bim-tower.jpg",
+      "photo": "revit-structural-frame.jpg",
       "region": "SA",
       "category": "bim",
       "scope": [
@@ -2231,6 +2235,10 @@
       "typeLabel": [
         "بي إم",
         "BIM"
+      ],
+      "alt": [
+        "مخرجات Revit من برنامج التصميم الهندسي",
+        "Revit output from a BIM authoring tool"
       ]
     }
   ],

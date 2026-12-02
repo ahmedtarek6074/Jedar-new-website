@@ -1,7 +1,7 @@
 import React, {useEffect, useId, useRef, useState} from 'react';
 import {
   FiMenu, FiX, FiMail, FiGlobe, FiGrid, FiCompass, FiArrowUpRight,
-  FiPhone, FiBriefcase, FiHome, FiLayers, FiChevronRight
+  FiPhone, FiBriefcase, FiHome, FiLayers, FiChevronRight, FiDivideSquare
 } from 'react-icons/fi';
 import {
   FaWhatsapp, FaInstagram, FaLinkedinIn, FaBehance, FaTiktok, FaFacebookF, FaSnapchatGhost
@@ -70,6 +70,7 @@ export function Header({ar, t, page, onNavigate, onLanguage}) {
     ['home', ar ? 'الرئيسية' : 'Home', FiHome],
     ['about', t.about, FiCompass],
     ['services', t.services, FiLayers],
+    ['calculator', t.calculator, FiDivideSquare],
     ['projects', t.projects, FiGrid],
     ['careers', t.careers, FiBriefcase]
   ];
@@ -220,6 +221,7 @@ export function Footer({ar, t, onNavigate}) {
               ['home', ar ? 'الرئيسية' : 'Home'],
               ['about', t.about],
               ['services', t.services],
+              ['calculator', t.calculator],
               ['projects', t.projects],
               ['careers', t.careers],
               ['contact', ar ? 'تواصل معنا' : 'Contact']

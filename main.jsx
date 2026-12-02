@@ -5,13 +5,14 @@ import {createRoot} from 'react-dom/client';
 import company from './company.json';
 import {AboutPage, CareersHeader} from './StudioStories';
 import {CoordinationStudy} from './CoordinationStudy';
+import {CalculatorPage} from './FinishingCalculator';
 import {Header, CtaBanner, Footer} from './Frame';
 import '@fontsource-variable/cairo';
 import '@fontsource-variable/plus-jakarta-sans';
 import {
   FiChevronRight, FiArrowDown, FiArrowUp, FiArrowUpRight, FiMapPin, FiSliders, FiPenTool,
   FiLayers, FiTool, FiMail, FiCheck, FiX, FiPhone, FiSend,
-  FiHome, FiCompass, FiZap, FiBox, FiCpu, FiBriefcase, FiUploadCloud, FiFileText
+  FiHome, FiCompass, FiZap, FiBox, FiCpu, FiBriefcase, FiUploadCloud, FiFileText, FiDivideSquare
 } from 'react-icons/fi';
 import {FaWhatsapp} from 'react-icons/fa';
 import './style.css';
@@ -19,11 +20,12 @@ import './portfolio.css';
 import './refinements.css';
 import './services-nov.css';
 
-const PAGES = ['home', 'about', 'services', 'projects', 'careers', 'contact'];
+const PAGES = ['home', 'about', 'services', 'calculator', 'projects', 'careers', 'contact'];
 
 const words = {
   ar: {
     services: 'خدماتنا',
+    calculator: 'احسب التشطيب',
     careers: 'الوظائف',
     partners: 'شركاؤنا وعملاؤنا',
     brand: company.name.ar,
@@ -42,6 +44,7 @@ const words = {
   },
   en: {
     services: 'Services',
+    calculator: 'Estimate',
     careers: 'Careers',
     partners: 'Partners & Clients',
     brand: company.name.en,
@@ -60,7 +63,7 @@ const words = {
   }
 };
 
-const portfolio = company.projects.filter(p => p.post || p.sourceUrl || p.archivePhoto || p.engineeringRecord);
+const portfolio = company.projects.filter(p => p.photo);
 
 const marketFor = project => project.region || 'unknown';
 
@@ -101,7 +104,8 @@ const serviceIcons = {
   zap: FiZap,
   box: FiBox,
   cpu: FiCpu,
-  briefcase: FiBriefcase
+  briefcase: FiBriefcase,
+  calculator: FiDivideSquare
 };
 
 const photos = import.meta.glob('./assets/*.{jpeg,jpg}', {eager: true, import: 'default'});
@@ -125,7 +129,7 @@ function PageHero({kicker, title, lead, photo}) {
 }
 
 function projectPlace(project, languageIndex) {
-  return [project.district?.[languageIndex], project.city?.[languageIndex], regions[project.region]?.[languageIndex]]
+  return [project.compound?.[languageIndex], project.district?.[languageIndex], project.city?.[languageIndex], regions[project.region]?.[languageIndex]]
     .filter(Boolean)
     .join(languageIndex === 0 ? '، ' : ', ');
 }
@@ -135,11 +139,12 @@ function ProjectCard({p, ar, onSelect}) {
   const i = ar ? 0 : 1;
   const place = projectPlace(p, i);
   const img = photos[`./assets/${p.photo}`];
+  const area = Number.isFinite(p.areaSqm) && p.areaSqm > 0 ? `≈ ${new Intl.NumberFormat(ar ? 'ar-EG' : 'en').format(p.areaSqm)} ${ar ? 'م²' : 'm²'}` : '';
   return (
     <button
       type="button"
       className="card" data-fitout={isFitOut(p) || undefined}
-      aria-label={[p.name[i], place, p.scope[i]].filter(Boolean).join(ar ? '، ' : ', ')}
+      aria-label={[p.name[i], place, p.scope[i], area].filter(Boolean).join(ar ? '، ' : ', ')}
       aria-haspopup="dialog"
       onClick={() => onSelect(p)}
     >
@@ -151,8 +156,11 @@ function ProjectCard({p, ar, onSelect}) {
         </div>
       )}
       <div className="detail">
-        {p.engineeringRecord && <small>{ar ? "صورة توضيحية" : "Illustrative image"}</small>}
-        {place && <small><FiMapPin aria-hidden="true" />{place}</small>}
+        <div className="card-tags">
+          {place && <small><FiMapPin aria-hidden="true" />{place}</small>}
+          {area && <small className="card-area">{area}</small>}
+          {p.engineeringRecord && <small>{ar ? "صورة توضيحية" : "Illustrative image"}</small>}
+        </div>
         <h3>{p.name[i]}</h3>
         <span>{p.scope[i]}</span>
       </div>
@@ -211,7 +219,7 @@ function ProjectModal({project, ar, t, onClose, onInquire}) {
           <div className="modal-meta">
             {place && <span><FiMapPin aria-hidden="true" />{place}</span>}
             {Number.isFinite(project.areaSqm) && project.areaSqm > 0 && (
-              <span>{new Intl.NumberFormat(ar ? 'ar-EG' : 'en').format(project.areaSqm)} {ar ? 'م²' : 'm²'}</span>
+              <span>≈ {new Intl.NumberFormat(ar ? 'ar-EG' : 'en').format(project.areaSqm)} {ar ? 'م²' : 'm²'}</span>
             )}
             <span><FiLayers aria-hidden="true" />{project.scope[i]}</span>
           </div>
@@ -269,7 +277,7 @@ function ServiceDirectory({ar, detailed = false, onSelect}) {
             <button type="button" className="service-entry" aria-haspopup="dialog" onClick={() => onSelect(service)}>
               <Icon className="entry-icon" aria-hidden="true" />
               <span className="entry-copy">
-                <strong>{service.title[i]}</strong>
+                <strong>{service.title[i]}{service.featured && <em className="entry-badge">{ar ? 'أداة تفاعلية' : 'Interactive'}</em>}</strong>
                 {detailed && <span>{service.summary[i]}</span>}
               </span>
               <FiChevronRight className="entry-arrow flip-rtl" aria-hidden="true" />
@@ -1070,6 +1078,14 @@ function App() {
     window.scrollTo({top: 0, behavior: 'auto'});
   };
 
+  const selectService = (service) => {
+    if (service?.id === 'calculator') {
+      navigate('calculator');
+      return;
+    }
+    setSelectedService(service);
+  };
+
   useLayoutEffect(() => {
     document.documentElement.lang = lang;
     document.documentElement.dir = ar ? 'rtl' : 'ltr';
@@ -1103,13 +1119,14 @@ function App() {
             t={t}
             onNavigate={navigate}
             onSelectProject={setSelectedProject}
-            onSelectService={setSelectedService}
+            onSelectService={selectService}
           />
         )}
         {page === 'about' && <AboutPage ar={ar} onNavigate={navigate} />}
         {page === 'services' && (
-          <ServicesPage ar={ar} t={t} onNavigate={navigate} onSelectService={setSelectedService} />
+          <ServicesPage ar={ar} t={t} onNavigate={navigate} onSelectService={selectService} />
         )}
+        {page === 'calculator' && <CalculatorPage ar={ar} />}
         {page === 'projects' && (
           <ProjectsPage ar={ar} t={t} onNavigate={navigate} onSelectProject={setSelectedProject} />
         )}

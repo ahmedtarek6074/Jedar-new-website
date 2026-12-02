@@ -4,6 +4,8 @@ import company from './company.json';
 import {CtaBanner} from './Frame';
 import practicePhoto from './assets/fitout-hq.jpg';
 import drawingDesk from './assets/shop-drawings.jpg';
+import ahmedTarek from './assets/ahmed-tarek.jpg';
+import ahmedAdel from './assets/ahmed-adel.jpg';
 import './studio-stories.css';
 
 const stages = [
@@ -38,7 +40,25 @@ export function AboutPage({ar, onNavigate}) {
       </section>
       <section className="wrap section-pad leadership"><h2>{ar ? 'قيادة جدار' : 'Studio leadership'}</h2>
         <p>{ar ? 'تأسست جدار عام 2018. يجمع فريقنا اليوم أكثر من 45 موظفًا يعملون معًا من التصميم الأولي إلى تسليم الموقع.' : 'Founded in 2018, Jedar brings together a team of 45+ people, from early design through site handover.'}</p>
-        <div><article><h3>{ar ? 'أحمد طارق المشد' : 'Ahmed Tarek Elmashad'}</h3>{ar ? 'شريك مؤسس ورئيس تنفيذي' : 'Co-founder & CEO'}</article><article><h3>{ar ? 'أحمد عادل المرسي' : 'Ahmed Adel Elmorsy'}</h3>{ar ? 'شريك مؤسس ومدير تنفيذ المواقع والتشطيبات' : 'Co-founder & Director of Site Execution and Fit-Out'}</article></div>
+        <div className="leadership-grid">
+          <article className="leader-card">
+            <figure className="leader-photo"><img src={ahmedTarek} alt={ar ? 'أحمد طارق المشد، شريك مؤسس ورئيس تنفيذي' : 'Ahmed Tarek Elmashad, Co-founder & CEO'} loading="lazy" /></figure>
+            <div className="leader-copy">
+              <span className="leader-role">{ar ? 'شريك مؤسس ورئيس تنفيذي' : 'Co-founder & CEO'}</span>
+              <h3>{ar ? 'أحمد طارق المشد' : 'Ahmed Tarek Elmashad'}</h3>
+              <p>{ar ? 'يقود التصميم والهندسة وعلاقات العملاء من الفكرة الأولى حتى قرار التنفيذ.' : 'Leads design, engineering and client relationships from the first concept to the build decision.'}</p>
+            </div>
+          </article>
+          <article className="leader-card">
+            <figure className="leader-photo"><img src={ahmedAdel} alt={ar ? 'أحمد عادل المرسي، شريك مؤسس ومدير تنفيذ المواقع والتشطيبات' : 'Ahmed Adel Elmorsy, Co-founder & Director of Site Execution and Fit-Out'} loading="lazy" /></figure>
+            <div className="leader-copy">
+              <span className="leader-role">{ar ? 'شريك مؤسس ومدير تنفيذ المواقع والتشطيبات' : 'Co-founder & Director of Site Execution and Fit-Out'}</span>
+              <h3>{ar ? 'أحمد عادل المرسي' : 'Ahmed Adel Elmorsy'}</h3>
+              <p>{ar ? 'يشرف على فرق الموقع والتنفيذ والتشطيبات ويسلّم المشروع بمعايير جدار.' : 'Leads site teams, execution and fit-out, and hands over every project to Jedar’s standards.'}</p>
+            </div>
+          </article>
+        </div>
+        <p className="team-size">{ar ? 'فريق متعدد التخصصات: معماريون، مهندسون إنشائيون، MEP، BIM، ومشرفو تنفيذ.' : 'A multidisciplinary team of architects, structural and MEP engineers, BIM specialists and site supervisors.'}</p>
       </section>
       <section className="studio-process wrap">
         <div>

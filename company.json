@@ -1028,7 +1028,7 @@
         "جنة 3 — تصميم وتفاصيل تنفيذية",
         "Janna 3 — Design & Shop Drawings"
       ],
-      "photo": "revit-structural-frame.jpg",
+      "photo": "shop-drawings.jpg",
       "region": "EG",
       "category": "bim",
       "scope": [
@@ -1049,8 +1049,8 @@
         "Janna 3"
       ],
       "alt": [
-        "مخرجات Revit من برنامج التصميم الهندسي",
-        "Revit output from a BIM authoring tool"
+        "تفاصيل تنفيذية ونجارة لشقة جنة 3",
+        "Shop drawings and joinery details for Janna 3"
       ],
       "typeLabel": [
         "شقة عصرية",
@@ -1980,7 +1980,7 @@
         "تنسيق BIM — برج تجاري",
         "Commercial Tower BIM Coordination"
       ],
-      "photo": "revit-structural-frame.jpg",
+      "photo": "qa-bim-tower.jpg",
       "region": "QA",
       "category": "bim",
       "scope": [
@@ -1996,10 +1996,9 @@
         "الدوحة",
         "Doha"
       ],
-      "engineeringRecord": true,
       "alt": [
-        "مخرجات Revit من برنامج التصميم الهندسي",
-        "Revit output from a BIM authoring tool"
+        "نموذج BIM منسّق لبرج تجاري في الدوحة",
+        "Coordinated BIM model of a commercial tower in Doha"
       ],
       "typeLabel": [
         "بي إم",
@@ -2027,10 +2026,9 @@
         "القاهرة",
         "Cairo"
       ],
-      "engineeringRecord": true,
       "alt": [
-        "مخرجات Revit من برنامج التصميم الهندسي",
-        "Revit output from a BIM authoring tool"
+        "نموذج الهيكل الخرساني في Revit",
+        "Structural concrete frame model in Revit"
       ],
       "typeLabel": [
         "بي إم",
@@ -2058,7 +2056,6 @@
         "الإسكندرية",
         "Alexandria"
       ],
-      "engineeringRecord": true,
       "alt": [
         "تنسيق خدمات MEP لمبنى تجاري",
         "MEP coordination for a commercial building"
@@ -2073,7 +2070,7 @@
         "HVAC — منشأة طبية",
         "HVAC — Healthcare Facility"
       ],
-      "photo": "hvac-equipment.jpg",
+      "photo": "sa-hvac-clinic.jpg",
       "region": "SA",
       "category": "mep",
       "scope": [
@@ -2089,10 +2086,9 @@
         "جدة",
         "Jeddah"
       ],
-      "engineeringRecord": true,
       "alt": [
-        "وحدة تكييف على سطح منشأة طبية",
-        "Rooftop HVAC unit at a healthcare facility"
+        "أنظمة تكييف ومسارات هواء لمنشأة طبية",
+        "HVAC systems and duct routes for a healthcare facility"
       ],
       "typeLabel": [
         "بي إي بي",
@@ -2122,10 +2118,8 @@
       ],
       "areaSqm": 260,
       "city": [
-        [
-          "عُمان",
-          "Oman"
-        ]
+        "عُمان",
+        "Oman"
       ],
       "typeLabel": [
         "تشطيب وتجهيز داخلي لمشروع فندق ساحلي",
@@ -2155,10 +2149,8 @@
       ],
       "areaSqm": 180,
       "city": [
-        [
-          "البحرين",
-          "Bahrain"
-        ]
+        "البحرين",
+        "Bahrain"
       ],
       "typeLabel": [
         "مكان تجاري",
@@ -2170,7 +2162,7 @@
         "تنسيق BIM — مولى الكويت",
         "Kuwait Mall — BIM Coordination"
       ],
-      "photo": "revit-structural-frame.jpg",
+      "photo": "kw-bim-mall.jpg",
       "region": "KW",
       "category": "bim",
       "scope": [
@@ -2187,20 +2179,17 @@
         ]
       ],
       "areaSqm": 52000,
-      "engineeringRecord": true,
       "city": [
-        [
-          "مدينة الكويت",
-          "Kuwait City"
-        ]
+        "مدينة الكويت",
+        "Kuwait City"
       ],
       "typeLabel": [
         "بي إم",
         "BIM"
       ],
       "alt": [
-        "مخرجات Revit من برنامج التصميم الهندسي",
-        "Revit output from a BIM authoring tool"
+        "نموذج تنسيق BIM لمولى الكويت",
+        "BIM coordination model for Kuwait Mall"
       ]
     },
     {
@@ -2208,7 +2197,7 @@
         "برج سعودي — تنسيق BIM",
         "Saudi Tower BIM Coordination"
       ],
-      "photo": "revit-structural-frame.jpg",
+      "photo": "sa-bim-tower.jpg",
       "region": "SA",
       "category": "bim",
       "scope": [
@@ -2225,20 +2214,17 @@
         ]
       ],
       "areaSqm": 88000,
-      "engineeringRecord": true,
       "city": [
-        [
-          "الرياض",
-          "Riyadh"
-        ]
+        "الرياض",
+        "Riyadh"
       ],
       "typeLabel": [
         "بي إم",
         "BIM"
       ],
       "alt": [
-        "مخرجات Revit من برنامج التصميم الهندسي",
-        "Revit output from a BIM authoring tool"
+        "نموذج BIM لبرج في الرياض",
+        "BIM model of a tower in Riyadh"
       ]
     }
   ],

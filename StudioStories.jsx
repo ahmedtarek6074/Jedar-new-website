@@ -12,15 +12,15 @@ import './studio-stories.css';
 const stages = [
   {
     title: ['فهم المكان', 'Read the site'],
-    body: ['نبدأ بزيارة الموقع ومناقشة استخدامات المساحات مع العميل. نحدد أولويات المشروع وحدود الميزانية قبل اتخاذ قرارات التوزيع والخامات.', 'We start with the site and the people who will use it. The brief sets priorities for the layout, the material choices and the budget.']
+    body: ['نزور الموقع ونفهم الاستخدام والأولويات والميزانية قبل أي رسم.', 'We visit the site and agree how the space will be used, the priorities and the budget before drawing.']
   },
   {
     title: ['تنسيق التصميم', 'Coordinate the design'],
-    body: ['نراجع العمارة والإنشاء ومسارات الخدمات معاً. تُترجم القرارات إلى نماذج منسّقة ورسومات تنفيذية يمكن لفريق الموقع العمل بها.', 'Architects and engineers review the structure, service routes and interiors together. Coordinated models and shop drawings give the site team a common set of instructions.']
+    body: ['نراجع العمارة والإنشاء ومسارات الخدمات معًا، ونثبّت القرارات في رسومات تنفيذية.', 'Architecture, structure and service routes are reviewed together, then fixed in shop drawings.']
   },
   {
     title: ['متابعة التنفيذ', 'Follow the work on site'],
-    body: ['نراجع العينات وتفاصيل التشطيبات مع فريق التنفيذ، ونتابع تقدم الأعمال وجودتها حتى المعاينة النهائية والتسليم.', 'We review material samples and finish details with the contractors, track progress on site and walk through the completed spaces at handover.']
+    body: ['نراجع العينات ونتابع الجودة على الموقع حتى التسليم.', 'We review samples, track quality on site and hand over.']
   }
 ];
 
@@ -33,21 +33,21 @@ export function AboutPage({ar, onNavigate}) {
           <div className="practice-intro">
             <span className="kicker kicker-light">{ar ? 'عن جدار' : 'About Jedar'}</span>
             <h1>{ar ? 'مكتب للعمارة والهندسة والتنفيذ' : 'A design practice with a site team'}</h1>
-            <p>{ar ? 'جدار مكتب هندسي مقره دمياط الجديدة. يعمل المعماريون والمهندسون ومشرفو التنفيذ معاً على تصميم المساحات وبنائها وتجهيزها لعملائنا في مصر والخليج.' : 'Jedar is an architecture and engineering practice based in New Damietta. Our architects, engineers and site supervisors work together to design, build and fit out spaces across Egypt and the Gulf.'}</p>
+            <p>{ar ? 'جدار مكتب هندسي في دمياط الجديدة، يعمل فيه المعماريون والمهندسون ومشرفو التنفيذ معًا على التصميم والبناء والتشطيب في مصر والخليج.' : 'Jedar is an architecture and engineering practice in New Damietta. Architects, engineers and site supervisors design, build and fit out spaces across Egypt and the Gulf.'}</p>
             <span className="practice-signature" dir="ltr" lang="en">{company.slogan}</span>
           </div>
           <figure className="practice-photo"><img src={practicePhoto} alt={ar ? 'تفاصيل تشطيب ممر مكاتب بألواح خشبية وسقف مكشوف' : 'A finished office corridor with timber panels and an exposed ceiling'} /></figure>
         </div>
       </section>
       <section className="wrap section-pad leadership"><h2>{ar ? 'قيادة جدار' : 'Studio leadership'}</h2>
-        <p>{ar ? 'تأسست جدار عام 2018. يجمع فريقنا اليوم أكثر من 45 موظفًا يعملون معًا من التصميم الأولي إلى تسليم الموقع.' : 'Founded in 2018, Jedar brings together a team of 45+ people, from early design through site handover.'}</p>
+        <p>{ar ? 'تأسست جدار عام 2018، ويعمل فريقها معًا من التصميم الأولي حتى تسليم الموقع.' : 'Founded in 2018, Jedar works together from early design through site handover.'}</p>
         <div className="leadership-grid">
           <article className="leader-card">
             <figure className="leader-photo"><img src={ahmedTarek} alt={ar ? 'أحمد طارق المشد، شريك مؤسس ورئيس تنفيذي' : 'Ahmed Tarek Elmashad, Co-founder & CEO'} loading="lazy" /></figure>
             <div className="leader-copy">
               <span className="leader-role">{ar ? 'شريك مؤسس ورئيس تنفيذي' : 'Co-founder & CEO'}</span>
               <h3>{ar ? 'م. أحمد طارق المشد' : 'Eng. Ahmed Tarek Elmashad'}</h3>
-              <p>{ar ? 'يقود التصميم والهندسة وعلاقات العملاء من الفكرة الأولى حتى قرار التنفيذ.' : 'Leads design, engineering and client relationships from the first concept to the build decision.'}</p>
+              <p>{ar ? 'يقود التصميم والهندسة وعلاقات العملاء من الفكرة حتى التنفيذ.' : 'Leads design, engineering and client relationships from concept to delivery.'}</p>
             </div>
           </article>
           <article className="leader-card">
@@ -55,7 +55,7 @@ export function AboutPage({ar, onNavigate}) {
             <div className="leader-copy">
               <span className="leader-role">{ar ? 'شريك مؤسس ومدير تنفيذ المواقع والتشطيبات' : 'Co-founder & Director of Site Execution and Fit-Out'}</span>
               <h3>{ar ? 'م. أحمد عادل المرسي' : 'Eng. Ahmed Adel Elmorsy'}</h3>
-              <p>{ar ? 'يشرف على فرق الموقع والتنفيذ والتشطيبات ويسلّم المشروع بمعايير جدار.' : 'Leads site teams, execution and fit-out, and hands over every project to Jedar’s standards.'}</p>
+              <p>{ar ? 'يشرف على فرق الموقع والتنفيذ والتشطيبات حتى التسليم.' : 'Leads site teams, execution and fit-out through handover.'}</p>
             </div>
           </article>
         </div>

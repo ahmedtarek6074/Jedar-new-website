@@ -901,3 +901,21 @@
   .calc-table-wrap { overflow: visible; }
   body { background: #fff; }
 }
+
+/* ---- Lead validation (name + phone) ---- */
+.calc-field.is-invalid > span { color: #a3251d; }
+.calc-field.is-invalid input[type="text"],
+.calc-field.is-invalid input[type="tel"] {
+  border-color: #b3261e;
+  background: #fff7f6;
+  box-shadow: 0 0 0 3px rgba(179, 38, 30, 0.12);
+}
+.calc-field-error {
+  display: block;
+  margin-top: 2px;
+  color: #a3251d !important;
+  font-size: 11.5px !important;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.calc-lead .calc-field-error::before { content: "! "; }

@@ -161,7 +161,6 @@ function ProjectCard({p, ar, onSelect}) {
         <div className="card-tags">
           {place && <small><FiMapPin aria-hidden="true" />{place}</small>}
           {area && <small className="card-area">{area}</small>}
-          {p.engineeringRecord && <small>{ar ? "صورة توضيحية" : "Illustrative image"}</small>}
         </div>
         <h3>{title}</h3>
       </div>
@@ -214,7 +213,6 @@ function ProjectModal({project, ar, t, onClose, onInquire}) {
           )}
         </div>}
         <div className="modal-body">
-          {project.engineeringRecord && <small>{ar ? "صورة توضيحية لنطاق العمل" : "Illustrative image of the project scope"}</small>}
           <span className="kicker">{categories[project.category][i]}</span>
           <h2 id="project-modal-title">{String(project.name[i] || '').split(' — ')[0]}</h2>
           <div className="modal-meta">

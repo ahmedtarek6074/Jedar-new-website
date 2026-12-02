@@ -283,6 +283,30 @@ function RangeField({label, value, min, max, step = 1, unit, onChange}) {
   );
 }
 
+// --- Lead validation: the estimate is only calculated and sent when both pass.
+function normalizePhone(raw) {
+  let digits = String(raw || '').replace(/[\s().-]/g, '');
+  if (digits.startsWith('+')) digits = digits.slice(1);
+  else if (digits.startsWith('00')) digits = digits.slice(2);
+  return digits;
+}
+
+function isValidName(raw) {
+  const value = String(raw || '').trim().replace(/\s+/g, ' ');
+  return value.length >= 3 && value.length <= 80 && !/\d/.test(value) && /[\p{L}]/u.test(value);
+}
+
+function isValidPhone(raw) {
+  const digits = normalizePhone(raw);
+  if (!/^\d{8,15}$/.test(digits)) return false;
+  if (/^(\d)\1+$/.test(digits)) return false;
+  if (/^01[0125]\d{8}$/.test(digits)) return true;   // Egyptian mobile: 010/011/012/015 + 8 digits
+  if (/^201[0125]\d{8}$/.test(digits)) return true;  // +20 Egyptian mobile
+  if (/^0[2-9]\d{7,8}$/.test(digits)) return true;   // Egyptian landline
+  if (/^[1-9]\d{7,14}$/.test(digits)) return true;   // international number
+  return false;
+}
+
 export function CalculatorPage({ar}) {
   const i = ar ? 0 : 1;
   const [step, setStep] = useState(1);
@@ -307,10 +331,12 @@ export function CalculatorPage({ar}) {
   const [decorPackage, setDecorPackage] = useState(false);
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
+  const [fieldErrors, setFieldErrors] = useState({name: '', phone: ''});
   const [status, setStatus] = useState({state: 'idle', message: ''});
   const [report, setReport] = useState(null);
   const [savedUrl, setSavedUrl] = useState('');
   const reportRef = useRef(null);
+  const leadIdRef = useRef('');
 
   const gov = GOVERNORATES.find((item) => item.id === govId) || GOVERNORATES[0];
   const unit = UNITS.find((item) => item.id === unitId) || UNITS[0];
@@ -389,7 +415,7 @@ export function CalculatorPage({ar}) {
     const lines = [
       ar ? 'طلب حاسبة تشطيب — JEDAR' : 'JEDAR finishing estimate request',
       `${ar ? 'الاسم' : 'Name'}: ${name}`,
-      `${ar ? 'الهاتف / واتساب' : 'Phone / WhatsApp'}: ${phone}`,
+      `${ar ? 'الهاتف' : 'Phone'}: ${phone}`,
       `${ar ? 'الموقع' : 'Location'}: ${place}`,
       `${ar ? 'الوحدة' : 'Unit'}: ${unit.name[i]} — ${area} ${ar ? 'م²' : 'm²'}`,
       `${ar ? 'حالة التسليم' : 'Condition'}: ${condition.name[i]}`,
@@ -410,7 +436,8 @@ export function CalculatorPage({ar}) {
   }
 
   async function saveLead() {
-    const id = crypto.randomUUID();
+    const id = leadIdRef.current || crypto.randomUUID();
+    leadIdRef.current = id;
     const text = buildText();
     setStatus({state: 'saving', message: ar ? 'جارٍ تسجيل الطلب في Google Sheets…' : 'Saving your request to Google Sheets…'});
     try {
@@ -432,10 +459,19 @@ export function CalculatorPage({ar}) {
 
   async function calculate(event) {
     event?.preventDefault();
-    if (name.trim().length < 2 || phone.replace(/\D/g, '').length < 8) {
-      setStatus({state: 'error', message: ar ? 'يرجى إدخال الاسم ورقم هاتف صحيح (8 أرقام على الأقل).' : 'Please enter your name and a valid phone number (at least 8 digits).'});
+    const nextErrors = {
+      name: isValidName(name) ? '' : (ar ? 'اكتب الاسم بالكامل (3 أحرف على الأقل، بدون أرقام).' : 'Enter your full name (at least 3 letters, no numbers).'),
+      phone: isValidPhone(phone) ? '' : (ar ? 'أدخل رقم موبايل صحيح مثل 01012345678 أو +201012345678.' : 'Enter a valid mobile number, e.g. 01012345678 or +201012345678.')
+    };
+    setFieldErrors(nextErrors);
+    if (nextErrors.name || nextErrors.phone) {
+      setStatus({state: 'error', message: ar ? 'راجع الاسم ورقم الهاتف قبل حساب التكلفة — لن يُسجَّل الطلب قبل صحتهما.' : 'Check your name and phone number before calculating — the request is not saved until both are valid.'});
+      const input = document.querySelector(`.calc-lead input[name="${nextErrors.name ? 'name' : 'phone'}"]`);
+      input?.focus();
       return;
     }
+    setStatus({state: 'idle', message: ''});
+    leadIdRef.current = crypto.randomUUID();
     setReport({...totals, name: name.trim(), phone: phone.trim()});
     await saveLead();
     window.setTimeout(() => reportRef.current?.scrollIntoView({behavior: 'smooth', block: 'start'}), 80);
@@ -678,9 +714,29 @@ export function CalculatorPage({ar}) {
                 <div><span>{ar ? 'الباقة' : 'Package'}</span><strong>{tier.name[i]}</strong></div>
                 <div><span>{ar ? 'BIM' : 'BIM'}</span><strong>{activeBim.tag[i]}</strong></div>
               </div>
-              <form className="calc-lead" onSubmit={calculate}>
-                <label className="calc-field"><span>{ar ? 'الاسم بالكامل *' : 'Full name *'}</span><input type="text" autoComplete="name" value={name} onChange={(event) => setName(event.target.value)} placeholder={ar ? 'مثال: م. أحمد محمود' : 'e.g. Ahmed Mahmoud'} required /></label>
-                <label className="calc-field"><span>{ar ? 'الهاتف / واتساب *' : 'Phone / WhatsApp *'}</span><input type="tel" autoComplete="tel" dir="ltr" value={phone} onChange={(event) => setPhone(event.target.value)} placeholder="010xxxxxxxx" required /></label>
+              <form className="calc-lead" onSubmit={calculate} noValidate>
+                <label className={`calc-field${fieldErrors.name ? ' is-invalid' : ''}`}>
+                  <span>{ar ? 'الاسم بالكامل *' : 'Full name *'}</span>
+                  <input
+                    type="text" name="name" id="calc-name" autoComplete="name" maxLength={80} minLength={3}
+                    value={name} placeholder={ar ? 'مثال: م. أحمد محمود' : 'e.g. Ahmed Mahmoud'} required
+                    aria-invalid={fieldErrors.name ? 'true' : 'false'}
+                    aria-describedby={fieldErrors.name ? 'calc-name-error' : undefined}
+                    onChange={(event) => {setName(event.target.value); if (fieldErrors.name) setFieldErrors((current) => ({...current, name: ''}));}}
+                  />
+                  {fieldErrors.name && <small className="calc-field-error" id="calc-name-error" role="alert">{fieldErrors.name}</small>}
+                </label>
+                <label className={`calc-field${fieldErrors.phone ? ' is-invalid' : ''}`}>
+                  <span>{ar ? 'الهاتف / واتساب *' : 'Phone / WhatsApp *'}</span>
+                  <input
+                    type="tel" name="phone" id="calc-phone" autoComplete="tel" inputMode="tel" dir="ltr" maxLength={20}
+                    value={phone} placeholder="01012345678" required
+                    aria-invalid={fieldErrors.phone ? 'true' : 'false'}
+                    aria-describedby={fieldErrors.phone ? 'calc-phone-error' : undefined}
+                    onChange={(event) => {setPhone(event.target.value); if (fieldErrors.phone) setFieldErrors((current) => ({...current, phone: ''}));}}
+                  />
+                  {fieldErrors.phone && <small className="calc-field-error" id="calc-phone-error" role="alert">{fieldErrors.phone}</small>}
+                </label>
                 <button type="submit" className="calc-btn primary" disabled={status.state === 'saving'}>
                   {status.state === 'saving' ? <FiRefreshCw className="calc-spin" aria-hidden="true" /> : <FiSend aria-hidden="true" />}
                   {status.state === 'saving' ? (ar ? 'جارٍ الحساب…' : 'Calculating…') : (ar ? 'احسب التكلفة الآن' : 'Calculate my estimate')}

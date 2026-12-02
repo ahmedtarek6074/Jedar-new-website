@@ -1059,6 +1059,21 @@
         "Residential compound"
       ],
       "compound": true
+    },
+    {
+      "name": [
+        "ماونت فيو",
+        "Mountain View"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "تطوير عقاري",
+        "Real Estate Developer"
+      ],
+      "compound": true
     }
   ],
   "projects": [

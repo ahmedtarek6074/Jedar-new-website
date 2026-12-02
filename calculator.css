@@ -648,17 +648,6 @@
   background: #fdf8ef;
 }
 
-.calc-privacy {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-  color: var(--muted);
-  font-size: 11.5px;
-  line-height: 1.55;
-}
-
-.calc-privacy svg { color: var(--brass-deep); margin-top: 2px; }
-
 .calc-status {
   border-radius: 9px;
   padding: 11px 13px;

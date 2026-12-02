@@ -729,6 +729,336 @@
         "Real Estate / Compound"
       ],
       "compound": true
+    },
+    {
+      "name": [
+        "فيلات زاهية",
+        "Zahia Villas"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "بيت الوطن",
+        "Beit El Watan"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "مشروع سكني",
+        "Residential project"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "دار مصر",
+        "Dar Misr"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "مشروع سكني",
+        "Residential project"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "سكن مصر",
+        "Sakan Misr"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "مشروع سكني",
+        "Residential project"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "الرحاب",
+        "Al Rehab"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "مدينتي",
+        "Madinaty"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "ماونت فيو iCity",
+        "Mountain View iCity"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "ماونت فيو هايد بارك",
+        "Mountain View Hyde Park"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "سيتي إيدج",
+        "City Edge"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "تطوير عقاري",
+        "Real Estate Developer"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "أبراج العلمين",
+        "Alamein Towers"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "أبراج سكنية",
+        "Residential towers"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "هايد بارك",
+        "Hyde Park"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "إيست تاون",
+        "Eastown"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "أبتاون كايرو",
+        "Uptown Cairo"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "نيو جيزة",
+        "New Giza"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "تاج سلطان",
+        "Taj Sultan"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "صن سيتي",
+        "Sun City"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "جاردينيا سيتي",
+        "Gardenia City"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "اللوتس",
+        "Al Lotus"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "هليوبوليس هيلز",
+        "Heliopolis Hills"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "أشجار سيتي",
+        "Ashgar City"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "ميدتاون",
+        "Midtown"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
+    },
+    {
+      "name": [
+        "لا ميرادا",
+        "La Mirada"
+      ],
+      "country": [
+        "مصر",
+        "Egypt"
+      ],
+      "sector": [
+        "كمبوند سكني",
+        "Residential compound"
+      ],
+      "compound": true
     }
   ],
   "projects": [

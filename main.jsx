@@ -719,10 +719,17 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
         </div>
         <ul className="partner-marks" aria-label={t.partners}>
           {company.partners.map((partner) => (
-            <li key={partner.name[1]}>
-              {partner.logo && <img src={partner.logo} alt="" loading="lazy" decoding="async" width="110" height="50" />}
+            <li key={partner.name[1]} title={`${partner.name[i]} — ${partner.country[i]}`}>
+              {partner.logo && (
+                <img
+                  src={partner.logo}
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                  onError={(event) => { event.currentTarget.style.display = 'none'; }}
+                />
+              )}
               <strong>{partner.name[i]}</strong>
-              <span>{partner.country[i]}</span>
             </li>
           ))}
         </ul>

@@ -742,7 +742,6 @@ export function CalculatorPage({ar}) {
                   {status.state === 'saving' ? (ar ? 'جارٍ الحساب…' : 'Calculating…') : (ar ? 'احسب التكلفة الآن' : 'Calculate my estimate')}
                 </button>
               </form>
-              <p className="calc-privacy"><FiShield aria-hidden="true" />{ar ? 'بياناتك تُسجّل لدى جدار فقط لعرض المقايسة ومتابعة طلبك. لا نشاركها مع أي طرف ثالث.' : 'Your details are saved by Jedar only to prepare the estimate and follow up. We never share them with third parties.'}</p>
               {status.message && <div className={`calc-status ${status.state}`} role="status">{status.message}</div>}
             </div>
           )}

@@ -2388,7 +2388,7 @@
         "مبنى تجاري | تصميم MEP، الإسكندرية",
         "Commercial Building | MEP Design, Alexandria"
       ],
-      "photo": "eg-mall-mep.jpg",
+      "photo": "mep-hvac.jpg",
       "region": "EG",
       "category": "mep",
       "scope": [
@@ -2418,7 +2418,7 @@
         "منشأة طبية | تصميم HVAC، جدة",
         "Healthcare Facility | HVAC Design, Jeddah"
       ],
-      "photo": "sa-hvac-clinic.jpg",
+      "photo": "hvac-equipment.jpg",
       "region": "SA",
       "category": "mep",
       "scope": [
@@ -2576,6 +2576,532 @@
         "BIM model of a tower in Riyadh"
       ],
       "sourceUrl": "https://www.behance.net/gallery/257924373/Civil-BIM-Portfolio-Revit-Navisworks-Tekla-Dynamo"
+    },
+    {
+      "name": [
+        "فيلا معمارية 01 | تصميم واجهات، السعودية",
+        "Architectural Villa 01 | Facade Design, Saudi Arabia"
+      ],
+      "photo": "facade-01.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 01 بتصميم معماري",
+        "Architectural Villa 01 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 01",
+        "Architectural Villa 01"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 02 | تصميم واجهات، السعودية",
+        "Architectural Villa 02 | Facade Design, Saudi Arabia"
+      ],
+      "photo": "facade-02.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 02 بتصميم معماري",
+        "Architectural Villa 02 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 02",
+        "Architectural Villa 02"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 03 | تصميم واجهات، السعودية",
+        "Architectural Villa 03 | Facade Design, Saudi Arabia"
+      ],
+      "photo": "facade-03.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 03 بتصميم معماري",
+        "Architectural Villa 03 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 03",
+        "Architectural Villa 03"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 04 | تصميم واجهات، السعودية",
+        "Architectural Villa 04 | Facade Design, Saudi Arabia"
+      ],
+      "photo": "facade-04.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 04 بتصميم معماري",
+        "Architectural Villa 04 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 04",
+        "Architectural Villa 04"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 05 | تصميم واجهات، السعودية",
+        "Architectural Villa 05 | Facade Design, Saudi Arabia"
+      ],
+      "photo": "facade-05.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 05 بتصميم معماري",
+        "Architectural Villa 05 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 05",
+        "Architectural Villa 05"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 06 | تصميم واجهات، السعودية",
+        "Architectural Villa 06 | Facade Design, Saudi Arabia"
+      ],
+      "photo": "facade-06.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 06 بتصميم معماري",
+        "Architectural Villa 06 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 06",
+        "Architectural Villa 06"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 07 | تصميم واجهات، السعودية",
+        "Architectural Villa 07 | Facade Design, Saudi Arabia"
+      ],
+      "photo": "facade-07.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 07 بتصميم معماري",
+        "Architectural Villa 07 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 07",
+        "Architectural Villa 07"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 08 | تصميم واجهات، السعودية",
+        "Architectural Villa 08 | Facade Design, Saudi Arabia"
+      ],
+      "photo": "facade-08.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 08 بتصميم معماري",
+        "Architectural Villa 08 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 08",
+        "Architectural Villa 08"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 09 | تصميم واجهات، السعودية",
+        "Architectural Villa 09 | Facade Design, Saudi Arabia"
+      ],
+      "photo": "facade-09.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 09 بتصميم معماري",
+        "Architectural Villa 09 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 09",
+        "Architectural Villa 09"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 10 | تصميم واجهات، السعودية",
+        "Architectural Villa 10 | Facade Design, Saudi Arabia"
+      ],
+      "photo": "facade-10.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 10 بتصميم معماري",
+        "Architectural Villa 10 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 10",
+        "Architectural Villa 10"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 11 | تصميم واجهات، السعودية",
+        "Architectural Villa 11 | Facade Design, Saudi Arabia"
+      ],
+      "photo": "facade-11.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 11 بتصميم معماري",
+        "Architectural Villa 11 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 11",
+        "Architectural Villa 11"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 12 | تصميم واجهات، السعودية",
+        "Architectural Villa 12 | Facade Design, Saudi Arabia"
+      ],
+      "photo": "facade-12.jpg",
+      "region": "SA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 12 بتصميم معماري",
+        "Architectural Villa 12 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 12",
+        "Architectural Villa 12"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 13 | تصميم واجهات، الإمارات",
+        "Architectural Villa 13 | Facade Design, UAE"
+      ],
+      "photo": "facade-13.jpg",
+      "region": "AE",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 13 بتصميم معماري",
+        "Architectural Villa 13 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 13",
+        "Architectural Villa 13"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 14 | تصميم واجهات، الإمارات",
+        "Architectural Villa 14 | Facade Design, UAE"
+      ],
+      "photo": "facade-14.jpg",
+      "region": "AE",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 14 بتصميم معماري",
+        "Architectural Villa 14 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 14",
+        "Architectural Villa 14"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 15 | تصميم واجهات، قطر",
+        "Architectural Villa 15 | Facade Design, Qatar"
+      ],
+      "photo": "facade-15.jpg",
+      "region": "QA",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 15 بتصميم معماري",
+        "Architectural Villa 15 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 15",
+        "Architectural Villa 15"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معمارية 16 | تصميم واجهات، الكويت",
+        "Architectural Villa 16 | Facade Design, Kuwait"
+      ],
+      "photo": "facade-16.jpg",
+      "region": "KW",
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
+        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+      ],
+      "alt": [
+        "واجهة فيلا معمارية 16 بتصميم معماري",
+        "Architectural Villa 16 facade"
+      ],
+      "typeLabel": [
+        "فيلا معمارية 16",
+        "Architectural Villa 16"
+      ]
+    },
+    {
+      "name": [
+        "فيلا الدرعية | شوب دروينج، السعودية",
+        "Al Diriyah Villa | Shop Drawings, Saudi Arabia"
+      ],
+      "photo": "al-diriyah-shop-drawings.jpg",
+      "region": "SA",
+      "category": "fitout",
+      "scope": [
+        "شوب دروينج تنفيذي وتفاصيل",
+        "Shop drawings & execution details"
+      ],
+      "summary": [
+        "باقة تنفيذ لفيلا الدرعية: شوب دروينج للغرف (صالة، غرفة نوم، مطبخ، دريسنغ، مكتب ومساحات خارجية) مع التخطيط والتفاصيل اللازمة للتنفيذ والتسليم.",
+        "Execution package for Al Diriyah Villa: shop drawings for each space (hall, bedroom, kitchen, dressing, office and outdoor areas) with the plans and details needed to build and hand over."
+      ],
+      "alt": [
+        "شوب دروينج فيلا الدرعية: صالة، مطبخ، غرفة نوم ودريسنغ",
+        "Shop drawings for Al Diriyah Villa: hall, kitchen, bedroom and dressing"
+      ],
+      "typeLabel": [
+        "فيلا الدرعية",
+        "Al Diriyah Villa"
+      ]
+    },
+    {
+      "name": [
+        "تصميم داخلي 01 | تصميم داخلي",
+        "Interior Study 01 | Interior Design"
+      ],
+      "photo": "interior-study-01.jpg",
+      "region": "unknown",
+      "category": "fitout",
+      "scope": [
+        "تصميم داخلي",
+        "Interior design"
+      ],
+      "summary": [
+        "مشروع تصميم داخلي بأسلوب عصري يربط بين الوظيفة والجماليات والخامات، مع إضاءة مدروسة وتفاصيل منسّقة.",
+        "A contemporary interior design project linking function, aesthetics and materials, with considered lighting and coordinated detailing."
+      ],
+      "alt": [
+        "تصميم داخلي 01 بأسلوب داخلي عصري",
+        "Interior Study 01 contemporary interior"
+      ],
+      "typeLabel": [
+        "تصميم داخلي 01",
+        "Interior Study 01"
+      ]
+    },
+    {
+      "name": [
+        "تصميم داخلي 02 | تصميم داخلي",
+        "Interior Study 02 | Interior Design"
+      ],
+      "photo": "interior-study-02.jpg",
+      "region": "unknown",
+      "category": "fitout",
+      "scope": [
+        "تصميم داخلي",
+        "Interior design"
+      ],
+      "summary": [
+        "مشروع تصميم داخلي بأسلوب عصري يربط بين الوظيفة والجماليات والخامات، مع إضاءة مدروسة وتفاصيل منسّقة.",
+        "A contemporary interior design project linking function, aesthetics and materials, with considered lighting and coordinated detailing."
+      ],
+      "alt": [
+        "تصميم داخلي 02 بأسلوب داخلي عصري",
+        "Interior Study 02 contemporary interior"
+      ],
+      "typeLabel": [
+        "تصميم داخلي 02",
+        "Interior Study 02"
+      ]
+    },
+    {
+      "name": [
+        "تصميم داخلي 03 | تصميم داخلي",
+        "Interior Study 03 | Interior Design"
+      ],
+      "photo": "interior-study-03.jpg",
+      "region": "unknown",
+      "category": "fitout",
+      "scope": [
+        "تصميم داخلي",
+        "Interior design"
+      ],
+      "summary": [
+        "مشروع تصميم داخلي بأسلوب عصري يربط بين الوظيفة والجماليات والخامات، مع إضاءة مدروسة وتفاصيل منسّقة.",
+        "A contemporary interior design project linking function, aesthetics and materials, with considered lighting and coordinated detailing."
+      ],
+      "alt": [
+        "تصميم داخلي 03 بأسلوب داخلي عصري",
+        "Interior Study 03 contemporary interior"
+      ],
+      "typeLabel": [
+        "تصميم داخلي 03",
+        "Interior Study 03"
+      ]
+    },
+    {
+      "name": [
+        "فورنية | مطعم وكافيه + شوب دروينج Revit BIM",
+        "Fornieh | Restaurant & Cafe + Revit BIM Shop Drawings"
+      ],
+      "photo": "fornieh-shop-drawings.jpg",
+      "region": "unknown",
+      "category": "commercial",
+      "scope": [
+        "تصميم + شوب دروينج Revit BIM",
+        "Design + Revit BIM shop drawings"
+      ],
+      "summary": [
+        "مشروع مطعم وكافيه باسم فورنية: تصميم داخلي ومخططات تنفيذ (شوب دروينج) مُعدّة ببرنامج Revit للنمذجة BIM والتنسيق والتسليم.",
+        "A restaurant and cafe project (Fornieh): interior design and execution drawings (shop drawings) prepared in Revit for BIM modelling, coordination and handover."
+      ],
+      "alt": [
+        "مشروع فورنية مطعم وكافيه وشوب دروينج Revit BIM",
+        "Fornieh restaurant & cafe with Revit BIM shop drawings"
+      ],
+      "typeLabel": [
+        "فورنية",
+        "Fornieh"
+      ],
+      "featured": true
     }
   ],
   "featured": [

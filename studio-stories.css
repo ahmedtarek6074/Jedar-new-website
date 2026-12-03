@@ -309,3 +309,6 @@
   .leadership .leader-card { grid-template-columns: 96px minmax(0, 1fr); }
   .leadership .leader-role { font-size: 9.5px; }
 }
+@media (max-width: 700px) {
+  .leadership-stats span { font-size: 10px; letter-spacing: 0; }
+}

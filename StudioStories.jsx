@@ -62,8 +62,8 @@ export function AboutPage({ar, onNavigate}) {
         <div className="leadership-stats">
           <div><strong><AnimatedNumber value="+65" /></strong><span>{ar ? 'مهندسون' : 'Engineers'}</span></div>
           <div><strong><AnimatedNumber value="+230" /></strong><span>{ar ? 'المشاريع' : 'Projects'}</span></div>
-          <div><strong><AnimatedNumber value="+25" /></strong><span>{ar ? 'المشاركين' : 'Participants'}</span></div>
-          <div><strong><AnimatedNumber value="+100" /></strong><span>{ar ? 'العملاء' : 'Clients'}</span></div>
+          <div><strong><AnimatedNumber value="45+" /></strong><span>{ar ? 'الشراكات والتعاون' : 'Partnerships & collaboration'}</span></div>
+          <div><strong><AnimatedNumber value="115" /></strong><span>{ar ? 'العملاء' : 'Clients'}</span></div>
         </div>
         <p className="team-size">{ar ? 'فريق متعدد التخصصات: معماريون، مهندسون إنشائيون، MEP، BIM، ومشرفو تنفيذ.' : 'A multidisciplinary team of architects, structural and MEP engineers, BIM specialists and site supervisors.'}</p>
       </section>

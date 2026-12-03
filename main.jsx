@@ -12,7 +12,8 @@ import '@fontsource-variable/plus-jakarta-sans';
 import {
   FiChevronRight, FiArrowDown, FiArrowUp, FiArrowUpRight, FiMapPin, FiSliders, FiPenTool,
   FiLayers, FiTool, FiMail, FiCheck, FiX, FiPhone, FiSend,
-  FiHome, FiCompass, FiZap, FiBox, FiCpu, FiBriefcase, FiUploadCloud, FiFileText, FiDivideSquare
+  FiHome, FiCompass, FiZap, FiBox, FiCpu, FiBriefcase, FiUploadCloud, FiFileText, FiDivideSquare,
+  FiCalendar, FiChevronLeft, FiDownload
 } from 'react-icons/fi';
 import {FaWhatsapp} from 'react-icons/fa';
 import './style.css';
@@ -165,6 +166,31 @@ function projectDiscipline(project, languageIndex) {
   const afterBar = raw.split('|')[1];
   return afterBar ? afterBar.split(/[،,]/)[0].trim() : '';
 }
+function projectDate(project, ar) {
+  const value = project?.date;
+  if (!value) return '';
+  const parts = String(value).split('-').map(Number);
+  const [year, month, day] = parts;
+  if (!year) return '';
+  if (!month) return String(year);
+  const date = new Date(Date.UTC(year, month - 1, day || 1));
+  try {
+    return new Intl.DateTimeFormat(ar ? 'ar-EG' : 'en-GB', {
+      month: 'long',
+      year: 'numeric',
+      timeZone: 'UTC'
+    }).format(date);
+  } catch {
+    return String(year);
+  }
+}
+function projectImages(project) {
+  return [project?.photo, ...(project?.photos || [])]
+    .filter(Boolean)
+    .filter((file, index, list) => list.indexOf(file) === index)
+    .map((file) => ({file, src: photos[`./assets/${file}`]}))
+    .filter((item) => item.src);
+}
 function ProjectCard({p, ar, onSelect}) {
   const i = ar ? 0 : 1;
   const place = projectPlace(p, i);
@@ -172,7 +198,8 @@ function ProjectCard({p, ar, onSelect}) {
   const area = Number.isFinite(p.areaSqm) && p.areaSqm > 0 ? `≈ ${new Intl.NumberFormat(ar ? 'ar-EG' : 'en').format(p.areaSqm)} ${ar ? 'م²' : 'm²'}` : '';
   const title = projectTitle(p, i);
   const discipline = projectDiscipline(p, i);
-  const ariaLabel = [title, discipline, place, area].filter(Boolean).join(ar ? '، ' : ', ');
+  const date = projectDate(p, ar);
+  const ariaLabel = [title, discipline, place, area, date].filter(Boolean).join(ar ? '، ' : ', ');
   return (
     <button
       type="button"
@@ -193,11 +220,108 @@ function ProjectCard({p, ar, onSelect}) {
           {discipline && <small className="card-discipline"><FiLayers aria-hidden="true" />{discipline}</small>}
           {place && <small><FiMapPin aria-hidden="true" />{place}</small>}
           {area && <small className="card-area">{area}</small>}
+          {date && <small className="card-date"><FiCalendar aria-hidden="true" />{date}</small>}
         </div>
         <h3>{title}</h3>
       </div>
       <span className="arrow" aria-hidden="true"><FiArrowUpRight className="flip-rtl" /></span>
     </button>
+  );
+}
+
+function ProjectGallery({project, ar}) {
+  const i = ar ? 0 : 1;
+  const images = projectImages(project);
+  const [index, setIndex] = useState(0);
+  const touchStart = useRef(null);
+  const count = images.length;
+
+  useEffect(() => { setIndex(0); }, [project]);
+
+  if (!count) {
+    return (
+      <div className="card-placeholder modal-placeholder" aria-hidden="true">
+        <span>{project.name[i].charAt(0)}</span>
+        <small>{ar ? 'صورة قيد الإضافة' : 'Image coming soon'}</small>
+      </div>
+    );
+  }
+
+  const go = (step) => setIndex((current) => (current + step + count) % count);
+  const current = images[index];
+  const title = projectTitle(project, i);
+
+  return (
+    <div
+      className="project-gallery"
+      role="group"
+      aria-roledescription={ar ? 'معرض صور المشروع' : 'Project image gallery'}
+      aria-label={ar ? `صور ${title}` : `${title} images`}
+      tabIndex={0}
+      onKeyDown={(event) => {
+        if (event.key === 'ArrowRight') { event.preventDefault(); go(ar ? -1 : 1); }
+        if (event.key === 'ArrowLeft') { event.preventDefault(); go(ar ? 1 : -1); }
+        if (event.key === 'Home') { event.preventDefault(); setIndex(0); }
+        if (event.key === 'End') { event.preventDefault(); setIndex(count - 1); }
+      }}
+      onTouchStart={(event) => { touchStart.current = event.touches[0]?.clientX ?? null; }}
+      onTouchEnd={(event) => {
+        if (touchStart.current == null) return;
+        const delta = (event.changedTouches[0]?.clientX ?? touchStart.current) - touchStart.current;
+        touchStart.current = null;
+        if (Math.abs(delta) > 42) go(delta < 0 ? 1 : -1);
+      }}
+    >
+      <figure className="gallery-stage">
+        <img
+          key={current.file}
+          src={current.src}
+          alt={index === 0 && project.alt?.[i] ? project.alt[i] : `${title} — ${ar ? 'صورة' : 'image'} ${index + 1}`}
+          loading="lazy"
+          decoding="async"
+        />
+        {count > 1 && (
+          <>
+            <button
+              type="button"
+              className="gallery-nav prev"
+              onClick={() => go(-1)}
+              aria-label={ar ? 'الصورة السابقة' : 'Previous image'}
+            >
+              <FiChevronLeft className="flip-rtl" aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              className="gallery-nav next"
+              onClick={() => go(1)}
+              aria-label={ar ? 'الصورة التالية' : 'Next image'}
+            >
+              <FiChevronRight className="flip-rtl" aria-hidden="true" />
+            </button>
+            <span className="gallery-counter" aria-live="polite">
+              {new Intl.NumberFormat(ar ? 'ar-EG' : 'en').format(index + 1)} / {new Intl.NumberFormat(ar ? 'ar-EG' : 'en').format(count)}
+            </span>
+          </>
+        )}
+      </figure>
+      {count > 1 && (
+        <div className="gallery-thumbs" role="tablist" aria-label={ar ? 'صور المشروع' : 'Project images'}>
+          {images.map((image, n) => (
+            <button
+              key={image.file}
+              type="button"
+              role="tab"
+              aria-selected={n === index}
+              aria-label={ar ? `عرض الصورة ${n + 1}` : `Show image ${n + 1}`}
+              className={n === index ? 'is-active' : undefined}
+              onClick={() => setIndex(n)}
+            >
+              <img src={image.src} alt="" loading="lazy" decoding="async" />
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
   );
 }
 
@@ -234,16 +358,9 @@ function ProjectModal({project, ar, t, onClose, onInquire}) {
         >
           <FiX aria-hidden="true" />
         </button>
-        {<div className="modal-media" data-fitout={isFitOut(project) || undefined}>
-          {photos[`./assets/${project.photo}`] ? (
-            <img src={photos[`./assets/${project.photo}`]} alt={project.alt?.[i] || project.name[i]} />
-          ) : (
-            <div className="card-placeholder modal-placeholder" aria-hidden="true">
-              <span>{project.name[i].charAt(0)}</span>
-              <small>{ar ? 'صورة قيد الإضافة' : 'Image coming soon'}</small>
-            </div>
-          )}
-        </div>}
+        <div className="modal-media" data-fitout={isFitOut(project) || undefined}>
+          <ProjectGallery project={project} ar={ar} />
+        </div>
         <div className="modal-body">
           <span className="kicker">{categories[project.category][i]}</span>
           <h2 id="project-modal-title">{projectTitle(project, i)}</h2>
@@ -252,6 +369,7 @@ function ProjectModal({project, ar, t, onClose, onInquire}) {
             {Number.isFinite(project.areaSqm) && project.areaSqm > 0 && (
               <span>≈ {new Intl.NumberFormat(ar ? 'ar-EG' : 'en').format(project.areaSqm)} {ar ? 'م²' : 'm²'}</span>
             )}
+            {project.date && <span><FiCalendar aria-hidden="true" />{projectDate(project, ar)}</span>}
             <span><FiLayers aria-hidden="true" />{project.scope[i]}</span>
           </div>
           <p>{project.summary[i]}</p>
@@ -1024,17 +1142,14 @@ function ContactPage({ar, t}) {
   const i = ar ? 0 : 1;
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
-  const [officeId, setOfficeId] = useState('new-cairo');
-  const [service, setService] = useState('construction');
   const [notes, setNotes] = useState('');
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    const selectedOffice = company.offices.find((o) => o.id === officeId) || company.offices[0];
-    const srv = company.services.find((s) => s.id === service)?.title[i] || '';
+    const selectedOffice = company.offices[0];
     const text = ar
-      ? `مرحباً جدار (${selectedOffice.name[0]})،\nالاسم: ${name}\nالهاتف: ${phone}\nالخدمة: ${srv}\nتفاصيل المشروع: ${notes}`
-      : `Hello Jedar (${selectedOffice.name[1]}),\nName: ${name}\nPhone: ${phone}\nService: ${srv}\nProject details: ${notes}`;
+      ? `مرحباً جدار،\nالاسم: ${name}\nالهاتف: ${phone}\nالرسالة: ${notes}`
+      : `Hello Jedar,\nName: ${name}\nPhone: ${phone}\nMessage: ${notes}`;
     recordThenOpen(e.currentTarget,'client',text,`https://wa.me/${selectedOffice.waNumber}?text=${encodeURIComponent(text)}`,ar,setSavedWhatsApp);
   };
 
@@ -1072,16 +1187,26 @@ function ContactPage({ar, t}) {
                 <h3>{ar ? 'البريد الإلكتروني' : 'Email'}</h3>
                 <a href={`mailto:${company.email}`}><FiMail aria-hidden="true" /> {company.email}</a>
               </div>
+              <div className="info-box">
+                <h3>{ar ? 'بروفايل الشركة' : 'Company profile'}</h3>
+                <p className="office-address">{ar ? 'ملف تعريفي مختصر بالخدمات والمشاريع وبيانات التواصل.' : 'A short profile with services, selected projects and contact details.'}</p>
+                <a className="profile-download" href="/jedar-company-profile.pdf" download>
+                  <FiDownload aria-hidden="true" />
+                  {ar ? 'تحميل البروفايل PDF' : 'Download profile PDF'}
+                </a>
+              </div>
             </div>
           </div>
 
-          <form className="contact-form" onChange={() => setSavedWhatsApp(null)} onSubmit={handleSubmit}>
-            <small>{ar ? 'يُحفظ طلبك لدى جدار قبل فتح تطبيق التواصل.' : 'Your request is recorded by Jedar before your email or WhatsApp opens.'}</small>
-            <h3>{ar ? 'طلب استشارة سريعة عبر واتساب' : 'Quick WhatsApp Consultation'}</h3>
+          <form className="contact-form contact-form-simple" onChange={() => setSavedWhatsApp(null)} onSubmit={handleSubmit}>
+            <small>{ar ? 'يُحفظ طلبك لدى جدار قبل فتح تطبيق التواصل.' : 'Your request is recorded by Jedar before your WhatsApp opens.'}</small>
+            <h3>{ar ? 'تواصل سريع' : 'Quick message'}</h3>
             <label>
-              <span>{ar ? 'الاسم الكامل' : 'Full Name'}</span>
+              <span>{ar ? 'الاسم' : 'Name'}</span>
               <input
                 type="text"
+                name="name"
+                autoComplete="name"
                 required
                 value={name}
                 onChange={(e) => setName(e.target.value)}
@@ -1092,38 +1217,23 @@ function ContactPage({ar, t}) {
               <span>{ar ? 'رقم الهاتف / واتساب' : 'Phone / WhatsApp'}</span>
               <input
                 type="tel"
+                name="phone"
+                autoComplete="tel"
                 required
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 placeholder="+20 10..."
               />
             </label>
-            <div className="form-row">
-              <label>
-                <span>{ar ? 'الفرع المطلوب' : 'Select Office'}</span>
-                <select value={officeId} onChange={(e) => setOfficeId(e.target.value)}>
-                  {company.offices.map((o) => (
-                    <option key={o.id} value={o.id}>{o.name[i]}</option>
-                  ))}
-                </select>
-              </label>
-              <label>
-                <span>{ar ? 'الخدمة المطلوبة' : 'Service'}</span>
-                <select value={service} onChange={(e) => setService(e.target.value)}>
-                  {company.services.map((s) => (
-                    <option key={s.id} value={s.id}>{s.title[i]}</option>
-                  ))}
-                </select>
-              </label>
-            </div>
             <label>
-              <span>{ar ? 'نبذة عن المشروع' : 'Project Brief'}</span>
+              <span>{ar ? 'رسالتك' : 'Message'}</span>
               <textarea
+                name="message"
                 rows="4"
                 required
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
-                placeholder={ar ? 'المساحة التقريبية، الموقع، ونوع المشروع...' : 'Approximate area, location, and project type...'}
+                placeholder={ar ? 'اكتب تفاصيل مشروعك أو استفسارك...' : 'Tell us about your project or question...'}
               />
             </label>
             <button type="submit" className="btn-primary">

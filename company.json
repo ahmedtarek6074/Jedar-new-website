@@ -1110,6 +1110,10 @@
       "typeLabel": [
         "شقة جنة 3",
         "Janna 3 Residence"
+      ],
+      "date": "2025",
+      "photos": [
+        "janna3-design-living.jpg"
       ]
     },
     {
@@ -1145,6 +1149,10 @@
       "typeLabel": [
         "شقة جنة",
         "Janna Residence"
+      ],
+      "date": "2025",
+      "photos": [
+        "janna-cairo-wide.jpg"
       ]
     },
     {
@@ -1175,7 +1183,8 @@
       "typeLabel": [
         "مطبخ أكتوبر",
         "October Kitchen"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1205,7 +1214,8 @@
       "typeLabel": [
         "شقة المنصورة",
         "Mansoura Apartment"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1236,7 +1246,8 @@
       "typeLabel": [
         "عيادة الجبالي",
         "ElGabaly Clinic"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1275,7 +1286,8 @@
       "typeLabel": [
         "فيلا بيت الوطن",
         "Beit ElWatan Villa"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1306,6 +1318,12 @@
       "typeLabel": [
         "مقر شركة",
         "Corporate HQ"
+      ],
+      "date": "2025",
+      "photos": [
+        "hq-overview.jpg",
+        "hq-lines.jpg",
+        "hq-overview-lines.jpg"
       ]
     },
     {
@@ -1336,7 +1354,8 @@
       "typeLabel": [
         "شقة ماجدي",
         "Magdy Apartment"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1366,7 +1385,8 @@
       "typeLabel": [
         "شقة زهراء",
         "Zahraa Apartment"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1401,7 +1421,8 @@
         "تصميمات جنة 3",
         "Janna 3 Interiors"
       ],
-      "sourceUrl": "https://www.behance.net/gallery/254290719/Documentacion-BIM-MEP"
+      "sourceUrl": "https://www.behance.net/gallery/254290719/Documentacion-BIM-MEP",
+      "date": "2025"
     },
     {
       "name": [
@@ -1427,7 +1448,8 @@
       "typeLabel": [
         "فيلا سماح",
         "Samah Villa"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1453,7 +1475,8 @@
       "typeLabel": [
         "فيلا سلام",
         "Salam Villa"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1480,7 +1503,8 @@
       "typeLabel": [
         "فيلا غالية",
         "Ghalia Villa"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1511,7 +1535,8 @@
       "typeLabel": [
         "فيلا ابتسام",
         "Ebtisam Villa"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1537,7 +1562,8 @@
       "typeLabel": [
         "صالة فراس",
         "Firas Hall"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1563,7 +1589,8 @@
       "typeLabel": [
         "فيلا رغد",
         "Raghad Villa"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1589,7 +1616,8 @@
       "typeLabel": [
         "فيلا رهف",
         "Rahaf Villa"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1615,7 +1643,8 @@
       "typeLabel": [
         "مجلس WSN",
         "WSN Majlis"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1641,7 +1670,8 @@
       "typeLabel": [
         "مدخل مشاري",
         "Moshari Entrance"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1667,7 +1697,8 @@
       "typeLabel": [
         "فيلا رهف",
         "Rahaf Villa"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1693,7 +1724,8 @@
       "typeLabel": [
         "فيلا ريم",
         "Reem Villa"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1719,7 +1751,8 @@
       "typeLabel": [
         "فيلا شيخة",
         "Sheikha Villa"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1746,7 +1779,8 @@
       "typeLabel": [
         "فيلا هنادي",
         "Hanadi Villa"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1772,7 +1806,8 @@
       "typeLabel": [
         "فيلا نيو كلاسيك",
         "Neo-Classic Villa"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1798,7 +1833,8 @@
       "typeLabel": [
         "فيلا غالية",
         "Ghalia Villa"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1825,7 +1861,8 @@
       "typeLabel": [
         "مخبز قوت",
         "Quot Bakery"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1851,7 +1888,8 @@
       "typeLabel": [
         "مطعم الغنائم",
         "Al Ghanaim Restaurant"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1877,7 +1915,8 @@
       "typeLabel": [
         "كافيه رهف",
         "Cafe Rahaf"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1903,7 +1942,8 @@
       "typeLabel": [
         "صالون شوق",
         "Shawq Salon"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1929,7 +1969,8 @@
       "typeLabel": [
         "مكتب رهف",
         "Rahaf Office"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1955,7 +1996,8 @@
       "typeLabel": [
         "مكتب نوف",
         "Nouf Office"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -1981,7 +2023,8 @@
       "typeLabel": [
         "حديقة فراس",
         "Firas Garden"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2007,7 +2050,8 @@
       "typeLabel": [
         "لاندسكيب مروة",
         "Marwa Landscape"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2033,7 +2077,8 @@
       "typeLabel": [
         "بلو عبايا",
         "Blue Abaya"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2059,7 +2104,8 @@
       "typeLabel": [
         "تي إيه عبايا",
         "TAA Abaya"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2085,7 +2131,8 @@
       "typeLabel": [
         "دوار الشواية",
         "Dawar Al Shawaya"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2111,7 +2158,8 @@
       "typeLabel": [
         "غرفة لعب ماريا",
         "Maria Playroom"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2137,7 +2185,8 @@
       "typeLabel": [
         "غرفة لعب لما",
         "Lama Playroom"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2163,7 +2212,8 @@
       "typeLabel": [
         "غرفة لعب ديالا",
         "Daiala Playroom"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2189,7 +2239,8 @@
       "typeLabel": [
         "تسفيفة درايف ثرو",
         "Tasfifa Drive-Thru"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2215,7 +2266,8 @@
       "typeLabel": [
         "مساحة عمل مشتركة",
         "Coworking Studio"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2241,7 +2293,8 @@
       "typeLabel": [
         "مكتب تسويق عقاري",
         "Real Estate Office"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2267,7 +2320,8 @@
       "typeLabel": [
         "وكالة سوشيال ميديا",
         "Social Media Agency"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2293,7 +2347,8 @@
       "typeLabel": [
         "مجلس كلاسيك",
         "Classical Majlis"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2319,7 +2374,8 @@
       "typeLabel": [
         "مطبخ عراقي",
         "Iraqi Kitchen"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2350,7 +2406,8 @@
         "برج تجاري",
         "Commercial Tower"
       ],
-      "sourceUrl": "https://www.behance.net/gallery/257924373/Civil-BIM-Portfolio-Revit-Navisworks-Tekla-Dynamo"
+      "sourceUrl": "https://www.behance.net/gallery/257924373/Civil-BIM-Portfolio-Revit-Navisworks-Tekla-Dynamo",
+      "date": "2025"
     },
     {
       "name": [
@@ -2381,7 +2438,8 @@
         "هيكل إنشائي",
         "Structural Frame"
       ],
-      "sourceUrl": "https://www.behance.net/gallery/257924373/Civil-BIM-Portfolio-Revit-Navisworks-Tekla-Dynamo"
+      "sourceUrl": "https://www.behance.net/gallery/257924373/Civil-BIM-Portfolio-Revit-Navisworks-Tekla-Dynamo",
+      "date": "2025"
     },
     {
       "name": [
@@ -2411,7 +2469,8 @@
       "typeLabel": [
         "مبنى تجاري",
         "Commercial Building"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2441,7 +2500,8 @@
       "typeLabel": [
         "منشأة طبية",
         "Healthcare Facility"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2472,7 +2532,8 @@
       "typeLabel": [
         "منتجع ساحلي",
         "Coastal Resort"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2503,7 +2564,8 @@
       "typeLabel": [
         "مطعم برجيل",
         "Barjeel Restaurant"
-      ]
+      ],
+      "date": "2025"
     },
     {
       "name": [
@@ -2539,7 +2601,8 @@
         "نموذج تنسيق BIM لمولى الكويت",
         "BIM coordination model for Kuwait Mall"
       ],
-      "sourceUrl": "https://www.behance.net/gallery/254290719/Documentacion-BIM-MEP"
+      "sourceUrl": "https://www.behance.net/gallery/254290719/Documentacion-BIM-MEP",
+      "date": "2025"
     },
     {
       "name": [
@@ -2575,7 +2638,8 @@
         "نموذج BIM لبرج في الرياض",
         "BIM model of a tower in Riyadh"
       ],
-      "sourceUrl": "https://www.behance.net/gallery/257924373/Civil-BIM-Portfolio-Revit-Navisworks-Tekla-Dynamo"
+      "sourceUrl": "https://www.behance.net/gallery/257924373/Civil-BIM-Portfolio-Revit-Navisworks-Tekla-Dynamo",
+      "date": "2025"
     },
     {
       "name": [
@@ -2600,7 +2664,8 @@
       "typeLabel": [
         "فيلا معمارية 01",
         "Architectural Villa 01"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2625,7 +2690,8 @@
       "typeLabel": [
         "فيلا معمارية 02",
         "Architectural Villa 02"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2650,7 +2716,8 @@
       "typeLabel": [
         "فيلا معمارية 03",
         "Architectural Villa 03"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2675,7 +2742,8 @@
       "typeLabel": [
         "فيلا معمارية 04",
         "Architectural Villa 04"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2700,7 +2768,8 @@
       "typeLabel": [
         "فيلا معمارية 05",
         "Architectural Villa 05"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2725,7 +2794,8 @@
       "typeLabel": [
         "فيلا معمارية 06",
         "Architectural Villa 06"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2750,7 +2820,8 @@
       "typeLabel": [
         "فيلا معمارية 07",
         "Architectural Villa 07"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2775,7 +2846,8 @@
       "typeLabel": [
         "فيلا معمارية 08",
         "Architectural Villa 08"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2800,7 +2872,8 @@
       "typeLabel": [
         "فيلا معمارية 09",
         "Architectural Villa 09"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2825,7 +2898,8 @@
       "typeLabel": [
         "فيلا معمارية 10",
         "Architectural Villa 10"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2850,7 +2924,8 @@
       "typeLabel": [
         "فيلا معمارية 11",
         "Architectural Villa 11"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2875,7 +2950,8 @@
       "typeLabel": [
         "فيلا معمارية 12",
         "Architectural Villa 12"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2900,7 +2976,8 @@
       "typeLabel": [
         "فيلا معمارية 13",
         "Architectural Villa 13"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2925,7 +3002,8 @@
       "typeLabel": [
         "فيلا معمارية 14",
         "Architectural Villa 14"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2950,7 +3028,8 @@
       "typeLabel": [
         "فيلا معمارية 15",
         "Architectural Villa 15"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -2975,7 +3054,8 @@
       "typeLabel": [
         "فيلا معمارية 16",
         "Architectural Villa 16"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
@@ -3000,12 +3080,13 @@
       "typeLabel": [
         "فيلا الدرعية",
         "Al Diriyah Villa"
-      ]
+      ],
+      "date": "2026"
     },
     {
       "name": [
-        "تصميم داخلي 01 | تصميم داخلي",
-        "Interior Study 01 | Interior Design"
+        "غرفة نوم رئيسية | تصميم داخلي",
+        "Master Bedroom | Interior Design"
       ],
       "photo": "interior-study-01.jpg",
       "region": "unknown",
@@ -3015,22 +3096,31 @@
         "Interior design"
       ],
       "summary": [
-        "مشروع تصميم داخلي بأسلوب عصري يربط بين الوظيفة والجماليات والخامات، مع إضاءة مدروسة وتفاصيل منسّقة.",
-        "A contemporary interior design project linking function, aesthetics and materials, with considered lighting and coordinated detailing."
+        "غرفة نوم رئيسية بتصميم هادئ يعتمد على الخشب الطبيعي والإضاءة المخفية ولوحة فنية محورية، مع تفاصيل منسقة للجدار والسرير ومنطقة التلفاز.",
+        "A calm master bedroom with natural wood, concealed lighting and a central artwork, with coordinated wall, bed and TV detailing."
       ],
       "alt": [
-        "تصميم داخلي 01 بأسلوب داخلي عصري",
-        "Interior Study 01 contemporary interior"
+        "غرفة نوم رئيسية بتصميم داخلي عصري وخشب طبيعي",
+        "Contemporary master bedroom with natural wood"
       ],
       "typeLabel": [
-        "تصميم داخلي 01",
-        "Interior Study 01"
+        "غرفة نوم رئيسية",
+        "Master Bedroom"
+      ],
+      "date": "2026-11",
+      "photos": [
+        "interior-bedroom-02.jpg",
+        "interior-bedroom-03.jpg",
+        "interior-bedroom-04.jpg",
+        "interior-bedroom-05.jpg",
+        "interior-bedroom-06.jpg",
+        "interior-bedroom-07.jpg"
       ]
     },
     {
       "name": [
-        "تصميم داخلي 02 | تصميم داخلي",
-        "Interior Study 02 | Interior Design"
+        "جناح نوم وغرفة ملابس | تصميم داخلي",
+        "Bedroom Suite & Walk-in Closet | Interior Design"
       ],
       "photo": "interior-study-02.jpg",
       "region": "unknown",
@@ -3040,22 +3130,37 @@
         "Interior design"
       ],
       "summary": [
-        "مشروع تصميم داخلي بأسلوب عصري يربط بين الوظيفة والجماليات والخامات، مع إضاءة مدروسة وتفاصيل منسّقة.",
-        "A contemporary interior design project linking function, aesthetics and materials, with considered lighting and coordinated detailing."
+        "جناح نوم متكامل يضم غرفة ملابس مفتوحة وخزائن زجاجية وإضاءة خطية، مع منطقة جلوس صغيرة وتفاصيل خشبية دافئة.",
+        "A complete bedroom suite with an open walk-in closet, glass-front wardrobes and linear lighting, plus a small sitting area and warm timber detailing."
       ],
       "alt": [
-        "تصميم داخلي 02 بأسلوب داخلي عصري",
-        "Interior Study 02 contemporary interior"
+        "جناح نوم وغرفة ملابس بخزائن زجاجية وإضاءة خطية",
+        "Bedroom suite with glass-front walk-in closet and linear lighting"
       ],
       "typeLabel": [
-        "تصميم داخلي 02",
-        "Interior Study 02"
+        "جناح نوم وغرفة ملابس",
+        "Bedroom Suite & Closet"
+      ],
+      "date": "2026-11",
+      "photos": [
+        "interior-suite-01.jpg",
+        "interior-suite-03.jpg",
+        "interior-suite-04.jpg",
+        "interior-suite-05.jpg",
+        "interior-suite-06.jpg",
+        "interior-suite-07.jpg",
+        "interior-suite-08.jpg",
+        "interior-suite-09.jpg",
+        "interior-suite-10.jpg",
+        "interior-suite-11.jpg",
+        "interior-suite-12.jpg",
+        "interior-suite-13.jpg"
       ]
     },
     {
       "name": [
-        "تصميم داخلي 03 | تصميم داخلي",
-        "Interior Study 03 | Interior Design"
+        "ريسبشن وسفرة | تصميم داخلي",
+        "Living & Dining | Interior Design"
       ],
       "photo": "interior-study-03.jpg",
       "region": "unknown",
@@ -3065,16 +3170,23 @@
         "Interior design"
       ],
       "summary": [
-        "مشروع تصميم داخلي بأسلوب عصري يربط بين الوظيفة والجماليات والخامات، مع إضاءة مدروسة وتفاصيل منسّقة.",
-        "A contemporary interior design project linking function, aesthetics and materials, with considered lighting and coordinated detailing."
+        "ريسبشن وسفرة مفتوحة بخامات ترافرتين وأخشاب دافئة، مع سقف جبس وإضاءة مخفية وتوزيع أثاث مريح للعائلة والضيافة.",
+        "An open living and dining space in travertine and warm timber, with a gypsum ceiling, concealed lighting and comfortable seating for family and guests."
       ],
       "alt": [
-        "تصميم داخلي 03 بأسلوب داخلي عصري",
-        "Interior Study 03 contemporary interior"
+        "ريسبشن وسفرة مفتوحة بتصميم داخلي ترافرتين وخشب",
+        "Open living and dining space in travertine and timber"
       ],
       "typeLabel": [
-        "تصميم داخلي 03",
-        "Interior Study 03"
+        "ريسبشن وسفرة",
+        "Living & Dining"
+      ],
+      "date": "2026-11",
+      "photos": [
+        "interior-living-01.jpg",
+        "interior-living-03.jpg",
+        "interior-living-04.jpg",
+        "interior-living-05.jpg"
       ]
     },
     {
@@ -3101,7 +3213,17 @@
         "فورنية",
         "Fornieh"
       ],
-      "featured": true
+      "featured": true,
+      "date": "2026-11",
+      "photos": [
+        "fornieh-02.jpg",
+        "fornieh-03.jpg",
+        "fornieh-04.jpg",
+        "fornieh-13.jpg",
+        "fornieh-25.jpg",
+        "fornieh-28.jpg",
+        "fornieh-30.jpg"
+      ]
     }
   ],
   "featured": [

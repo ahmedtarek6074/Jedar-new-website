@@ -1,7 +1,7 @@
 import React, {useEffect, useId, useRef, useState} from 'react';
 import {
   FiMenu, FiX, FiMail, FiGlobe, FiGrid, FiCompass, FiArrowUpRight,
-  FiPhone, FiBriefcase, FiHome, FiLayers, FiChevronRight, FiDivideSquare
+  FiPhone, FiBriefcase, FiHome, FiLayers, FiChevronRight, FiDivideSquare, FiDownload
 } from 'react-icons/fi';
 import {
   FaWhatsapp, FaInstagram, FaLinkedinIn, FaBehance, FaTiktok, FaFacebookF, FaSnapchatGhost
@@ -165,6 +165,10 @@ export function Header({ar, t, page, onNavigate, onLanguage}) {
             ))}
           </nav>
           <div className="drawer-end">
+            <a className="profile-download" href="/jedar-company-profile.pdf" download>
+              <FiDownload aria-hidden="true" />
+              {ar ? 'تحميل بروفايل الشركة' : 'Download company profile'}
+            </a>
             <a href={`mailto:${company.email}`}>{company.email}</a>
             <SocialLinks />
           </div>
@@ -213,6 +217,10 @@ export function Footer({ar, t, onNavigate}) {
                 ? 'جدار مكتب هندسي للتصميم المعماري والإنشائي والتنفيذ والإشراف في مصر والخليج.'
                 : 'Jedar is an architecture and engineering practice offering design, construction and site supervision.'}
             </p>
+            <a className="profile-download" href="/jedar-company-profile.pdf" download>
+              <FiDownload aria-hidden="true" />
+              {ar ? 'تحميل بروفايل الشركة' : 'Download company profile'}
+            </a>
             <SocialLinks />
           </div>
           <div className="directory">

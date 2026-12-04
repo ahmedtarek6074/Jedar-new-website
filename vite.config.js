@@ -20,5 +20,5 @@ export default defineConfig({plugins:[{name:'local-enquiries',configureServer(se
     }
     return handle(req,res,{all:()=>db.prepare('SELECT data FROM requests').all().map(r=>JSON.parse(r.data)),add:row=>db.prepare('INSERT OR IGNORE INTO requests VALUES (?,?)').run(row.id,JSON.stringify(row))});
   });
-}}]});
+}}],build:{chunkSizeWarningLimit:900}});
 

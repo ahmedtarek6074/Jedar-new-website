@@ -130,7 +130,7 @@ const SERVICE_GROUPS = [
   }
 ];
 
-const photos = import.meta.glob('./assets/*.{jpeg,jpg}', {eager: true, import: 'default'});
+const photos = import.meta.glob('./assets/*.{jpeg,jpg,webp}', {eager: true, import: 'default'});
 
 function readHashPage() {
   const raw = window.location.hash.replace('#', '').trim().toLowerCase();
@@ -957,8 +957,21 @@ function ServicesPage({ar, t, onNavigate, onSelectService}) {
         lead={company.about.body[i]}
         photo="kitchen.jpg"
       />
-      <section className="wrap section-pad">
-        <ServiceCatalogue ar={ar} onSelect={onSelectService} />
+      <section className="services-band services-page-band">
+        <div className="wrap">
+          <div className="section-head">
+            <div>
+              <span className="kicker">{ar ? 'ماذا نقدم' : 'What We Do'}</span>
+              <h2>{t.services}</h2>
+            </div>
+            <p className="services-page-note">
+              {ar
+                ? 'اضغط على أي خدمة لعرض نطاق العمل وإرسال طلب مباشر.'
+                : 'Open any service to see its scope and send a direct enquiry.'}
+            </p>
+          </div>
+          <ServiceDirectory ar={ar} detailed onSelect={onSelectService} />
+        </div>
       </section>
       <CtaBanner ar={ar} onNavigate={onNavigate} />
     </>

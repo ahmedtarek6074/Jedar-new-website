@@ -1079,8 +1079,8 @@
   "projects": [
     {
       "name": [
-        "شقة جنة 3 | تشطيب داخلي، دمياط الجديدة",
-        "Janna 3 Residence | Interior Fit-Out, New Damietta"
+        "شقة مودرن - نموذج B، جنة 3 | تشطيب داخلي، دمياط الجديدة",
+        "Modern Apartment - Model B, Janna 3 | Interior Fit-Out, New Damietta"
       ],
       "photo": "janna3-after-living.jpg",
       "region": "EG",
@@ -1104,8 +1104,8 @@
         "Janna 3"
       ],
       "alt": [
-        "صالة شقة جنة 3 بعد التنفيذ بأثاث أخضر وإضاءة دافئة",
-        "Completed Janna 3 living room with green armchairs and warm lighting"
+        "شقة مودرن - نموذج B، جنة 3 - تشطيب داخلي",
+        "Modern Apartment - Model B, Janna 3 - Interior Fit-Out"
       ],
       "typeLabel": [
         "شقة جنة 3",
@@ -1118,8 +1118,8 @@
     },
     {
       "name": [
-        "شقة جنة | تشطيب داخلي، القاهرة الجديدة",
-        "Janna Residence | Interior Fit-Out, New Cairo"
+        "شقة عائلية - كمبوند جنة | تشطيب داخلي، القاهرة الجديدة",
+        "Family Apartment - Janna Compound | Interior Fit-Out, New Cairo"
       ],
       "photo": "janna-cairo-living.jpg",
       "region": "EG",
@@ -1143,8 +1143,8 @@
         "Janna"
       ],
       "alt": [
-        "صالة شقة جنة بالقاهرة الجديدة بعد التشطيب",
-        "Completed Janna New Cairo living room"
+        "شقة عائلية - كمبوند جنة - تشطيب داخلي",
+        "Family Apartment - Janna Compound - Interior Fit-Out"
       ],
       "typeLabel": [
         "شقة جنة",
@@ -1157,8 +1157,8 @@
     },
     {
       "name": [
-        "مطبخ أكتوبر | مطبخ مودرن، 6 أكتوبر",
-        "October Kitchen | Modern Kitchen, 6th of October"
+        "مطبخ مينيمال - جزيرة وسطية | مطبخ مودرن، 6 أكتوبر",
+        "Minimal Kitchen - Island Layout | Modern Kitchen, 6th of October"
       ],
       "photo": "october-kitchen.jpg",
       "region": "EG",
@@ -1177,8 +1177,8 @@
         "6th of October"
       ],
       "alt": [
-        "مطبخ داكن بوحدات خشبية وأسطح رخامية",
-        "Dark kitchen with timber units and marble worktops"
+        "مطبخ مينيمال - جزيرة وسطية - مطبخ مودرن",
+        "Minimal Kitchen - Island Layout - Modern Kitchen"
       ],
       "typeLabel": [
         "مطبخ أكتوبر",
@@ -1188,8 +1188,8 @@
     },
     {
       "name": [
-        "شقة المنصورة | تجديد داخلي، المنصورة",
-        "Mansoura Apartment | Interior Renovation, Mansoura"
+        "شقة عائلية مجددة | تجديد داخلي، المنصورة",
+        "Renovated Family Apartment | Interior Renovation, Mansoura"
       ],
       "photo": "mansoura-apartment.jpg",
       "region": "EG",
@@ -1208,8 +1208,8 @@
         "Mansoura"
       ],
       "alt": [
-        "غرفة نوم بعد تجديد شقة المنصورة",
-        "Bedroom after the Mansoura apartment renovation"
+        "شقة عائلية مجددة - تجديد داخلي",
+        "Renovated Family Apartment - Interior Renovation"
       ],
       "typeLabel": [
         "شقة المنصورة",
@@ -1219,8 +1219,8 @@
     },
     {
       "name": [
-        "عيادة الجبالي | تصميم داخلي طبي، دمياط الجديدة",
-        "ElGabaly Clinic | Healthcare Interior, New Damietta"
+        "عيادة بوتيك - انتظار وعلاج | تصميم داخلي طبي، دمياط الجديدة",
+        "Boutique Clinic - Waiting & Treatment | Healthcare Interior, New Damietta"
       ],
       "photo": "gabaly-clinic.jpg",
       "region": "EG",
@@ -1240,8 +1240,8 @@
         "New Damietta"
       ],
       "alt": [
-        "منطقة انتظار عيادة الدكتور محمد الجبالي",
-        "Waiting area at Dr. ElGabaly Clinic"
+        "عيادة بوتيك - انتظار وعلاج - تصميم داخلي طبي",
+        "Boutique Clinic - Waiting & Treatment - Healthcare Interior"
       ],
       "typeLabel": [
         "عيادة الجبالي",
@@ -1251,8 +1251,8 @@
     },
     {
       "name": [
-        "فيلا بيت الوطن | عمارة وواجهات، دمياط الجديدة",
-        "Beit ElWatan Villa | Architecture & Facade, New Damietta"
+        "واجهة فيلا معاصرة - حجر وظلال | عمارة وواجهات، دمياط الجديدة",
+        "Contemporary Villa Facade - Stone & Shadow | Architecture & Facade, New Damietta"
       ],
       "photo": "beit-elwatan.jpg",
       "region": "EG",
@@ -1280,8 +1280,8 @@
         "Beit ElWatan"
       ],
       "alt": [
-        "واجهة فيلا بيت الوطن بعد التنفيذ",
-        "Completed Beit ElWatan villa facade"
+        "واجهة فيلا معاصرة - حجر وظلال - عمارة وواجهات",
+        "Contemporary Villa Facade - Stone & Shadow - Architecture & Facade"
       ],
       "typeLabel": [
         "فيلا بيت الوطن",
@@ -1291,8 +1291,8 @@
     },
     {
       "name": [
-        "مقر شركة | تصميم داخلي إداري، القاهرة الجديدة",
-        "Corporate HQ | Workplace Interior, New Cairo"
+        "مقر إداري - خشب وإضاءة | تصميم داخلي إداري، القاهرة الجديدة",
+        "Corporate Headquarters - Timber & Light | Workplace Interior, New Cairo"
       ],
       "photo": "hq-overview.jpg",
       "region": "EG",
@@ -1312,8 +1312,8 @@
         "New Cairo"
       ],
       "alt": [
-        "مكتب خاص بمقر شركة في القاهرة الجديدة",
-        "Private office at a New Cairo corporate headquarters"
+        "مقر إداري - خشب وإضاءة - تصميم داخلي إداري",
+        "Corporate Headquarters - Timber & Light - Workplace Interior"
       ],
       "typeLabel": [
         "مقر شركة",
@@ -1328,8 +1328,8 @@
     },
     {
       "name": [
-        "شقة ماجدي | تصميم داخلي سكني، القاهرة",
-        "Magdy Apartment | Residential Interior, Cairo"
+        "شقة مودرن دافئة - معيشة وسفرة | تصميم داخلي سكني، القاهرة",
+        "Warm Modern Apartment - Living & Dining | Residential Interior, Cairo"
       ],
       "photo": "magdy-apartment.jpg",
       "region": "EG",
@@ -1348,8 +1348,8 @@
         "Cairo"
       ],
       "alt": [
-        "صالة معيشة خشبية مع تلفزيون مدمج",
-        "Timber living room with an integrated television wall"
+        "شقة مودرن دافئة - معيشة وسفرة - تصميم داخلي سكني",
+        "Warm Modern Apartment - Living & Dining - Residential Interior"
       ],
       "typeLabel": [
         "شقة ماجدي",
@@ -1359,8 +1359,8 @@
     },
     {
       "name": [
-        "شقة زهراء | تصميم داخلي سكني، القاهرة",
-        "Zahraa Apartment | Residential Interior, Cairo"
+        "شقة بتراس - داخلي وخارجي | تصميم داخلي سكني، القاهرة",
+        "Apartment with Terrace - Indoor/Outdoor | Residential Interior, Cairo"
       ],
       "photo": "zahraa-apartment.jpg",
       "region": "EG",
@@ -1379,8 +1379,8 @@
         "Cairo"
       ],
       "alt": [
-        "تراس خارجي بجلسة وإضاءة ناعمة",
-        "Outdoor terrace with seating and soft lighting"
+        "شقة بتراس - داخلي وخارجي - تصميم داخلي سكني",
+        "Apartment with Terrace - Indoor/Outdoor - Residential Interior"
       ],
       "typeLabel": [
         "شقة زهراء",
@@ -1390,8 +1390,8 @@
     },
     {
       "name": [
-        "فيلا سماح | سكن مودرن، السعودية",
-        "Samah Villa | Modern Residence, Saudi Arabia"
+        "فيلا معاصرة - درجات محايدة دافئة | سكن مودرن، السعودية",
+        "Contemporary Villa - Warm Neutrals | Modern Residence, Saudi Arabia"
       ],
       "photo": "villa-samah.jpg",
       "region": "SA",
@@ -1406,8 +1406,8 @@
       ],
       "areaSqm": 420,
       "alt": [
-        "صالة فيلا سماح بتصميم نيو كلاسيك",
-        "Neo-classic living room at Samah Villa"
+        "فيلا معاصرة - درجات محايدة دافئة - سكن مودرن",
+        "Contemporary Villa - Warm Neutrals - Modern Residence"
       ],
       "typeLabel": [
         "فيلا سماح",
@@ -1417,8 +1417,8 @@
     },
     {
       "name": [
-        "فيلا سلام | سكن مودرن، السعودية",
-        "Salam Villa | Modern Residence, Saudi Arabia"
+        "فيلا مودرن - مينيمال ناعم | سكن مودرن، السعودية",
+        "Modern Villa - Soft Minimal | Modern Residence, Saudi Arabia"
       ],
       "photo": "villa-salam.jpg",
       "region": "SA",
@@ -1433,8 +1433,8 @@
       ],
       "areaSqm": 380,
       "alt": [
-        "مجلس رجال في فيلا سلام",
-        "Men’s majlis at Salam Villa"
+        "فيلا مودرن - مينيمال ناعم - سكن مودرن",
+        "Modern Villa - Soft Minimal - Modern Residence"
       ],
       "typeLabel": [
         "فيلا سلام",
@@ -1444,8 +1444,8 @@
     },
     {
       "name": [
-        "فيلا غالية | سكن مودرن، السعودية",
-        "Ghalia Villa | Modern Residence, Saudi Arabia"
+        "فيلا فاخرة - تصميم داخلي متكامل | سكن مودرن، السعودية",
+        "Luxury Villa - Full Interior Scheme | Modern Residence, Saudi Arabia"
       ],
       "photo": "villa-ghalia.jpg",
       "region": "SA",
@@ -1461,8 +1461,8 @@
       "areaSqm": 450,
       "featured": true,
       "alt": [
-        "صالة فيلا غالية بإضاءة نحتية",
-        "Living room at Ghalia Villa with sculptural lighting"
+        "فيلا فاخرة - تصميم داخلي متكامل - سكن مودرن",
+        "Luxury Villa - Full Interior Scheme - Modern Residence"
       ],
       "typeLabel": [
         "فيلا غالية",
@@ -1472,8 +1472,8 @@
     },
     {
       "name": [
-        "فيلا ابتسام | سكن مودرن، السعودية",
-        "Ebtisam Villa | Modern Residence, Saudi Arabia"
+        "فيلا مينيمال - ألوان هادئة | سكن مودرن، السعودية",
+        "Minimal Villa - Calm Palette | Modern Residence, Saudi Arabia"
       ],
       "photo": "villa-ebtisam.jpg",
       "region": "SA",
@@ -1493,8 +1493,8 @@
       ],
       "areaSqm": 400,
       "alt": [
-        "مطبخ فيلا ابتسام بخامات فاتحة",
-        "Light-toned kitchen at Ebtisam Villa"
+        "فيلا مينيمال - ألوان هادئة - سكن مودرن",
+        "Minimal Villa - Calm Palette - Modern Residence"
       ],
       "typeLabel": [
         "فيلا ابتسام",
@@ -1504,8 +1504,8 @@
     },
     {
       "name": [
-        "صالة فراس | مجلس واستقبال، السعودية",
-        "Firas Hall | Majlis & Reception, Saudi Arabia"
+        "مجلس معاصر - صالة استقبال | مجلس واستقبال، السعودية",
+        "Contemporary Majlis - Reception Hall | Majlis & Reception, Saudi Arabia"
       ],
       "photo": "firas-hall.jpg",
       "region": "SA",
@@ -1520,8 +1520,8 @@
       ],
       "areaSqm": 120,
       "alt": [
-        "صالة استقبال فراس بجلسات أرضية",
-        "Firas reception hall with low seating"
+        "مجلس معاصر - صالة استقبال - مجلس واستقبال",
+        "Contemporary Majlis - Reception Hall - Majlis & Reception"
       ],
       "typeLabel": [
         "صالة فراس",
@@ -1531,8 +1531,8 @@
     },
     {
       "name": [
-        "فيلا رغد | سكن مودرن، السعودية",
-        "Raghad Villa | Modern Residence, Saudi Arabia"
+        "فيلا داخلي وخارجي - هوية موحدة | سكن مودرن، السعودية",
+        "Villa Interior & Exterior - Cohesive Scheme | Modern Residence, Saudi Arabia"
       ],
       "photo": "raghad-villa.jpg",
       "region": "SA",
@@ -1547,8 +1547,8 @@
       ],
       "areaSqm": 380,
       "alt": [
-        "صالة فيلا رغد المفتوحة على الحديقة",
-        "Raghad Villa living room opening to the garden"
+        "فيلا داخلي وخارجي - هوية موحدة - سكن مودرن",
+        "Villa Interior & Exterior - Cohesive Scheme - Modern Residence"
       ],
       "typeLabel": [
         "فيلا رغد",
@@ -1558,8 +1558,8 @@
     },
     {
       "name": [
-        "فيلا رهف | سكن مودرن، السعودية",
-        "Rahaf Villa | Modern Residence, Saudi Arabia"
+        "فيلا بصالات استقبال - جناح ضيوف | سكن مودرن، السعودية",
+        "Reception-Focused Villa - Guest Wing | Modern Residence, Saudi Arabia"
       ],
       "photo": "rahaf-villa.jpg",
       "region": "SA",
@@ -1574,8 +1574,8 @@
       ],
       "areaSqm": 360,
       "alt": [
-        "صالة استقبال في فيلا رهف",
-        "Reception room at Rahaf Villa"
+        "فيلا بصالات استقبال - جناح ضيوف - سكن مودرن",
+        "Reception-Focused Villa - Guest Wing - Modern Residence"
       ],
       "typeLabel": [
         "فيلا رهف",
@@ -1585,8 +1585,8 @@
     },
     {
       "name": [
-        "مجلس WSN | تصميم داخلي مخصص، السعودية",
-        "WSN Majlis | Bespoke Interior, Saudi Arabia"
+        "مجلس مخصص - نجارة تفصيلية | تصميم داخلي مخصص، السعودية",
+        "Bespoke Majlis - Custom Joinery | Bespoke Interior, Saudi Arabia"
       ],
       "photo": "wsn-majlis.jpg",
       "region": "SA",
@@ -1601,8 +1601,8 @@
       ],
       "areaSqm": 80,
       "alt": [
-        "مجلس WSN بجلسات منخفضة وسجاد شرقي",
-        "WSN majlis with low seating and oriental rugs"
+        "مجلس مخصص - نجارة تفصيلية - تصميم داخلي مخصص",
+        "Bespoke Majlis - Custom Joinery - Bespoke Interior"
       ],
       "typeLabel": [
         "مجلس WSN",
@@ -1612,8 +1612,8 @@
     },
     {
       "name": [
-        "مدخل مشاري | تفاصيل داخلية، السعودية",
-        "Moshari Entrance | Interior Detail, Saudi Arabia"
+        "مدخل - حجر ونحاس | تفاصيل داخلية، السعودية",
+        "Entrance Vestibule - Stone & Brass | Interior Detail, Saudi Arabia"
       ],
       "photo": "moshari-entrance.jpg",
       "region": "SA",
@@ -1628,8 +1628,8 @@
       ],
       "areaSqm": 60,
       "alt": [
-        "مدخل فيلا مشاري بلوحة خشبية ومرآة",
-        "Moshari villa entrance with timber panelling and a mirror"
+        "مدخل - حجر ونحاس - تفاصيل داخلية",
+        "Entrance Vestibule - Stone & Brass - Interior Detail"
       ],
       "typeLabel": [
         "مدخل مشاري",
@@ -1639,8 +1639,8 @@
     },
     {
       "name": [
-        "فيلا رهف | دراسة واجهات، السعودية",
-        "Rahaf Villa | Facade Study, Saudi Arabia"
+        "واجهة فيلا - دراسة حجر وإضاءة | تصميم واجهات، السعودية",
+        "Villa Facade - Stone & Light Study | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-rahaf.jpg",
       "region": "SA",
@@ -1655,8 +1655,8 @@
       ],
       "areaSqm": 420,
       "alt": [
-        "واجهة فيلا رهف الحجرية",
-        "Stone facade of Rahaf Villa"
+        "واجهة فيلا - دراسة حجر وإضاءة - تصميم واجهات",
+        "Villa Facade - Stone & Light Study - Facade Design"
       ],
       "typeLabel": [
         "فيلا رهف",
@@ -1666,8 +1666,8 @@
     },
     {
       "name": [
-        "فيلا ريم | دراسة واجهات، السعودية",
-        "Reem Villa | Facade Study, Saudi Arabia"
+        "واجهة ولاندسكيب فيلا - مدخل متدرج | واجهة ولاندسكيب، السعودية",
+        "Villa Facade & Landscape - Layered Entry | Facade & Landscape, Saudi Arabia"
       ],
       "photo": "facade-reem.jpg",
       "region": "SA",
@@ -1682,8 +1682,8 @@
       ],
       "areaSqm": 380,
       "alt": [
-        "واجهة فيلا ريم وممر الحديقة",
-        "Reem Villa facade and garden path"
+        "واجهة ولاندسكيب فيلا - مدخل متدرج - واجهة ولاندسكيب",
+        "Villa Facade & Landscape - Layered Entry - Facade & Landscape"
       ],
       "typeLabel": [
         "فيلا ريم",
@@ -1693,8 +1693,8 @@
     },
     {
       "name": [
-        "فيلا شيخة | دراسة واجهات، السعودية",
-        "Sheikha Villa | Facade Study, Saudi Arabia"
+        "واجهة ومدخل فيلا - بوابة مؤطرة | واجهة ومدخل، السعودية",
+        "Villa Facade & Entrance - Framed Portal | Facade & Entrance, Saudi Arabia"
       ],
       "photo": "facade-sheikha.jpg",
       "region": "SA",
@@ -1709,8 +1709,8 @@
       ],
       "areaSqm": 450,
       "alt": [
-        "مدخل فيلا شيخة الحجري",
-        "Stone entrance of Sheikha Villa"
+        "واجهة ومدخل فيلا - بوابة مؤطرة - واجهة ومدخل",
+        "Villa Facade & Entrance - Framed Portal - Facade & Entrance"
       ],
       "typeLabel": [
         "فيلا شيخة",
@@ -1720,8 +1720,8 @@
     },
     {
       "name": [
-        "فيلا هنادي | واجهة ومسبح، السعودية",
-        "Hanadi Villa | Facade & Pool, Saudi Arabia"
+        "فيلا بمسبح - واجهة ولاندسكيب | واجهة ولاندسكيب ومسبح، السعودية",
+        "Villa with Pool - Facade & Landscape | Facade, Landscape & Pool, Saudi Arabia"
       ],
       "photo": "facade-hanadi.jpg",
       "region": "SA",
@@ -1737,8 +1737,8 @@
       "areaSqm": 600,
       "featured": true,
       "alt": [
-        "مسبح فيلا هنادي وواجهة زجاجية",
-        "Hanadi Villa pool and glazed facade"
+        "فيلا بمسبح - واجهة ولاندسكيب - واجهة ولاندسكيب ومسبح",
+        "Villa with Pool - Facade & Landscape - Facade"
       ],
       "typeLabel": [
         "فيلا هنادي",
@@ -1748,8 +1748,8 @@
     },
     {
       "name": [
-        "فيلا نيو كلاسيك | دراسة واجهات، السعودية",
-        "Neo-Classic Villa | Facade Study, Saudi Arabia"
+        "فيلا نيو كلاسيك - دراسة واجهة ليلية | تصميم واجهة كلاسيكية، السعودية",
+        "Neo-Classical Villa - Night Facade Study | Classic Facade Design, Saudi Arabia"
       ],
       "photo": "facade-neoclassic-night.jpg",
       "region": "SA",
@@ -1764,8 +1764,8 @@
       ],
       "areaSqm": 520,
       "alt": [
-        "واجهة نيو كلاسيك ليلاً",
-        "Neo-classic facade at night"
+        "فيلا نيو كلاسيك - دراسة واجهة ليلية - تصميم واجهة كلاسيكية",
+        "Neo-Classical Villa - Night Facade Study - Classic Facade Design"
       ],
       "typeLabel": [
         "فيلا نيو كلاسيك",
@@ -1775,8 +1775,8 @@
     },
     {
       "name": [
-        "فيلا غالية | دراسة واجهات، السعودية",
-        "Ghalia Villa | Facade Study, Saudi Arabia"
+        "واجهة فيلا - دراسة نسب كلاسيكية | تصميم واجهات، السعودية",
+        "Villa Facade - Classical Proportion Study | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-ghalia.jpg",
       "region": "SA",
@@ -1791,8 +1791,8 @@
       ],
       "areaSqm": 420,
       "alt": [
-        "واجهة فيلا غالية البيضاء",
-        "White facade of Ghalia Villa"
+        "واجهة فيلا - دراسة نسب كلاسيكية - تصميم واجهات",
+        "Villa Facade - Classical Proportion Study - Facade Design"
       ],
       "typeLabel": [
         "فيلا غالية",
@@ -1802,8 +1802,8 @@
     },
     {
       "name": [
-        "مخبز قوت | تصميم داخلي تجاري، السعودية",
-        "Quot Bakery | Retail Interior, Saudi Arabia"
+        "مخبز حرفي - طوب صناعي | تصميم داخلي تجاري، السعودية",
+        "Artisan Bakery - Industrial Brick | Retail Interior, Saudi Arabia"
       ],
       "photo": "quot-bakery.jpg",
       "region": "SA",
@@ -1819,8 +1819,8 @@
       "areaSqm": 180,
       "featured": true,
       "alt": [
-        "مخبز قوت بالطوب الأحمر وأرفف العرض",
-        "Quot Bakery with red brick and display shelving"
+        "مخبز حرفي - طوب صناعي - تصميم داخلي تجاري",
+        "Artisan Bakery - Industrial Brick - Retail Interior"
       ],
       "typeLabel": [
         "مخبز قوت",
@@ -1830,8 +1830,8 @@
     },
     {
       "name": [
-        "مطعم الغنائم | تصميم داخلي ضيافة، السعودية",
-        "Al Ghanaim Restaurant | Hospitality Interior, Saudi Arabia"
+        "مطعم معاصر - ضيافة دافئة | تصميم داخلي ضيافة، السعودية",
+        "Contemporary Restaurant - Warm Hospitality | Hospitality Interior, Saudi Arabia"
       ],
       "photo": "ghanaim-restaurant.jpg",
       "region": "SA",
@@ -1846,8 +1846,8 @@
       ],
       "areaSqm": 240,
       "alt": [
-        "مطعم الغنائم بأقواس وجلسات أرضية",
-        "Al Ghanaim Restaurant with arches and low seating"
+        "مطعم معاصر - ضيافة دافئة - تصميم داخلي ضيافة",
+        "Contemporary Restaurant - Warm Hospitality - Hospitality Interior"
       ],
       "typeLabel": [
         "مطعم الغنائم",
@@ -1857,8 +1857,8 @@
     },
     {
       "name": [
-        "كافيه رهف | تصميم داخلي كافيه، السعودية",
-        "Cafe Rahaf | Cafe Interior, Saudi Arabia"
+        "كافيه متخصص - جلسات لاونج | تصميم داخلي كافيه، السعودية",
+        "Specialty Café - Lounge Seating | Café Interior, Saudi Arabia"
       ],
       "photo": "cafe-rahaf.jpg",
       "region": "SA",
@@ -1873,8 +1873,8 @@
       ],
       "areaSqm": 160,
       "alt": [
-        "كافيه رهف بالخامات الخشبية",
-        "Cafe Rahaf with timber finishes"
+        "كافيه متخصص - جلسات لاونج - تصميم داخلي كافيه",
+        "Specialty Café - Lounge Seating - Café Interior"
       ],
       "typeLabel": [
         "كافيه رهف",
@@ -1884,8 +1884,8 @@
     },
     {
       "name": [
-        "صالون شوق | تصميم داخلي صالون، السعودية",
-        "Shawq Salon | Beauty Interior, Saudi Arabia"
+        "صالون تجميل - مرايا ورخام | تصميم داخلي صالون، السعودية",
+        "Beauty Salon - Mirror & Marble | Beauty Interior, Saudi Arabia"
       ],
       "photo": "shawq-salon.jpg",
       "region": "SA",
@@ -1900,8 +1900,8 @@
       ],
       "areaSqm": 140,
       "alt": [
-        "صالون شوق بمحطات عمل ومرايا",
-        "Shawq Salon with workstations and mirrors"
+        "صالون تجميل - مرايا ورخام - تصميم داخلي صالون",
+        "Beauty Salon - Mirror & Marble - Beauty Interior"
       ],
       "typeLabel": [
         "صالون شوق",
@@ -1911,8 +1911,8 @@
     },
     {
       "name": [
-        "مكتب رهف | تصميم داخلي إداري، السعودية",
-        "Rahaf Office | Workplace Interior, Saudi Arabia"
+        "مكتب خاص - جناح تنفيذي | تصميم داخلي إداري، السعودية",
+        "Private Office - Executive Suite | Workplace Interior, Saudi Arabia"
       ],
       "photo": "rahaf-office.jpg",
       "region": "SA",
@@ -1927,8 +1927,8 @@
       ],
       "areaSqm": 180,
       "alt": [
-        "مكتب رهف بجدران زجاجية",
-        "Rahaf Office with glass partitions"
+        "مكتب خاص - جناح تنفيذي - تصميم داخلي إداري",
+        "Private Office - Executive Suite - Workplace Interior"
       ],
       "typeLabel": [
         "مكتب رهف",
@@ -1938,8 +1938,8 @@
     },
     {
       "name": [
-        "مكتب نوف | تصميم داخلي إداري، السعودية",
-        "Nouf Office | Workplace Interior, Saudi Arabia"
+        "مكتب تنفيذي - فخامة هادئة | تصميم داخلي إداري، السعودية",
+        "Executive Office - Quiet Luxury | Workplace Interior, Saudi Arabia"
       ],
       "photo": "nouf-office.jpg",
       "region": "SA",
@@ -1954,8 +1954,8 @@
       ],
       "areaSqm": 90,
       "alt": [
-        "مكتب نوف الخاص بالخشب والسجاد الشرقي",
-        "Nouf private office with timber and oriental rugs"
+        "مكتب تنفيذي - فخامة هادئة - تصميم داخلي إداري",
+        "Executive Office - Quiet Luxury - Workplace Interior"
       ],
       "typeLabel": [
         "مكتب نوف",
@@ -1965,8 +1965,8 @@
     },
     {
       "name": [
-        "حديقة فراس | تصميم لاندسكيب، السعودية",
-        "Firas Garden | Landscape Design, Saudi Arabia"
+        "حديقة خاصة - جلسات مظللة | تصميم لاندسكيب، السعودية",
+        "Private Garden - Shaded Seating | Landscape Design, Saudi Arabia"
       ],
       "photo": "firas-garden.jpg",
       "region": "SA",
@@ -1981,8 +1981,8 @@
       ],
       "areaSqm": 260,
       "alt": [
-        "حديقة فراس بممرات حجرية وإضاءة",
-        "Firas Garden with stone paths and lighting"
+        "حديقة خاصة - جلسات مظللة - تصميم لاندسكيب",
+        "Private Garden - Shaded Seating - Landscape Design"
       ],
       "typeLabel": [
         "حديقة فراس",
@@ -1992,8 +1992,8 @@
     },
     {
       "name": [
-        "لاندسكيب مروة | تصميم خارجي، السعودية",
-        "Marwa Landscape | Outdoor Design, Saudi Arabia"
+        "حديقة وشلال - تراس مسائي | تصميم خارجي، السعودية",
+        "Garden & Water Feature - Evening Terrace | Outdoor Design, Saudi Arabia"
       ],
       "photo": "landscape-marwa.jpg",
       "region": "SA",
@@ -2008,8 +2008,8 @@
       ],
       "areaSqm": 300,
       "alt": [
-        "حديقة مروة بالشلال الحجري",
-        "Marwa garden with a stone water feature"
+        "حديقة وشلال - تراس مسائي - تصميم خارجي",
+        "Garden & Water Feature - Evening Terrace - Outdoor Design"
       ],
       "typeLabel": [
         "لاندسكيب مروة",
@@ -2019,8 +2019,8 @@
     },
     {
       "name": [
-        "بلو عبايا | تصميم داخلي تجاري، الإمارات",
-        "Blue Abaya | Retail Interior, UAE"
+        "بوتيك عبايات - لمسة زرقاء | تصميم داخلي تجاري، الإمارات",
+        "Abaya Boutique - Blue Accent | Retail Interior, UAE"
       ],
       "photo": "blue-abaya.jpg",
       "region": "AE",
@@ -2035,8 +2035,8 @@
       ],
       "areaSqm": 120,
       "alt": [
-        "متجر بلو عبايا بواجهة زجاجية",
-        "Blue Abaya boutique with a glazed front"
+        "بوتيك عبايات - لمسة زرقاء - تصميم داخلي تجاري",
+        "Abaya Boutique - Blue Accent - Retail Interior"
       ],
       "typeLabel": [
         "بلو عبايا",
@@ -2046,8 +2046,8 @@
     },
     {
       "name": [
-        "تي إيه عبايا | تصميم داخلي تجاري، قطر",
-        "TAA Abaya | Retail Interior, Qatar"
+        "بوتيك عبايات - عرض مينيمال | تصميم داخلي تجاري، قطر",
+        "Abaya Boutique - Minimal Display | Retail Interior, Qatar"
       ],
       "photo": "taa-abaya.jpg",
       "region": "QA",
@@ -2062,8 +2062,8 @@
       ],
       "areaSqm": 110,
       "alt": [
-        "متجر تي إيه عبايا من الداخل",
-        "Interior of TAA Abaya boutique"
+        "بوتيك عبايات - عرض مينيمال - تصميم داخلي تجاري",
+        "Abaya Boutique - Minimal Display - Retail Interior"
       ],
       "typeLabel": [
         "تي إيه عبايا",
@@ -2073,8 +2073,8 @@
     },
     {
       "name": [
-        "دوار الشواية | تصميم داخلي مطعم، قطر",
-        "Dawar Al Shawaya | Restaurant Interior, Qatar"
+        "مطعم مشويات - ريفي حديث | تصميم داخلي مطعم، قطر",
+        "Grill Restaurant - Rustic Modern | Restaurant Interior, Qatar"
       ],
       "photo": "dawar-shawaya.jpg",
       "region": "QA",
@@ -2089,8 +2089,8 @@
       ],
       "areaSqm": 220,
       "alt": [
-        "دوار الشواية بفراغ مزدوج وسلالم زرقاء",
-        "Dawar Al Shawaya with a double-height space and blue stair"
+        "مطعم مشويات - ريفي حديث - تصميم داخلي مطعم",
+        "Grill Restaurant - Rustic Modern - Restaurant Interior"
       ],
       "typeLabel": [
         "دوار الشواية",
@@ -2100,8 +2100,8 @@
     },
     {
       "name": [
-        "غرفة لعب ماريا | تصميم داخلي أطفال، الإمارات",
-        "Maria Playroom | Kids Interior, UAE"
+        "غرفة ألعاب أطفال - لعب آمن | تصميم داخلي أطفال، الإمارات",
+        "Kids Playroom - Soft Play | Kids Interior, UAE"
       ],
       "photo": "maria-playroom.jpg",
       "region": "AE",
@@ -2116,8 +2116,8 @@
       ],
       "areaSqm": 180,
       "alt": [
-        "غرفة لعب ماريا بالمنزلق والأرفف",
-        "Maria playroom with a slide and low shelving"
+        "غرفة ألعاب أطفال - لعب آمن - تصميم داخلي أطفال",
+        "Kids Playroom - Soft Play - Kids Interior"
       ],
       "typeLabel": [
         "غرفة لعب ماريا",
@@ -2127,8 +2127,8 @@
     },
     {
       "name": [
-        "غرفة لعب لما | تصميم داخلي أطفال، السعودية",
-        "Lama Playroom | Kids Interior, Saudi Arabia"
+        "غرفة ألعاب أطفال - ألوان باستيل | تصميم داخلي أطفال، السعودية",
+        "Kids Playroom - Pastel Palette | Kids Interior, Saudi Arabia"
       ],
       "photo": "lama-playroom.jpg",
       "region": "SA",
@@ -2143,8 +2143,8 @@
       ],
       "areaSqm": 200,
       "alt": [
-        "غرفة لعب لما بجلسات دائرية",
-        "Lama playroom with circular seating"
+        "غرفة ألعاب أطفال - ألوان باستيل - تصميم داخلي أطفال",
+        "Kids Playroom - Pastel Palette - Kids Interior"
       ],
       "typeLabel": [
         "غرفة لعب لما",
@@ -2154,8 +2154,8 @@
     },
     {
       "name": [
-        "غرفة لعب ديالا | تصميم داخلي أطفال، قطر",
-        "Daiala Playroom | Kids Interior, Qatar"
+        "غرفة ألعاب أطفال - ركن قراءة | تصميم داخلي أطفال، قطر",
+        "Kids Playroom - Reading Corner | Kids Interior, Qatar"
       ],
       "photo": "daiala-playroom.jpg",
       "region": "QA",
@@ -2170,8 +2170,8 @@
       ],
       "areaSqm": 190,
       "alt": [
-        "غرفة لعب ديالا بالأقواس والألوان الباستيل",
-        "Daiala playroom with arches and pastel colours"
+        "غرفة ألعاب أطفال - ركن قراءة - تصميم داخلي أطفال",
+        "Kids Playroom - Reading Corner - Kids Interior"
       ],
       "typeLabel": [
         "غرفة لعب ديالا",
@@ -2181,8 +2181,8 @@
     },
     {
       "name": [
-        "تسفيفة درايف ثرو | مفهوم مطاعم، الإمارات",
-        "Tasfifa Drive-Thru | F&B Concept, UAE"
+        "مفهوم درايف ثرو - واجهة شارع | مفهوم مطاعم، الإمارات",
+        "Drive-Thru Concept - Street Facade | F&B Concept, UAE"
       ],
       "photo": "tasfifa-drive-thru.jpg",
       "region": "AE",
@@ -2197,8 +2197,8 @@
       ],
       "areaSqm": 95,
       "alt": [
-        "واجهة تسفيفة درايف ثرو",
-        "Tasfifa drive-thru facade"
+        "مفهوم درايف ثرو - واجهة شارع - مفهوم مطاعم",
+        "Drive-Thru Concept - Street Facade - F&B Concept"
       ],
       "typeLabel": [
         "تسفيفة درايف ثرو",
@@ -2208,8 +2208,8 @@
     },
     {
       "name": [
-        "مساحة عمل مشتركة | تصميم مساحات عمل، قطر",
-        "Coworking Studio | Workspace Design, Qatar"
+        "مساحة عمل مشتركة - مكاتب مفتوحة | تصميم مساحات عمل، قطر",
+        "Coworking Studio - Open Desk Layout | Workspace Design, Qatar"
       ],
       "photo": "cowork-space.jpg",
       "region": "QA",
@@ -2224,8 +2224,8 @@
       ],
       "areaSqm": 240,
       "alt": [
-        "مساحة عمل مشتركة بأقواس بيضاء",
-        "Coworking studio with white arches"
+        "مساحة عمل مشتركة - مكاتب مفتوحة - تصميم مساحات عمل",
+        "Coworking Studio - Open Desk Layout - Workspace Design"
       ],
       "typeLabel": [
         "مساحة عمل مشتركة",
@@ -2235,8 +2235,8 @@
     },
     {
       "name": [
-        "مكتب تسويق عقاري | تصميم داخلي إداري، الإمارات",
-        "Real Estate Office | Workplace Interior, UAE"
+        "مكتب عقاري - صالة عملاء | تصميم داخلي إداري، الإمارات",
+        "Real Estate Office - Client Lounge | Workplace Interior, UAE"
       ],
       "photo": "real-estate-office.jpg",
       "region": "AE",
@@ -2251,8 +2251,8 @@
       ],
       "areaSqm": 160,
       "alt": [
-        "مكتب تسويق عقاري بجدار علامة",
-        "Real estate marketing office with a brand wall"
+        "مكتب عقاري - صالة عملاء - تصميم داخلي إداري",
+        "Real Estate Office - Client Lounge - Workplace Interior"
       ],
       "typeLabel": [
         "مكتب تسويق عقاري",
@@ -2262,8 +2262,8 @@
     },
     {
       "name": [
-        "وكالة سوشيال ميديا | تصميم داخلي إداري، الإمارات",
-        "Social Media Agency | Workplace Interior, UAE"
+        "مقر وكالة إبداعية - ستوديو مفتوح | تصميم داخلي إداري، الإمارات",
+        "Creative Agency HQ - Studio Loft | Workplace Interior, UAE"
       ],
       "photo": "social-media-agency.jpg",
       "region": "AE",
@@ -2278,8 +2278,8 @@
       ],
       "areaSqm": 280,
       "alt": [
-        "مقر وكالة سوشيال ميديا بمساحة مفتوحة",
-        "Social media agency open workspace"
+        "مقر وكالة إبداعية - ستوديو مفتوح - تصميم داخلي إداري",
+        "Creative Agency HQ - Studio Loft - Workplace Interior"
       ],
       "typeLabel": [
         "وكالة سوشيال ميديا",
@@ -2289,8 +2289,8 @@
     },
     {
       "name": [
-        "مجلس كلاسيك | تصميم داخلي مخصص، العراق",
-        "Classical Majlis | Bespoke Interior, Iraq"
+        "مجلس كلاسيكي - زخرفة وتناظر | تصميم داخلي مخصص، العراق",
+        "Classical Majlis - Ornament & Symmetry | Bespoke Interior, Iraq"
       ],
       "photo": "iraqi-majlis.jpg",
       "region": "IQ",
@@ -2305,8 +2305,8 @@
       ],
       "areaSqm": 90,
       "alt": [
-        "مجلس كلاسيكي عراقي بزخارف جبسية",
-        "Iraqi classical majlis with plaster ornament"
+        "مجلس كلاسيكي - زخرفة وتناظر - تصميم داخلي مخصص",
+        "Classical Majlis - Ornament & Symmetry - Bespoke Interior"
       ],
       "typeLabel": [
         "مجلس كلاسيك",
@@ -2316,8 +2316,8 @@
     },
     {
       "name": [
-        "مطبخ عراقي | مطبخ مودرن، العراق",
-        "Iraqi Kitchen | Modern Kitchen, Iraq"
+        "مطبخ مودرن - خزائن بدون مقابض | تصميم مطبخ، العراق",
+        "Modern Kitchen - Handleless Cabinetry | Kitchen Design, Iraq"
       ],
       "photo": "iraqi-kitchen.jpg",
       "region": "IQ",
@@ -2332,8 +2332,8 @@
       ],
       "areaSqm": 30,
       "alt": [
-        "مطبخ عراقي بوحدات فاتحة",
-        "Iraqi kitchen with pale units"
+        "مطبخ مودرن - خزائن بدون مقابض - تصميم مطبخ",
+        "Modern Kitchen - Handleless Cabinetry - Kitchen Design"
       ],
       "typeLabel": [
         "مطبخ عراقي",
@@ -2343,8 +2343,8 @@
     },
     {
       "name": [
-        "برج تجاري | تنسيق BIM، الدوحة",
-        "Commercial Tower | BIM Coordination, Doha"
+        "برج تجاري - تنسيق بلا تعارضات | تنسيق BIM، الدوحة",
+        "Commercial Tower - Clash-Free Coordination | BIM Coordination, Doha"
       ],
       "photo": "qa-bim-tower.jpg",
       "region": "QA",
@@ -2363,8 +2363,8 @@
         "Doha"
       ],
       "alt": [
-        "نموذج BIM منسّق لبرج تجاري في الدوحة",
-        "Coordinated BIM model of a commercial tower in Doha"
+        "برج تجاري - تنسيق بلا تعارضات - تنسيق BIM",
+        "Commercial Tower - Clash-Free Coordination - BIM Coordination"
       ],
       "typeLabel": [
         "برج تجاري",
@@ -2375,8 +2375,8 @@
     },
     {
       "name": [
-        "هيكل إنشائي | نموذج Revit، القاهرة",
-        "Structural Frame | Revit Model, Cairo"
+        "هيكل إنشائي - نموذج LOD 400 | نموذج Revit، القاهرة",
+        "Structural Frame - LOD 400 Model | Revit Model, Cairo"
       ],
       "photo": "revit-structural-frame.jpg",
       "region": "EG",
@@ -2395,8 +2395,8 @@
         "Cairo"
       ],
       "alt": [
-        "نموذج الهيكل الخرساني في Revit",
-        "Structural concrete frame model in Revit"
+        "هيكل إنشائي - نموذج LOD 400 - نموذج Revit",
+        "Structural Frame - LOD 400 Model - Revit Model"
       ],
       "typeLabel": [
         "هيكل إنشائي",
@@ -2407,8 +2407,8 @@
     },
     {
       "name": [
-        "مبنى تجاري | تصميم MEP، الإسكندرية",
-        "Commercial Building | MEP Design, Alexandria"
+        "مبنى تجاري - MEP متكامل | تصميم MEP، الإسكندرية",
+        "Commercial Building - Integrated MEP | MEP Design, Alexandria"
       ],
       "photo": "mep-hvac.jpg",
       "region": "EG",
@@ -2427,8 +2427,8 @@
         "Alexandria"
       ],
       "alt": [
-        "تنسيق خدمات MEP لمبنى تجاري",
-        "MEP coordination for a commercial building"
+        "مبنى تجاري - MEP متكامل - تصميم MEP",
+        "Commercial Building - Integrated MEP - MEP Design"
       ],
       "typeLabel": [
         "مبنى تجاري",
@@ -2438,8 +2438,8 @@
     },
     {
       "name": [
-        "منشأة طبية | تصميم HVAC، جدة",
-        "Healthcare Facility | HVAC Design, Jeddah"
+        "منشأة طبية - تنسيق HVAC | تصميم HVAC، جدة",
+        "Healthcare Facility - HVAC Coordination | HVAC Design, Jeddah"
       ],
       "photo": "hvac-equipment.jpg",
       "region": "SA",
@@ -2458,8 +2458,8 @@
         "Jeddah"
       ],
       "alt": [
-        "أنظمة تكييف ومسارات هواء لمنشأة طبية",
-        "HVAC systems and duct routes for a healthcare facility"
+        "منشأة طبية - تنسيق HVAC - تصميم HVAC",
+        "Healthcare Facility - HVAC Coordination - HVAC Design"
       ],
       "typeLabel": [
         "منشأة طبية",
@@ -2469,8 +2469,8 @@
     },
     {
       "name": [
-        "منتجع ساحلي | تشطيب وتصميم داخلي، عُمان",
-        "Coastal Resort | Fit-Out & Interior, Oman"
+        "منتجع ساحلي - تشطيب داخلي وخارجي | تشطيب وتصميم داخلي، عُمان",
+        "Coastal Resort - Indoor/Outdoor Fit-Out | Fit-Out & Interior, Oman"
       ],
       "photo": "om-resort-mep.jpg",
       "region": "OM",
@@ -2497,12 +2497,16 @@
         "منتجع ساحلي",
         "Coastal Resort"
       ],
-      "date": "2026-07"
+      "date": "2026-07",
+      "alt": [
+        "منتجع ساحلي - تشطيب داخلي وخارجي - تشطيب وتصميم داخلي",
+        "Coastal Resort - Indoor/Outdoor Fit-Out - Fit-Out & Interior"
+      ]
     },
     {
       "name": [
-        "مطعم برجيل | تصميم داخلي ضيافة، البحرين",
-        "Barjeel Restaurant | Hospitality Interior, Bahrain"
+        "مطعم على الواجهة المائية - تفاصيل تراثية | تصميم داخلي ضيافة، البحرين",
+        "Waterfront Restaurant - Heritage Details | Hospitality Interior, Bahrain"
       ],
       "photo": "bh-restaurant.jpg",
       "region": "BH",
@@ -2529,12 +2533,16 @@
         "مطعم برجيل",
         "Barjeel Restaurant"
       ],
-      "date": "2023-05"
+      "date": "2023-05",
+      "alt": [
+        "مطعم على الواجهة المائية - تفاصيل تراثية - تصميم داخلي ضيافة",
+        "Waterfront Restaurant - Heritage Details - Hospitality Interior"
+      ]
     },
     {
       "name": [
-        "مول الكويت | تنسيق BIM، مدينة الكويت",
-        "Kuwait Mall | BIM Coordination, Kuwait City"
+        "مول تجاري - BIM متعدد التخصصات | تنسيق BIM، مدينة الكويت",
+        "Retail Mall - Multidisciplinary BIM | BIM Coordination, Kuwait City"
       ],
       "photo": "kw-bim-mall.jpg",
       "region": "KW",
@@ -2562,16 +2570,16 @@
         "Kuwait Mall"
       ],
       "alt": [
-        "نموذج تنسيق BIM لمولى الكويت",
-        "BIM coordination model for Kuwait Mall"
+        "مول تجاري - BIM متعدد التخصصات - تنسيق BIM",
+        "Retail Mall - Multidisciplinary BIM - BIM Coordination"
       ],
       "sourceUrl": "https://www.behance.net/gallery/254290719/Documentacion-BIM-MEP",
       "date": "2022-06"
     },
     {
       "name": [
-        "برج سعودي | تنسيق BIM، الرياض",
-        "Saudi Tower | BIM Coordination, Riyadh"
+        "برج مرتفع - نموذج BIM موحد | تنسيق BIM، الرياض",
+        "High-Rise Tower - Federated BIM Model | BIM Coordination, Riyadh"
       ],
       "photo": "sa-bim-tower.jpg",
       "region": "SA",
@@ -2599,16 +2607,16 @@
         "Saudi Tower"
       ],
       "alt": [
-        "نموذج BIM لبرج في الرياض",
-        "BIM model of a tower in Riyadh"
+        "برج مرتفع - نموذج BIM موحد - تنسيق BIM",
+        "High-Rise Tower - Federated BIM Model - BIM Coordination"
       ],
       "sourceUrl": "https://www.behance.net/gallery/257924373/Civil-BIM-Portfolio-Revit-Navisworks-Tekla-Dynamo",
       "date": "2024-10"
     },
     {
       "name": [
-        "فيلا معمارية 01 | تصميم واجهات، السعودية",
-        "Architectural Villa 01 | Facade Design, Saudi Arabia"
+        "دراسة واجهة فيلا 01 | تصميم واجهات، السعودية",
+        "Villa Facade Study 01 | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-01.jpg",
       "region": "SA",
@@ -2622,8 +2630,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 01 بتصميم معماري",
-        "Architectural Villa 01 facade"
+        "دراسة واجهة فيلا 01 - تصميم واجهات",
+        "Villa Facade Study 01 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 01",
@@ -2633,8 +2641,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 02 | تصميم واجهات، السعودية",
-        "Architectural Villa 02 | Facade Design, Saudi Arabia"
+        "دراسة واجهة فيلا 02 | تصميم واجهات، السعودية",
+        "Villa Facade Study 02 | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-02.jpg",
       "region": "SA",
@@ -2648,8 +2656,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 02 بتصميم معماري",
-        "Architectural Villa 02 facade"
+        "دراسة واجهة فيلا 02 - تصميم واجهات",
+        "Villa Facade Study 02 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 02",
@@ -2659,8 +2667,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 03 | تصميم واجهات، السعودية",
-        "Architectural Villa 03 | Facade Design, Saudi Arabia"
+        "دراسة واجهة فيلا 03 | تصميم واجهات، السعودية",
+        "Villa Facade Study 03 | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-03.jpg",
       "region": "SA",
@@ -2674,8 +2682,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 03 بتصميم معماري",
-        "Architectural Villa 03 facade"
+        "دراسة واجهة فيلا 03 - تصميم واجهات",
+        "Villa Facade Study 03 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 03",
@@ -2685,8 +2693,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 04 | تصميم واجهات، السعودية",
-        "Architectural Villa 04 | Facade Design, Saudi Arabia"
+        "دراسة واجهة فيلا 04 | تصميم واجهات، السعودية",
+        "Villa Facade Study 04 | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-04.jpg",
       "region": "SA",
@@ -2700,8 +2708,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 04 بتصميم معماري",
-        "Architectural Villa 04 facade"
+        "دراسة واجهة فيلا 04 - تصميم واجهات",
+        "Villa Facade Study 04 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 04",
@@ -2711,8 +2719,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 05 | تصميم واجهات، السعودية",
-        "Architectural Villa 05 | Facade Design, Saudi Arabia"
+        "دراسة واجهة فيلا 05 | تصميم واجهات، السعودية",
+        "Villa Facade Study 05 | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-05.jpg",
       "region": "SA",
@@ -2726,8 +2734,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 05 بتصميم معماري",
-        "Architectural Villa 05 facade"
+        "دراسة واجهة فيلا 05 - تصميم واجهات",
+        "Villa Facade Study 05 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 05",
@@ -2737,8 +2745,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 06 | تصميم واجهات، السعودية",
-        "Architectural Villa 06 | Facade Design, Saudi Arabia"
+        "دراسة واجهة فيلا 06 | تصميم واجهات، السعودية",
+        "Villa Facade Study 06 | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-06.jpg",
       "region": "SA",
@@ -2752,8 +2760,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 06 بتصميم معماري",
-        "Architectural Villa 06 facade"
+        "دراسة واجهة فيلا 06 - تصميم واجهات",
+        "Villa Facade Study 06 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 06",
@@ -2763,8 +2771,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 07 | تصميم واجهات، السعودية",
-        "Architectural Villa 07 | Facade Design, Saudi Arabia"
+        "دراسة واجهة فيلا 07 | تصميم واجهات، السعودية",
+        "Villa Facade Study 07 | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-07.jpg",
       "region": "SA",
@@ -2778,8 +2786,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 07 بتصميم معماري",
-        "Architectural Villa 07 facade"
+        "دراسة واجهة فيلا 07 - تصميم واجهات",
+        "Villa Facade Study 07 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 07",
@@ -2789,8 +2797,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 08 | تصميم واجهات، السعودية",
-        "Architectural Villa 08 | Facade Design, Saudi Arabia"
+        "دراسة واجهة فيلا 08 | تصميم واجهات، السعودية",
+        "Villa Facade Study 08 | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-08.jpg",
       "region": "SA",
@@ -2804,8 +2812,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 08 بتصميم معماري",
-        "Architectural Villa 08 facade"
+        "دراسة واجهة فيلا 08 - تصميم واجهات",
+        "Villa Facade Study 08 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 08",
@@ -2815,8 +2823,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 09 | تصميم واجهات، السعودية",
-        "Architectural Villa 09 | Facade Design, Saudi Arabia"
+        "دراسة واجهة فيلا 09 | تصميم واجهات، السعودية",
+        "Villa Facade Study 09 | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-09.jpg",
       "region": "SA",
@@ -2830,8 +2838,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 09 بتصميم معماري",
-        "Architectural Villa 09 facade"
+        "دراسة واجهة فيلا 09 - تصميم واجهات",
+        "Villa Facade Study 09 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 09",
@@ -2841,8 +2849,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 10 | تصميم واجهات، السعودية",
-        "Architectural Villa 10 | Facade Design, Saudi Arabia"
+        "دراسة واجهة فيلا 10 | تصميم واجهات، السعودية",
+        "Villa Facade Study 10 | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-10.jpg",
       "region": "SA",
@@ -2856,8 +2864,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 10 بتصميم معماري",
-        "Architectural Villa 10 facade"
+        "دراسة واجهة فيلا 10 - تصميم واجهات",
+        "Villa Facade Study 10 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 10",
@@ -2867,8 +2875,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 11 | تصميم واجهات، السعودية",
-        "Architectural Villa 11 | Facade Design, Saudi Arabia"
+        "دراسة واجهة فيلا 11 | تصميم واجهات، السعودية",
+        "Villa Facade Study 11 | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-11.jpg",
       "region": "SA",
@@ -2882,8 +2890,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 11 بتصميم معماري",
-        "Architectural Villa 11 facade"
+        "دراسة واجهة فيلا 11 - تصميم واجهات",
+        "Villa Facade Study 11 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 11",
@@ -2893,8 +2901,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 12 | تصميم واجهات، السعودية",
-        "Architectural Villa 12 | Facade Design, Saudi Arabia"
+        "دراسة واجهة فيلا 12 | تصميم واجهات، السعودية",
+        "Villa Facade Study 12 | Facade Design, Saudi Arabia"
       ],
       "photo": "facade-12.jpg",
       "region": "SA",
@@ -2908,8 +2916,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 12 بتصميم معماري",
-        "Architectural Villa 12 facade"
+        "دراسة واجهة فيلا 12 - تصميم واجهات",
+        "Villa Facade Study 12 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 12",
@@ -2919,8 +2927,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 13 | تصميم واجهات، الإمارات",
-        "Architectural Villa 13 | Facade Design, UAE"
+        "دراسة واجهة فيلا 13 | تصميم واجهات، الإمارات",
+        "Villa Facade Study 13 | Facade Design, UAE"
       ],
       "photo": "facade-13.jpg",
       "region": "AE",
@@ -2934,8 +2942,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 13 بتصميم معماري",
-        "Architectural Villa 13 facade"
+        "دراسة واجهة فيلا 13 - تصميم واجهات",
+        "Villa Facade Study 13 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 13",
@@ -2945,8 +2953,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 14 | تصميم واجهات، الإمارات",
-        "Architectural Villa 14 | Facade Design, UAE"
+        "دراسة واجهة فيلا 14 | تصميم واجهات، الإمارات",
+        "Villa Facade Study 14 | Facade Design, UAE"
       ],
       "photo": "facade-14.jpg",
       "region": "AE",
@@ -2960,8 +2968,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 14 بتصميم معماري",
-        "Architectural Villa 14 facade"
+        "دراسة واجهة فيلا 14 - تصميم واجهات",
+        "Villa Facade Study 14 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 14",
@@ -2971,8 +2979,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 15 | تصميم واجهات، قطر",
-        "Architectural Villa 15 | Facade Design, Qatar"
+        "دراسة واجهة فيلا 15 | تصميم واجهات، قطر",
+        "Villa Facade Study 15 | Facade Design, Qatar"
       ],
       "photo": "facade-15.jpg",
       "region": "QA",
@@ -2986,8 +2994,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 15 بتصميم معماري",
-        "Architectural Villa 15 facade"
+        "دراسة واجهة فيلا 15 - تصميم واجهات",
+        "Villa Facade Study 15 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 15",
@@ -2997,8 +3005,8 @@
     },
     {
       "name": [
-        "فيلا معمارية 16 | تصميم واجهات، الكويت",
-        "Architectural Villa 16 | Facade Design, Kuwait"
+        "دراسة واجهة فيلا 16 | تصميم واجهات، الكويت",
+        "Villa Facade Study 16 | Facade Design, Kuwait"
       ],
       "photo": "facade-16.jpg",
       "region": "KW",
@@ -3012,8 +3020,8 @@
         "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
-        "واجهة فيلا معمارية 16 بتصميم معماري",
-        "Architectural Villa 16 facade"
+        "دراسة واجهة فيلا 16 - تصميم واجهات",
+        "Villa Facade Study 16 - Facade Design"
       ],
       "typeLabel": [
         "فيلا معمارية 16",
@@ -3023,8 +3031,8 @@
     },
     {
       "name": [
-        "فيلا الدرعية | شوب دروينج، السعودية",
-        "Al Diriyah Villa | Shop Drawings, Saudi Arabia"
+        "فيلا الدرعية - شوب دروينج تنفيذي | توثيق تشطيب، السعودية",
+        "Diriyah Villa - Execution Shop Drawings | Fit-Out Documentation, Saudi Arabia"
       ],
       "photo": "al-diriyah-shop-drawings.jpg",
       "region": "SA",
@@ -3038,8 +3046,8 @@
         "Execution package for Al Diriyah Villa: shop drawings for each space (hall, bedroom, kitchen, dressing, office and outdoor areas) with the plans and details needed to build and hand over."
       ],
       "alt": [
-        "شوب دروينج فيلا الدرعية: صالة، مطبخ، غرفة نوم ودريسنغ",
-        "Shop drawings for Al Diriyah Villa: hall, kitchen, bedroom and dressing"
+        "فيلا الدرعية - شوب دروينج تنفيذي - توثيق تشطيب",
+        "Diriyah Villa - Execution Shop Drawings - Fit-Out Documentation"
       ],
       "typeLabel": [
         "فيلا الدرعية",
@@ -3049,8 +3057,8 @@
     },
     {
       "name": [
-        "غرفة نوم رئيسية | تصميم داخلي",
-        "Master Bedroom | Interior Design"
+        "غرفة نوم رئيسية - طبقات محايدة | تصميم داخلي",
+        "Master Bedroom - Layered Neutrals | Interior Design"
       ],
       "photo": "interior-study-01.jpg",
       "region": "unknown",
@@ -3064,8 +3072,8 @@
         "A calm master bedroom with natural wood, concealed lighting and a central artwork, with coordinated wall, bed and TV detailing."
       ],
       "alt": [
-        "غرفة نوم رئيسية بتصميم داخلي عصري وخشب طبيعي",
-        "Contemporary master bedroom with natural wood"
+        "غرفة نوم رئيسية - طبقات محايدة - تصميم داخلي",
+        "Master Bedroom - Layered Neutrals - Interior Design"
       ],
       "typeLabel": [
         "غرفة نوم رئيسية",
@@ -3083,8 +3091,8 @@
     },
     {
       "name": [
-        "جناح نوم وغرفة ملابس | تصميم داخلي",
-        "Bedroom Suite & Walk-in Closet | Interior Design"
+        "جناح نوم وغرفة ملابس - خشب دافئ | تصميم داخلي",
+        "Bedroom Suite & Walk-In Closet - Warm Timber | Interior Design"
       ],
       "photo": "interior-suite-05.jpg",
       "region": "unknown",
@@ -3098,8 +3106,8 @@
         "A complete bedroom suite with an open walk-in closet, glass-front wardrobes and linear lighting, plus a small sitting area and warm timber detailing."
       ],
       "alt": [
-        "جناح نوم وغرفة ملابس بخزائن زجاجية وإضاءة خطية",
-        "Bedroom suite with glass-front walk-in closet and linear lighting"
+        "جناح نوم وغرفة ملابس - خشب دافئ - تصميم داخلي",
+        "Bedroom Suite & Walk-In Closet - Warm Timber - Interior Design"
       ],
       "typeLabel": [
         "جناح نوم وغرفة ملابس",
@@ -3123,8 +3131,8 @@
     },
     {
       "name": [
-        "ريسبشن وسفرة | تصميم داخلي",
-        "Living & Dining | Interior Design"
+        "معيشة وسفرة - مخطط مفتوح | تصميم داخلي",
+        "Living & Dining - Open Plan | Interior Design"
       ],
       "photo": "interior-study-03.jpg",
       "region": "unknown",
@@ -3138,8 +3146,8 @@
         "An open living and dining space in travertine and warm timber, with a gypsum ceiling, concealed lighting and comfortable seating for family and guests."
       ],
       "alt": [
-        "ريسبشن وسفرة مفتوحة بتصميم داخلي ترافرتين وخشب",
-        "Open living and dining space in travertine and timber"
+        "معيشة وسفرة - مخطط مفتوح - تصميم داخلي",
+        "Living & Dining - Open Plan - Interior Design"
       ],
       "typeLabel": [
         "ريسبشن وسفرة",
@@ -3170,8 +3178,8 @@
         "A restaurant and cafe project (Fornieh): interior design and execution drawings (shop drawings) prepared in Revit for BIM modelling, coordination and handover."
       ],
       "alt": [
-        "مشروع فورنية مطعم وكافيه وشوب دروينج Revit BIM",
-        "Fornieh restaurant & cafe with Revit BIM shop drawings"
+        "فورنية - مطعم وكافيه وشوب دروينج Revit BIM",
+        "Fornieh - restaurant, café and Revit BIM shop drawings"
       ],
       "typeLabel": [
         "فورنية",
@@ -3186,6 +3194,873 @@
         "fornieh-25.jpg",
         "fornieh-28.jpg",
         "fornieh-30.jpg"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معاصرة - تصميم داخلي متكامل | تصميم داخلي",
+        "Contemporary Villa - Full Interior | Interior Design"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي",
+        "Interior Design"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "فيلا معاصرة - تصميم داخلي متكامل - تصميم داخلي",
+        "Contemporary Villa - Full Interior - Interior Design"
+      ],
+      "featured": false,
+      "date": "2018-12",
+      "photo": "render-villa-contemporary-01.webp",
+      "photos": [
+        "render-villa-contemporary-02.webp",
+        "render-villa-contemporary-03.webp",
+        "render-villa-contemporary-04.webp",
+        "render-villa-contemporary-05.webp",
+        "render-villa-contemporary-06.webp",
+        "render-villa-contemporary-07.webp",
+        "render-villa-contemporary-08.webp",
+        "render-villa-contemporary-09.webp",
+        "render-villa-contemporary-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "شقة عائلية - تصميم دافئ | تصميم داخلي سكني",
+        "Family Apartment - Warm Interiors | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "شقة عائلية - تصميم دافئ - تصميم داخلي سكني",
+        "Family Apartment - Warm Interiors - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2025-11",
+      "photo": "render-apartment-warm-01.webp",
+      "photos": [
+        "render-apartment-warm-02.webp",
+        "render-apartment-warm-03.webp",
+        "render-apartment-warm-04.webp",
+        "render-apartment-warm-05.webp",
+        "render-apartment-warm-06.webp",
+        "render-apartment-warm-07.webp",
+        "render-apartment-warm-08.webp",
+        "render-apartment-warm-09.webp",
+        "render-apartment-warm-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "شقة سكنية - درجات محايدة | تصميم داخلي سكني",
+        "Residential Apartment - Soft Neutrals | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "شقة سكنية - درجات محايدة - تصميم داخلي سكني",
+        "Residential Apartment - Soft Neutrals - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2024-10",
+      "photo": "render-apartment-neutrals-01.webp",
+      "photos": [
+        "render-apartment-neutrals-02.webp",
+        "render-apartment-neutrals-03.webp",
+        "render-apartment-neutrals-04.webp",
+        "render-apartment-neutrals-05.webp",
+        "render-apartment-neutrals-06.webp",
+        "render-apartment-neutrals-07.webp",
+        "render-apartment-neutrals-08.webp",
+        "render-apartment-neutrals-09.webp",
+        "render-apartment-neutrals-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "شقة مودرن - معيشة وغرف نوم | تصميم داخلي سكني",
+        "Modern Apartment - Living & Bedrooms | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "شقة مودرن - معيشة وغرف نوم - تصميم داخلي سكني",
+        "Modern Apartment - Living & Bedrooms - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2023-08",
+      "photo": "render-apartment-living-bedrooms-01.webp",
+      "photos": [
+        "render-apartment-living-bedrooms-02.webp",
+        "render-apartment-living-bedrooms-03.webp",
+        "render-apartment-living-bedrooms-04.webp",
+        "render-apartment-living-bedrooms-05.webp",
+        "render-apartment-living-bedrooms-06.webp",
+        "render-apartment-living-bedrooms-07.webp",
+        "render-apartment-living-bedrooms-08.webp",
+        "render-apartment-living-bedrooms-09.webp",
+        "render-apartment-living-bedrooms-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "فيلا عائلية - تخطيط لجيلين | تصميم داخلي سكني",
+        "Family Villa - Two-Generation Layout | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "فيلا عائلية - تخطيط لجيلين - تصميم داخلي سكني",
+        "Family Villa - Two-Generation Layout - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2021-02",
+      "photo": "render-villa-two-generation-01.webp",
+      "photos": [
+        "render-villa-two-generation-02.webp",
+        "render-villa-two-generation-03.webp",
+        "render-villa-two-generation-04.webp",
+        "render-villa-two-generation-05.webp",
+        "render-villa-two-generation-06.webp",
+        "render-villa-two-generation-07.webp",
+        "render-villa-two-generation-08.webp",
+        "render-villa-two-generation-09.webp",
+        "render-villa-two-generation-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "فيلا فاخرة - كلاسيك حديث | تصميم داخلي فاخر",
+        "Luxury Villa - Classic Modern | Luxury Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي فاخر",
+        "Luxury Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "فيلا فاخرة - كلاسيك حديث - تصميم داخلي فاخر",
+        "Luxury Villa - Classic Modern - Luxury Interior"
+      ],
+      "featured": false,
+      "date": "2024-01",
+      "photo": "render-villa-classic-modern-01.webp",
+      "photos": [
+        "render-villa-classic-modern-02.webp",
+        "render-villa-classic-modern-03.webp",
+        "render-villa-classic-modern-04.webp",
+        "render-villa-classic-modern-05.webp",
+        "render-villa-classic-modern-06.webp",
+        "render-villa-classic-modern-07.webp",
+        "render-villa-classic-modern-08.webp",
+        "render-villa-classic-modern-09.webp",
+        "render-villa-classic-modern-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "مكتب تنفيذي - مساحة عمل هادئة | تصميم داخلي إداري",
+        "Executive Office - Quiet Workspace | Workplace Interior"
+      ],
+      "category": "workplace",
+      "scope": [
+        "تصميم داخلي إداري",
+        "Workplace Interior"
+      ],
+      "summary": [
+        "مساحة عمل مصممة حول حركة الفريق والاجتماعات والتركيز، بخامات وإضاءة منضبطة.",
+        "A workspace planned around team flow, meetings and focus, with controlled materials and lighting."
+      ],
+      "alt": [
+        "مكتب تنفيذي - مساحة عمل هادئة - تصميم داخلي إداري",
+        "Executive Office - Quiet Workspace - Workplace Interior"
+      ],
+      "featured": false,
+      "date": "2026-04",
+      "photo": "render-executive-office-01.webp",
+      "photos": [
+        "render-executive-office-02.webp",
+        "render-executive-office-03.webp",
+        "render-executive-office-04.webp",
+        "render-executive-office-05.webp",
+        "render-executive-office-06.webp"
+      ]
+    },
+    {
+      "name": [
+        "غرفة ألعاب - ألوان هادئة | تصميم داخلي أطفال",
+        "Kids Playroom - Calm Palette | Kids Interior"
+      ],
+      "category": "commercial",
+      "scope": [
+        "تصميم داخلي أطفال",
+        "Kids Interior"
+      ],
+      "summary": [
+        "مساحة لعب آمنة ومتينة، بمناطق لعب وتخزين وألوان مبهجة.",
+        "A safe, durable play space with play zones, storage and cheerful colour."
+      ],
+      "alt": [
+        "غرفة ألعاب - ألوان هادئة - تصميم داخلي أطفال",
+        "Kids Playroom - Calm Palette - Kids Interior"
+      ],
+      "featured": false,
+      "date": "2025-08",
+      "photo": "render-playroom-calm-01.webp",
+      "photos": [
+        "render-playroom-calm-02.webp",
+        "render-playroom-calm-03.webp",
+        "render-playroom-calm-04.webp",
+        "render-playroom-calm-05.webp",
+        "render-playroom-calm-06.webp",
+        "render-playroom-calm-07.webp",
+        "render-playroom-calm-08.webp",
+        "render-playroom-calm-09.webp",
+        "render-playroom-calm-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "غرفة ألعاب - ركن قراءة | تصميم داخلي أطفال",
+        "Kids Playroom - Reading Nook | Kids Interior"
+      ],
+      "category": "commercial",
+      "scope": [
+        "تصميم داخلي أطفال",
+        "Kids Interior"
+      ],
+      "summary": [
+        "مساحة لعب آمنة ومتينة، بمناطق لعب وتخزين وألوان مبهجة.",
+        "A safe, durable play space with play zones, storage and cheerful colour."
+      ],
+      "alt": [
+        "غرفة ألعاب - ركن قراءة - تصميم داخلي أطفال",
+        "Kids Playroom - Reading Nook - Kids Interior"
+      ],
+      "featured": false,
+      "date": "2020-11",
+      "photo": "render-playroom-reading-01.webp",
+      "photos": [
+        "render-playroom-reading-02.webp",
+        "render-playroom-reading-03.webp",
+        "render-playroom-reading-04.webp",
+        "render-playroom-reading-05.webp",
+        "render-playroom-reading-06.webp",
+        "render-playroom-reading-07.webp",
+        "render-playroom-reading-08.webp"
+      ]
+    },
+    {
+      "name": [
+        "غرفة شباب - مكتب وجلسة | تصميم داخلي سكني",
+        "Teen Room - Study & Lounge | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "غرفة شباب - مكتب وجلسة - تصميم داخلي سكني",
+        "Teen Room - Study & Lounge - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2019-04",
+      "photo": "render-teen-room-study-01.webp",
+      "photos": [
+        "render-teen-room-study-02.webp",
+        "render-teen-room-study-03.webp",
+        "render-teen-room-study-04.webp",
+        "render-teen-room-study-05.webp",
+        "render-teen-room-study-06.webp",
+        "render-teen-room-study-07.webp",
+        "render-teen-room-study-08.webp",
+        "render-teen-room-study-09.webp",
+        "render-teen-room-study-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "غرفة بنات - ألوان ناعمة | تصميم داخلي سكني",
+        "Girls' Bedroom - Soft Palette | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "غرفة بنات - ألوان ناعمة - تصميم داخلي سكني",
+        "Girls' Bedroom - Soft Palette - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2022-07",
+      "photo": "render-girls-room-soft-01.webp",
+      "photos": [
+        "render-girls-room-soft-02.webp",
+        "render-girls-room-soft-03.webp",
+        "render-girls-room-soft-04.webp",
+        "render-girls-room-soft-05.webp",
+        "render-girls-room-soft-06.webp",
+        "render-girls-room-soft-07.webp",
+        "render-girls-room-soft-08.webp",
+        "render-girls-room-soft-09.webp",
+        "render-girls-room-soft-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "فيلا مودرن - جناح رئيسي | تصميم داخلي سكني",
+        "Modern Villa - Master Suite | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "فيلا مودرن - جناح رئيسي - تصميم داخلي سكني",
+        "Modern Villa - Master Suite - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2021-08",
+      "photo": "render-villa-master-suite-01.webp",
+      "photos": [
+        "render-villa-master-suite-02.webp",
+        "render-villa-master-suite-03.webp",
+        "render-villa-master-suite-04.webp",
+        "render-villa-master-suite-05.webp",
+        "render-villa-master-suite-06.webp",
+        "render-villa-master-suite-07.webp",
+        "render-villa-master-suite-08.webp",
+        "render-villa-master-suite-09.webp",
+        "render-villa-master-suite-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "فيلا سكنية - معيشة ومجلس | تصميم داخلي سكني",
+        "Residential Villa - Living & Majlis | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "فيلا سكنية - معيشة ومجلس - تصميم داخلي سكني",
+        "Residential Villa - Living & Majlis - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2026-07",
+      "photo": "render-villa-living-majlis-01.webp",
+      "photos": [
+        "render-villa-living-majlis-02.webp",
+        "render-villa-living-majlis-03.webp",
+        "render-villa-living-majlis-04.webp",
+        "render-villa-living-majlis-05.webp",
+        "render-villa-living-majlis-06.webp",
+        "render-villa-living-majlis-07.webp",
+        "render-villa-living-majlis-08.webp",
+        "render-villa-living-majlis-09.webp",
+        "render-villa-living-majlis-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "شقة عائلية - مساحة مدمجة | تصميم داخلي سكني",
+        "Family Apartment - Compact Living | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "شقة عائلية - مساحة مدمجة - تصميم داخلي سكني",
+        "Family Apartment - Compact Living - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2026-02",
+      "photo": "render-apartment-compact-01.webp",
+      "photos": [
+        "render-apartment-compact-02.webp",
+        "render-apartment-compact-03.webp",
+        "render-apartment-compact-04.webp",
+        "render-apartment-compact-05.webp",
+        "render-apartment-compact-06.webp",
+        "render-apartment-compact-07.webp",
+        "render-apartment-compact-08.webp",
+        "render-apartment-compact-09.webp",
+        "render-apartment-compact-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معاصرة - جناح استقبال | تصميم داخلي سكني",
+        "Contemporary Villa - Reception Wing | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "فيلا معاصرة - جناح استقبال - تصميم داخلي سكني",
+        "Contemporary Villa - Reception Wing - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2026-06",
+      "photo": "render-villa-reception-wing-01.webp",
+      "photos": [
+        "render-villa-reception-wing-02.webp",
+        "render-villa-reception-wing-03.webp",
+        "render-villa-reception-wing-04.webp",
+        "render-villa-reception-wing-05.webp",
+        "render-villa-reception-wing-06.webp",
+        "render-villa-reception-wing-07.webp",
+        "render-villa-reception-wing-08.webp",
+        "render-villa-reception-wing-09.webp",
+        "render-villa-reception-wing-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "مجلس مودرن - سقف نحتي | مجلس واستقبال",
+        "Modern Majlis - Sculptural Ceiling | Majlis & Reception"
+      ],
+      "category": "residential",
+      "scope": [
+        "مجلس واستقبال",
+        "Majlis & Reception"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "مجلس مودرن - سقف نحتي - مجلس واستقبال",
+        "Modern Majlis - Sculptural Ceiling - Majlis & Reception"
+      ],
+      "featured": false,
+      "date": "2019-11",
+      "photo": "render-majlis-sculptural-01.webp",
+      "photos": [
+        "render-majlis-sculptural-02.webp",
+        "render-majlis-sculptural-03.webp",
+        "render-majlis-sculptural-04.webp",
+        "render-majlis-sculptural-05.webp",
+        "render-majlis-sculptural-06.webp",
+        "render-majlis-sculptural-07.webp",
+        "render-majlis-sculptural-08.webp",
+        "render-majlis-sculptural-09.webp",
+        "render-majlis-sculptural-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "فيلا عائلية - غرف بنات ومعيشة | تصميم داخلي سكني",
+        "Family Villa - Girls' Rooms & Living | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "فيلا عائلية - غرف بنات ومعيشة - تصميم داخلي سكني",
+        "Family Villa - Girls' Rooms & Living - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2021-05",
+      "photo": "render-villa-girls-living-01.webp",
+      "photos": [
+        "render-villa-girls-living-02.webp",
+        "render-villa-girls-living-03.webp",
+        "render-villa-girls-living-04.webp",
+        "render-villa-girls-living-05.webp",
+        "render-villa-girls-living-06.webp",
+        "render-villa-girls-living-07.webp",
+        "render-villa-girls-living-08.webp",
+        "render-villa-girls-living-09.webp",
+        "render-villa-girls-living-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "مجلس رجال - جلسات كلاسيكية | مجلس واستقبال",
+        "Men's Majlis - Classic Seating | Majlis & Reception"
+      ],
+      "category": "residential",
+      "scope": [
+        "مجلس واستقبال",
+        "Majlis & Reception"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "مجلس رجال - جلسات كلاسيكية - مجلس واستقبال",
+        "Men's Majlis - Classic Seating - Majlis & Reception"
+      ],
+      "featured": false,
+      "date": "2024-04",
+      "photo": "render-majlis-classic-01.webp",
+      "photos": [
+        "render-majlis-classic-02.webp",
+        "render-majlis-classic-03.webp",
+        "render-majlis-classic-04.webp",
+        "render-majlis-classic-05.webp",
+        "render-majlis-classic-06.webp"
+      ]
+    },
+    {
+      "name": [
+        "صالة عائلية - مساحة تجمع | تصميم داخلي سكني",
+        "Family Hall - Gathering Space | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "صالة عائلية - مساحة تجمع - تصميم داخلي سكني",
+        "Family Hall - Gathering Space - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2018-04",
+      "photo": "render-family-hall-01.webp",
+      "photos": [
+        "render-family-hall-02.webp",
+        "render-family-hall-03.webp",
+        "render-family-hall-04.webp"
+      ]
+    },
+    {
+      "name": [
+        "فيلا دوبلكس - جناح الطابق الثاني | تصميم داخلي سكني",
+        "Duplex Villa - Upper-Floor Suite | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "فيلا دوبلكس - جناح الطابق الثاني - تصميم داخلي سكني",
+        "Duplex Villa - Upper-Floor Suite - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2022-05",
+      "photo": "render-duplex-upper-suite-01.webp",
+      "photos": [
+        "render-duplex-upper-suite-02.webp",
+        "render-duplex-upper-suite-03.webp",
+        "render-duplex-upper-suite-04.webp",
+        "render-duplex-upper-suite-05.webp",
+        "render-duplex-upper-suite-06.webp",
+        "render-duplex-upper-suite-07.webp",
+        "render-duplex-upper-suite-08.webp",
+        "render-duplex-upper-suite-09.webp",
+        "render-duplex-upper-suite-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "فيلا معاصرة - تصميم داخلي كامل | تصميم داخلي سكني",
+        "Contemporary Villa - Full Interior Scheme | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "فيلا معاصرة - تصميم داخلي كامل - تصميم داخلي سكني",
+        "Contemporary Villa - Full Interior Scheme - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2018-02",
+      "photo": "render-villa-full-scheme-01.webp",
+      "photos": [
+        "render-villa-full-scheme-02.webp",
+        "render-villa-full-scheme-03.webp",
+        "render-villa-full-scheme-04.webp",
+        "render-villa-full-scheme-05.webp",
+        "render-villa-full-scheme-06.webp",
+        "render-villa-full-scheme-07.webp",
+        "render-villa-full-scheme-08.webp",
+        "render-villa-full-scheme-09.webp",
+        "render-villa-full-scheme-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "شقة مودرن - استقبال مفتوح | تصميم داخلي سكني",
+        "Modern Apartment - Open Reception | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "شقة مودرن - استقبال مفتوح - تصميم داخلي سكني",
+        "Modern Apartment - Open Reception - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2024-01",
+      "photo": "render-apartment-open-reception-01.webp",
+      "photos": [
+        "render-apartment-open-reception-02.webp",
+        "render-apartment-open-reception-03.webp",
+        "render-apartment-open-reception-04.webp",
+        "render-apartment-open-reception-05.webp",
+        "render-apartment-open-reception-06.webp",
+        "render-apartment-open-reception-07.webp",
+        "render-apartment-open-reception-08.webp",
+        "render-apartment-open-reception-09.webp",
+        "render-apartment-open-reception-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "فيلا عائلية - لوحة محايدة | تصميم داخلي سكني",
+        "Family Villa - Neutral Palette | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "فيلا عائلية - لوحة محايدة - تصميم داخلي سكني",
+        "Family Villa - Neutral Palette - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2020-11",
+      "photo": "render-villa-neutral-palette-01.webp",
+      "photos": [
+        "render-villa-neutral-palette-02.webp",
+        "render-villa-neutral-palette-03.webp",
+        "render-villa-neutral-palette-04.webp",
+        "render-villa-neutral-palette-05.webp",
+        "render-villa-neutral-palette-06.webp",
+        "render-villa-neutral-palette-07.webp",
+        "render-villa-neutral-palette-08.webp",
+        "render-villa-neutral-palette-09.webp",
+        "render-villa-neutral-palette-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "فيلا مودرن - استقبال ضيوف | تصميم داخلي سكني",
+        "Modern Villa - Guest Reception | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "فيلا مودرن - استقبال ضيوف - تصميم داخلي سكني",
+        "Modern Villa - Guest Reception - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2019-05",
+      "photo": "render-villa-guest-reception-01.webp",
+      "photos": [
+        "render-villa-guest-reception-02.webp",
+        "render-villa-guest-reception-03.webp",
+        "render-villa-guest-reception-04.webp",
+        "render-villa-guest-reception-05.webp",
+        "render-villa-guest-reception-06.webp",
+        "render-villa-guest-reception-07.webp",
+        "render-villa-guest-reception-08.webp",
+        "render-villa-guest-reception-09.webp",
+        "render-villa-guest-reception-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "فيلا سكنية - معيشة وسفرة | تصميم داخلي سكني",
+        "Residential Villa - Living & Dining | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "فيلا سكنية - معيشة وسفرة - تصميم داخلي سكني",
+        "Residential Villa - Living & Dining - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2024-08",
+      "photo": "render-villa-living-dining-01.webp",
+      "photos": [
+        "render-villa-living-dining-02.webp",
+        "render-villa-living-dining-03.webp",
+        "render-villa-living-dining-04.webp",
+        "render-villa-living-dining-05.webp",
+        "render-villa-living-dining-06.webp",
+        "render-villa-living-dining-07.webp",
+        "render-villa-living-dining-08.webp",
+        "render-villa-living-dining-09.webp",
+        "render-villa-living-dining-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "فيلا - جناح غرفة نوم رئيسية | تصميم داخلي سكني",
+        "Villa - Master Bedroom Suite | Residential Interior"
+      ],
+      "category": "residential",
+      "scope": [
+        "تصميم داخلي سكني",
+        "Residential Interior"
+      ],
+      "summary": [
+        "تصميم داخلي سكني يوازن بين الراحة اليومية والخامات الدافئة والإضاءة الهادئة.",
+        "A residential interior balancing everyday comfort with warm materials and calm lighting."
+      ],
+      "alt": [
+        "فيلا - جناح غرفة نوم رئيسية - تصميم داخلي سكني",
+        "Villa - Master Bedroom Suite - Residential Interior"
+      ],
+      "featured": false,
+      "date": "2026-06",
+      "photo": "render-villa-master-bedroom-01.webp",
+      "photos": [
+        "render-villa-master-bedroom-02.webp",
+        "render-villa-master-bedroom-03.webp",
+        "render-villa-master-bedroom-04.webp",
+        "render-villa-master-bedroom-05.webp",
+        "render-villa-master-bedroom-06.webp",
+        "render-villa-master-bedroom-07.webp",
+        "render-villa-master-bedroom-08.webp",
+        "render-villa-master-bedroom-09.webp",
+        "render-villa-master-bedroom-10.webp"
+      ]
+    },
+    {
+      "name": [
+        "دراسة واجهة - كتل مينيمال | تصميم واجهات",
+        "Facade Study - Minimal Massing | Facade Design"
+      ],
+      "category": "architecture",
+      "scope": [
+        "تصميم واجهات",
+        "Facade Design"
+      ],
+      "summary": [
+        "دراسة واجهة تركز على الكتل والنسب والمواد وعلاقة المبنى بالشارع.",
+        "A facade study focused on massing, proportion, material and the building's relationship to the street."
+      ],
+      "alt": [
+        "دراسة واجهة - كتل مينيمال - تصميم واجهات",
+        "Facade Study - Minimal Massing - Facade Design"
+      ],
+      "featured": false,
+      "date": "2026-04",
+      "photo": "render-facade-minimal-01.webp",
+      "photos": [
+        "render-facade-minimal-02.webp"
       ]
     }
   ],

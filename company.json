@@ -1294,7 +1294,7 @@
         "مقر شركة | تصميم داخلي إداري، القاهرة الجديدة",
         "Corporate HQ | Workplace Interior, New Cairo"
       ],
-      "photo": "hq-workspace.jpg",
+      "photo": "hq-overview.jpg",
       "region": "EG",
       "category": "workplace",
       "scope": [
@@ -1321,7 +1321,7 @@
       ],
       "date": "2026-04",
       "photos": [
-        "hq-overview.jpg",
+        "hq-workspace.jpg",
         "hq-lines.jpg",
         "hq-overview-lines.jpg"
       ]
@@ -1387,42 +1387,6 @@
         "Zahraa Apartment"
       ],
       "date": "2020-11"
-    },
-    {
-      "name": [
-        "تصميمات جنة 3 | توثيق BIM، دمياط الجديدة",
-        "Janna 3 Interiors | BIM Documentation, New Damietta"
-      ],
-      "photo": "shop-drawings.jpg",
-      "region": "EG",
-      "category": "bim",
-      "scope": [
-        "تصميم داخلي ورسومات تنفيذية",
-        "Interior design & shop drawings"
-      ],
-      "summary": [
-        "حزمة تصميم داخلي كاملة لشقة جنة 3: لوحات خامات، تفاصيل نجارة وأسقف، ومخططات تنفيذية استخدمها فريق الموقع حتى التسليم.",
-        "A complete interior design package for Janna 3: material boards, joinery and ceiling details, and the shop drawings used by the site team through handover."
-      ],
-      "areaSqm": 165,
-      "city": [
-        "دمياط الجديدة",
-        "New Damietta"
-      ],
-      "compound": [
-        "جنة 3",
-        "Janna 3"
-      ],
-      "alt": [
-        "تفاصيل تنفيذية ونجارة لشقة جنة 3",
-        "Shop drawings and joinery details for Janna 3"
-      ],
-      "typeLabel": [
-        "تصميمات جنة 3",
-        "Janna 3 Interiors"
-      ],
-      "sourceUrl": "https://www.behance.net/gallery/254290719/Documentacion-BIM-MEP",
-      "date": "2019-04"
     },
     {
       "name": [
@@ -3122,7 +3086,7 @@
         "جناح نوم وغرفة ملابس | تصميم داخلي",
         "Bedroom Suite & Walk-in Closet | Interior Design"
       ],
-      "photo": "interior-study-02.jpg",
+      "photo": "interior-suite-05.jpg",
       "region": "unknown",
       "category": "fitout",
       "scope": [
@@ -3143,10 +3107,10 @@
       ],
       "date": "2020-03",
       "photos": [
+        "interior-study-02.jpg",
         "interior-suite-01.jpg",
         "interior-suite-03.jpg",
         "interior-suite-04.jpg",
-        "interior-suite-05.jpg",
         "interior-suite-06.jpg",
         "interior-suite-07.jpg",
         "interior-suite-08.jpg",
@@ -3194,7 +3158,7 @@
         "فورنية | مطعم وكافيه + شوب دروينج Revit BIM",
         "Fornieh | Restaurant & Cafe + Revit BIM Shop Drawings"
       ],
-      "photo": "fornieh-shop-drawings.jpg",
+      "photo": "fornieh-02.jpg",
       "region": "unknown",
       "category": "commercial",
       "scope": [
@@ -3216,7 +3180,6 @@
       "featured": true,
       "date": "2019-04",
       "photos": [
-        "fornieh-02.jpg",
         "fornieh-03.jpg",
         "fornieh-04.jpg",
         "fornieh-13.jpg",

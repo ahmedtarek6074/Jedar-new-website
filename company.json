@@ -3216,12 +3216,12 @@
       ],
       "featured": false,
       "date": "2018-12",
-      "photo": "render-villa-contemporary-01.webp",
+      "photo": "render-villa-contemporary-05.webp",
       "photos": [
+        "render-villa-contemporary-01.webp",
         "render-villa-contemporary-02.webp",
         "render-villa-contemporary-03.webp",
         "render-villa-contemporary-04.webp",
-        "render-villa-contemporary-05.webp",
         "render-villa-contemporary-06.webp",
         "render-villa-contemporary-07.webp",
         "render-villa-contemporary-08.webp",
@@ -3282,14 +3282,12 @@
       ],
       "featured": false,
       "date": "2024-10",
-      "photo": "render-apartment-neutrals-01.webp",
+      "photo": "render-apartment-neutrals-04.webp",
       "photos": [
         "render-apartment-neutrals-02.webp",
         "render-apartment-neutrals-03.webp",
-        "render-apartment-neutrals-04.webp",
         "render-apartment-neutrals-05.webp",
         "render-apartment-neutrals-06.webp",
-        "render-apartment-neutrals-07.webp",
         "render-apartment-neutrals-08.webp",
         "render-apartment-neutrals-09.webp",
         "render-apartment-neutrals-10.webp"
@@ -3381,15 +3379,11 @@
       ],
       "featured": false,
       "date": "2024-01",
-      "photo": "render-villa-classic-modern-01.webp",
+      "photo": "render-villa-classic-modern-07.webp",
       "photos": [
-        "render-villa-classic-modern-02.webp",
-        "render-villa-classic-modern-03.webp",
         "render-villa-classic-modern-04.webp",
         "render-villa-classic-modern-05.webp",
         "render-villa-classic-modern-06.webp",
-        "render-villa-classic-modern-07.webp",
-        "render-villa-classic-modern-08.webp",
         "render-villa-classic-modern-09.webp",
         "render-villa-classic-modern-10.webp"
       ]
@@ -3705,13 +3699,12 @@
       ],
       "featured": false,
       "date": "2019-11",
-      "photo": "render-majlis-sculptural-01.webp",
+      "photo": "render-majlis-sculptural-06.webp",
       "photos": [
+        "render-majlis-sculptural-01.webp",
         "render-majlis-sculptural-02.webp",
         "render-majlis-sculptural-03.webp",
-        "render-majlis-sculptural-04.webp",
         "render-majlis-sculptural-05.webp",
-        "render-majlis-sculptural-06.webp",
         "render-majlis-sculptural-07.webp",
         "render-majlis-sculptural-08.webp",
         "render-majlis-sculptural-09.webp",
@@ -3738,15 +3731,14 @@
       ],
       "featured": false,
       "date": "2021-05",
-      "photo": "render-villa-girls-living-01.webp",
+      "photo": "render-villa-girls-living-05.webp",
       "photos": [
+        "render-villa-girls-living-01.webp",
         "render-villa-girls-living-02.webp",
         "render-villa-girls-living-03.webp",
         "render-villa-girls-living-04.webp",
-        "render-villa-girls-living-05.webp",
         "render-villa-girls-living-06.webp",
         "render-villa-girls-living-07.webp",
-        "render-villa-girls-living-08.webp",
         "render-villa-girls-living-09.webp",
         "render-villa-girls-living-10.webp"
       ]
@@ -3860,12 +3852,12 @@
       ],
       "featured": false,
       "date": "2018-02",
-      "photo": "render-villa-full-scheme-01.webp",
+      "photo": "render-villa-full-scheme-05.webp",
       "photos": [
+        "render-villa-full-scheme-01.webp",
         "render-villa-full-scheme-02.webp",
         "render-villa-full-scheme-03.webp",
         "render-villa-full-scheme-04.webp",
-        "render-villa-full-scheme-05.webp",
         "render-villa-full-scheme-06.webp",
         "render-villa-full-scheme-07.webp",
         "render-villa-full-scheme-08.webp",
@@ -3992,11 +3984,11 @@
       ],
       "featured": false,
       "date": "2024-08",
-      "photo": "render-villa-living-dining-01.webp",
+      "photo": "render-villa-living-dining-04.webp",
       "photos": [
+        "render-villa-living-dining-01.webp",
         "render-villa-living-dining-02.webp",
         "render-villa-living-dining-03.webp",
-        "render-villa-living-dining-04.webp",
         "render-villa-living-dining-05.webp",
         "render-villa-living-dining-06.webp",
         "render-villa-living-dining-07.webp",
@@ -4040,27 +4032,27 @@
     },
     {
       "name": [
-        "دراسة واجهة - كتل مينيمال | تصميم واجهات",
-        "Facade Study - Minimal Massing | Facade Design"
+        "فيلا - تصميم داخلي مينيمال | تصميم داخلي",
+        "Villa Interior - Minimal Massing | Interior Design"
       ],
-      "category": "architecture",
+      "category": "residential",
       "scope": [
-        "تصميم واجهات",
-        "Facade Design"
+        "تصميم داخلي",
+        "Interior Design"
       ],
       "summary": [
         "دراسة واجهة تركز على الكتل والنسب والمواد وعلاقة المبنى بالشارع.",
         "A facade study focused on massing, proportion, material and the building's relationship to the street."
       ],
       "alt": [
-        "دراسة واجهة - كتل مينيمال - تصميم واجهات",
-        "Facade Study - Minimal Massing - Facade Design"
+        "فيلا - تصميم داخلي مينيمال",
+        "Villa interior - minimal massing"
       ],
       "featured": false,
       "date": "2026-04",
-      "photo": "render-facade-minimal-01.webp",
+      "photo": "render-facade-minimal-02.webp",
       "photos": [
-        "render-facade-minimal-02.webp"
+        "render-facade-minimal-01.webp"
       ]
     }
   ],

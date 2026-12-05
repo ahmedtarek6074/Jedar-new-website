@@ -99,7 +99,7 @@ const UNITS = [
 ];
 
 const CONDITIONS = [
-  {id: 'red-brick', mult: 1.22, name: ['على الطوب الأحمر', 'Red brick shell'], hint: ['تأسيس كهرباء وسباكة ومحارة وحلوق', 'Electrical, plumbing, plaster and frames']},
+  {id: 'red-brick', mult: 1.22, name: ['على الطوب الأحمر', 'Red brick shell'], hint: ['محارة وحلوق', 'Plaster and frames']},
   {id: 'semi', mult: 1, name: ['نصف تشطيب', 'Semi-finished'], hint: ['محارة وحلوق جاهزة للتشطيب', 'Plaster and frames ready for finishes']},
   {id: 'renovation', mult: 1.38, name: ['تجديد وحدة قائمة', 'Renovation'], hint: ['تكسير وإزالة وتعديل مسارات', 'Demolition and re-routing services']}
 ];
@@ -112,7 +112,7 @@ const FLOORS = [
 
 const TIERS = [
   {id: 'standard', rate: 3800, name: ['اقتصادي عملي', 'Practical standard'], tag: ['Standard', 'Standard'], desc: ['خامات مصرية معتمدة، سيراميك فرز أول، دهانات عملية، وتنفيذ هندسي منضبط.', 'Certified local materials, first-grade ceramic, practical paint and disciplined execution.']},
-  {id: 'balanced', rate: 5500, name: ['لوكس متوازن', 'Balanced luxe'], tag: ['الأكثر طلباً', 'Most popular'], desc: ['بورسلين فرز أول، دهانات جوتن، جبس بورد بإضاءات مخفية، وتأسيس كهرباء وسباكة متكامل.', 'First-grade porcelain, Jotun paint, concealed-lit gypsum ceilings and complete MEP first fix.']},
+  {id: 'balanced', rate: 5500, name: ['لوكس متوازن', 'Balanced luxe'], tag: ['الأكثر طلباً', 'Most popular'], desc: ['بورسلين فرز أول، دهانات جوتن، جبس بورد بإضاءات مخفية، وتشطيب متكامل.', 'First-grade porcelain, Jotun paint, concealed-lit gypsum ceilings and complete finishing first fix.']},
   {id: 'super', rate: 8200, name: ['سوبر لوكس', 'Super luxe'], tag: ['High-end', 'High-end'], desc: ['بورسلين مستورد، تجاليد بديل رخام وخشب، ألوميتال قطاعات حديثة، وتفاصيل معمارية دقيقة.', 'Imported porcelain, marble and wood-effect cladding, modern aluminium and precise architectural details.']},
   {id: 'vip', rate: 12500, name: ['VIP فاخر', 'VIP luxury'], tag: ['Luxury', 'Luxury'], desc: ['أرضيات رخام طبيعي، تأسيس Smart Home، تكييفات، إضاءات ماجنتيك وتشطيب فندقي.', 'Natural marble, smart-home infrastructure, air conditioning, magnetic lighting and hotel-grade finishes.']}
 ];
@@ -898,6 +898,7 @@ export function CalculatorPage({ar}) {
               <span>{ar ? 'المقايسة التقديرية — JEDAR' : 'Indicative estimate — JEDAR'}</span>
               <h2>{money(report.min, ar)} – {money(report.max, ar)} <small>{ar ? 'ج.م' : 'EGP'}</small></h2>
               <p>{report.name} · {report.phone} · {gov.cities[cityIndex]?.[i]} · {unit.name[i]} {area} {ar ? 'م²' : 'm²'}</p>
+              <p className="calc-per-sqm">{ar ? 'سعر المتر المربع التقريبي للتشطيب الكامل' : 'Approx. rate per m² for the full finishing scope'}: <bdi dir="ltr">≈ {money(report.grand / (Number(area) || 1), ar)} {ar ? 'ج.م / م²' : 'EGP / m²'}</bdi></p>
             </div>
             <div className="calc-report-actions">
               <button type="button" className="calc-btn ghost" onClick={() => window.print()}><FiPrinter aria-hidden="true" />{ar ? 'طباعة / PDF' : 'Print / PDF'}</button>
@@ -955,6 +956,10 @@ export function CalculatorPage({ar}) {
               <span className="calc-print-kicker">JEDAR · {ar ? 'مقايسة تشطيب' : 'Finishing estimate'}</span>
               <h2>{ar ? 'شكرًا لثقتك في جدار' : 'Thank you for choosing Jedar'}</h2>
               <p>{ar ? 'تم تسجيل طلبك. هذه صفحة مراجعة سريعة لما يحدث بعد كده، وبيانات التواصل مع مكاتبنا.' : 'Your request is saved. This page is a quick review of what happens next, with our office contact details.'}</p>
+              <div className="calc-print-rate">
+                <strong><bdi dir="ltr">≈ {money(report.grand / (Number(area) || 1), ar)} {ar ? 'ج.م / م²' : 'EGP / m²'}</bdi></strong>
+                <span>{ar ? 'سعر المتر المربع التقريبي للتشطيب الكامل' : 'Approx. rate per m² for the full finishing scope'}</span>
+              </div>
               <ol className="calc-print-steps">
                 <li><b>{ar ? 'مراجعة المقايسة' : 'Estimate review'}</b><span>{ar ? 'فريق جدار يراجع اختياراتك والمساحات قبل أي التزام.' : 'The Jedar team reviews your choices and areas before any commitment.'}</span></li>
                 <li><b>{ar ? 'زيارة الموقع' : 'Site visit'}</b><span>{ar ? 'نعاين الوحدة على الطبيعة ونثبت حدود العمل والكميات.' : 'We inspect the unit, confirm the scope and take off quantities.'}</span></li>

@@ -1199,12 +1199,17 @@
 }
 
 @media print {
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .calc-hero, .calc-progress, .calc-panel, .calc-dock, .calc-report-actions, .calc-status, .calc-follow-card, .site-header, .site-footer, .quick-scroll, .skip-content { display: none !important; }
   .calc-shell { display: none !important; }
-  .calc-report { display: block !important; border: 0; margin: 0; padding: 0; }
-  .calc-report-hero { background: #111 !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .calc-table-wrap { overflow: visible; }
-  .calc-table-wrap th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { background: #000 !important; color: #fff !important; }
+  .calc-report { display: block !important; border: 0; margin: 0; padding: 0; background: #000 !important; color: #fff !important; }
+  .calc-report-hero { background: #111 !important; color: #fff !important; }
+  .calc-table-wrap { overflow: visible; background: #000 !important; border-color: #333 !important; }
+  .calc-table-wrap table { background: #000 !important; color: #fff !important; }
+  .calc-table-wrap th { background: #111 !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .calc-table-wrap td { background: #000 !important; color: #f2efe8 !important; border-bottom-color: #333 !important; }
+  .calc-disclaimer { color: #cfd2c9 !important; }
   .calc-print-sheet {
     display: flex !important;
     flex-direction: column;
@@ -1218,7 +1223,6 @@
     print-color-adjust: exact;
   }
   .calc-print-watermark { opacity: 0.06; }
-  body { background: #fff; }
 }
 
 /* ---- Lead validation (name + phone) ---- */

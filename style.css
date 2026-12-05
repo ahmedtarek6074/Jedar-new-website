@@ -201,6 +201,13 @@ html:lang(en) .kicker {
   border-radius: 50%;
 }
 
+.menu-trigger {
+  width: 52px;
+  min-height: 52px;
+  font-size: 28px;
+  border-width: 1.5px;
+}
+
 /* Mobile Drawer */
 dialog#site-menu {
   padding: 0;
@@ -244,17 +251,21 @@ body:has(dialog[open]) {
   align-items: center;
   gap: 14px;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
-  padding: 16px 0;
-  font-size: 20px;
+  padding: 18px 0;
+  min-height: 62px;
+  font-size: 22px;
   font-weight: 600;
 }
 
 .drawer nav a svg:first-child {
   color: var(--brass);
+  font-size: 28px;
+  flex: none;
 }
 
 .drawer nav a svg:last-child {
   margin-inline-start: auto;
+  font-size: 22px;
 }
 
 .drawer-end {

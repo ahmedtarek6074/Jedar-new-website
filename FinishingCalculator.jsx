@@ -281,7 +281,7 @@ const SPACE_PRESETS = {
 
 const STEPS = [
   {id: 1, name: ['الموقع والوحدة', 'Location & unit']},
-  {id: 2, name: ['الباقة و BIM', 'Package & BIM']},
+  {id: 2, name: ['الباقة', 'Package']},
   {id: 3, name: ['تفاصيل الفراغات', 'Spaces']},
   {id: 4, name: ['المطبخ والأحجار', 'Kitchen & stone']},
   {id: 5, name: ['الأبواب والفرش', 'Doors & FF&E']},
@@ -490,7 +490,7 @@ export function CalculatorPage({ar}) {
     const id = leadIdRef.current || crypto.randomUUID();
     leadIdRef.current = id;
     const text = buildText();
-    setStatus({state: 'saving', message: ar ? 'جارٍ تسجيل الطلب في Google Sheets…' : 'Saving your request to Google Sheets…'});
+    setStatus({state: 'saving', message: ''});
     try {
       const response = await fetch('/api/requests', {
         method: 'POST',
@@ -677,8 +677,8 @@ export function CalculatorPage({ar}) {
             <div className="calc-section">
               <header className="calc-head">
                 <span>{ar ? 'الخطوة 2 من 6' : 'Step 2 of 6'}</span>
-                <h2>{ar ? 'الباقة والتصميم و BIM' : 'Package, design & BIM'}</h2>
-                <p>{ar ? 'اختر مستوى الخامات والتنفيذ، ثم ما تحتاجه من تصميم ونمذجة.' : 'Choose the materials and execution level, then the design and modelling work you need.'}</p>
+                <h2>{ar ? 'الباقة' : 'Package'}</h2>
+                <p>{ar ? 'اختر مستوى التشطيب، ثم BIM / LOD.' : 'Choose the finish level, then BIM / LOD.'}</p>
               </header>
               <div className="calc-subhead"><b>{ar ? 'مستوى التشطيب' : 'Finish level'}</b><small>{ar ? 'السعر لكل م² شامل الخامات والتركيب.' : 'Price per m² including materials and installation.'}</small></div>
               <div className="calc-tier-grid">
@@ -690,7 +690,7 @@ export function CalculatorPage({ar}) {
                   </button>
                 ))}
               </div>
-              <div className="calc-subhead"><b>{ar ? 'نطاق التصميم والنمذجة' : 'Design & modelling scope'}</b><small>{ar ? 'اختر ما تحتاجه فقط — يمكنك البدء بالتنفيذ.' : 'Choose only what you need — execution-only is fine.'}</small></div>
+              <div className="calc-subhead"><b>BIM / LOD</b><small>{ar ? 'اختيار BIM و LOD منفصل عن الباقة.' : 'BIM & LOD choice is separate from the package.'}</small></div>
               <div className="calc-bim-grid">
                 {BIM_LEVELS.map((item) => (
                   <button key={item.value} type="button" className={`calc-bim${bimValue === item.value ? ' is-active' : ''}`} onClick={() => {setBimValue(item.value); setReport(null);}}>
@@ -699,22 +699,6 @@ export function CalculatorPage({ar}) {
                     <small>{item.hint[i]}</small>
                   </button>
                 ))}
-              </div>
-              <div className="calc-explainer" aria-label={ar ? 'شرح بسيط' : 'Simple explanation'}>
-                <div className="calc-explainer-item">
-                  <span className="calc-explainer-tag">3D</span>
-                  <div>
-                    <b>{ar ? 'نموذج رقمي بسيط' : 'A simple digital model'}</b>
-                    <p>{ar ? 'نموذج ثلاثي الأبعاد يوضح الأحجام والمواقع ويكشف التعارضات قبل التنفيذ.' : 'A 3D model shows sizes and locations and catches clashes before work starts.'}</p>
-                  </div>
-                </div>
-                <div className="calc-explainer-item">
-                  <span className="calc-explainer-tag">LOD 300</span>
-                  <div>
-                    <b>{ar ? 'و LOD 300 معناه إيه؟' : 'What does LOD 300 mean?'}</b>
-                    <p>{ar ? 'تفصيل كافي لإخراج الرسومات التنفيذية والمقايسة بدقة.' : 'Enough detail to produce shop drawings and an accurate estimate.'}</p>
-                  </div>
-                </div>
               </div>
               <div className="calc-note"><FiShield aria-hidden="true" />{ar ? 'الأسعار تقديرية وفق السوق المصري، وتُعتمد بعد المعاينة وحصر الكميات.' : 'Prices are indicative for the Egyptian market and confirmed after a site visit and quantity take-off.'}</div>
             </div>

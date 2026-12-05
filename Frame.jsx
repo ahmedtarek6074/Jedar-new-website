@@ -165,6 +165,21 @@ export function Header({ar, t, page, onNavigate, onLanguage}) {
             ))}
           </nav>
           <div className="drawer-end">
+            <div className="drawer-contact">
+              <a
+                className="drawer-wa"
+                href={company.offices[0].whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FaWhatsapp aria-hidden="true" />
+                {ar ? 'تواصل واتساب' : 'WhatsApp us'}
+              </a>
+              <a className="drawer-call" href={`tel:${company.offices[0].phone}`}>
+                <FiPhone aria-hidden="true" />
+                <bdi>{company.offices[0].phone}</bdi>
+              </a>
+            </div>
             <a className="profile-download" href="/jedar-company-profile.pdf" download>
               <FiDownload aria-hidden="true" />
               {ar ? 'تحميل بروفايل الشركة' : 'Download company profile'}
@@ -188,7 +203,7 @@ export function CtaBanner({ar, onNavigate}) {
           <p>
             {ar
               ? 'تصميم معماري وداخلي، تصميم إنشائي، وتنفيذ وإشراف هندسي متكامل في مصر والخليج.'
-              : 'Architecture, interiors, structural engineering, and turnkey supervision across Egypt and the Gulf.'}
+              : 'Architecture, interiors, structural engineering, integrated construction and site supervision across Egypt and the Gulf.'}
           </p>
         </div>
         <a

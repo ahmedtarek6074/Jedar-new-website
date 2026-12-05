@@ -7,6 +7,7 @@ import {AboutPage, CareersHeader} from './StudioStories';
 import {CoordinationStudy} from './CoordinationStudy';
 import {CalculatorPage} from './FinishingCalculator';
 import {Header, CtaBanner, Footer} from './Frame';
+import {AnimatedNumber} from './AnimatedNumber';
 import '@fontsource-variable/cairo';
 import '@fontsource-variable/plus-jakarta-sans';
 import {
@@ -66,6 +67,32 @@ const words = {
 
 const portfolio = company.projects.filter(p => p.photo);
 
+// Order the portfolio so commercial, workplace, facade/architecture, BIM and
+// MEP work appears first, then the rest. Cafés and restaurants lead the list.
+const PROJECT_ORDER = {
+  commercial: 0,
+  workplace: 1,
+  architecture: 2,
+  bim: 3,
+  mep: 4,
+  fitout: 5,
+  medical: 6,
+  residential: 7,
+  landscape: 8,
+  hospitality: 9
+};
+function projectOrder(project) {
+  const haystack = `${project.name?.[1] || ''} ${project.scope?.[1] || ''}`;
+  if (project.category === 'commercial' && /caf[eé]|restaurant|bakery|مطعم|كافيه|مخبز/i.test(haystack)) return -1;
+  return PROJECT_ORDER[project.category] ?? 10;
+}
+const sortedPortfolio = [...portfolio].sort((a, b) => (projectOrder(a) - projectOrder(b)) || (Number(b.featured) - Number(a.featured)));
+const FEATURED_ORDER = {architecture: 0, commercial: 1, workplace: 2, residential: 3, fitout: 4, medical: 5};
+const featuredPortfolio = portfolio
+  .filter((project) => project.featured)
+  .sort((a, b) => (FEATURED_ORDER[a.category] ?? 9) - (FEATURED_ORDER[b.category] ?? 9))
+  .slice(0, 9);
+
 const marketFor = project => project.region || 'unknown';
 
 const regions = {
@@ -87,11 +114,11 @@ const categories = {
   mep: ['MEP و HVAC', 'MEP & HVAC'],
   fitout: ['تشطيبات Fit-Out', 'Fit-Out'],
   architecture: ['تصميم معماري وإنشاءات', 'Architecture & Build'],
-  landscape: ['لاندسكيب ومواقع', 'Landscape'],
+  landscape: ['لاندسكيب ومواقع', 'Landscape & Siteworks'],
   residential: ['سكني ومجالس', 'Residential'],
   commercial: ['مكاتب وتجاري', 'Commercial'],
   medical: ['طبي وعيادات', 'Healthcare'],
-  hospitality: ['أندية وضيافة', 'Hospitality']
+  hospitality: ['أندية وضيافة', 'Clubs & Hospitality']
 };
 
 const serviceIcons = {
@@ -151,8 +178,15 @@ function PageHero({kicker, title, lead, photo}) {
 }
 
 function projectPlace(project, languageIndex) {
+  const seen = new Set();
   return [project.compound?.[languageIndex], project.district?.[languageIndex], project.city?.[languageIndex], regions[project.region]?.[languageIndex]]
     .filter(Boolean)
+    .filter((part) => {
+      const key = part.trim().toLowerCase();
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    })
     .join(languageIndex === 0 ? '، ' : ', ');
 }
 
@@ -164,7 +198,12 @@ function projectTitle(project, languageIndex) {
 function projectDiscipline(project, languageIndex) {
   const raw = String(project.name?.[languageIndex] || '');
   const afterBar = raw.split('|')[1];
-  return afterBar ? afterBar.split(/[،,]/)[0].trim() : '';
+  if (!afterBar) return '';
+  // Name format is "Title | Discipline, Location" — drop the trailing location
+  // but keep commas that belong to the discipline itself (e.g. "Facade, Landscape & Pool").
+  const parts = afterBar.split(/[،,]/).map((part) => part.trim()).filter(Boolean);
+  if (parts.length > 1) parts.pop();
+  return parts.join(languageIndex === 0 ? '، ' : ', ').trim();
 }
 function projectDate(project, ar) {
   const value = project?.date;
@@ -799,7 +838,7 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
             <p className="hero-lead">
               {ar
                 ? 'مكتب هندسي في مصر والخليج يجمع بين الإبداع المعماري والانضباط الإنشائي وجودة التنفيذ.'
-                : 'An engineering practice across Egypt and the Gulf uniting architectural creativity, structural rigor, and site execution.'}
+                : 'An engineering practice across Egypt and the Gulf uniting architectural creativity, structural rigor and build quality.'}
             </p>
             <div className="hero-actions">
               <a href="#projects" onClick={(e) => {e.preventDefault(); onNavigate('projects');}}>
@@ -832,12 +871,22 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
 
       <section className="stats-bar">
         <div className="wrap stats-grid">
-          {company.stats.map((s) => (
-            <div className="stat-item" key={s.value + s.label[1]}>
-              <strong><bdi dir="ltr">{s.metric === 'services' ? company.services.length : s.value}</bdi></strong>
-              <span>{s.label[i]}</span>
-            </div>
-          ))}
+          {company.stats.map((s) => {
+            const value = s.metric === 'countries'
+              ? `${new Set(portfolio.map((project) => project.region).filter((region) => region && region !== 'unknown')).size}`
+              : s.metric === 'projects'
+                ? `${portfolio.length}`
+                : s.metric === 'services'
+                  ? `${company.services.filter((service) => !service.featured).length}`
+                  : s.value;
+            const homeValue = `+${String(value).replace(/^\+/, '').replace(/\+$/, '')}`;
+            return (
+              <div className="stat-item" key={s.value + s.label[1]}>
+                <strong><AnimatedNumber value={homeValue} /></strong>
+                <span>{s.label[i]}</span>
+              </div>
+            );
+          })}
         </div>
       </section>
 
@@ -900,7 +949,7 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
           </a>
         </div>
         <div className="grid">
-          {portfolio.filter((p) => p.featured).map((p) => (
+          {featuredPortfolio.map((p) => (
             <ProjectCard key={p.name[1]} p={p} ar={ar} onSelect={onSelectProject} />
           ))}
         </div>
@@ -952,7 +1001,7 @@ function ServicesPage({ar, t, onNavigate, onSelectService}) {
   return (
     <>
       <PageHero
-        kicker={ar ? 'ماذا نقدم' : 'What We Do'}
+        kicker={ar ? 'الخدمات' : 'Services'}
         title={t.services}
         lead={company.about.body[i]}
         photo="kitchen.jpg"
@@ -985,7 +1034,7 @@ function ProjectsPage({ar, t, onNavigate, onSelectProject}) {
   const [city, setCity] = useState('');
   const market = marketFor;
   const matchesCategory = p => category === 'all' || p.category === category || (category === 'fitout' && /fit[- ]?out/i.test(p.scope[1]));
-  const eligible = portfolio.filter(matchesCategory);
+  const eligible = sortedPortfolio.filter(matchesCategory);
   const localProjects = eligible.filter(p => market(p) === region);
   const cities = [...new Map(localProjects.filter((p) => p.city).map((p) => [p.city[1], p.city])).values()];
   function resetFilters() {

@@ -25,7 +25,7 @@ export function CoordinationStudy({ar}) {
             aria-valuetext={ar ? `عرض ${split}٪ من الرسم الخطّي` : `${split}% of the line study visible`}
             onChange={event => setSplit(Number(event.target.value))} />
         </div>
-        <figcaption id={id + '-instructions'}>{ar ? 'اسحب الفاصل أو استخدم مفاتيح الأسهم لمقارنة المقطعين.' : 'Drag the divider or use the arrow keys to compare the two sections.'}</figcaption>
+        <figcaption id={id + '-instructions'}>{ar ? 'اسحب الفاصل أو استخدم مفاتيح الأسهم لمقارنة المشهدين.' : 'Drag the divider or use the arrow keys to compare the two views.'}</figcaption>
       </figure>
     </section>
   );

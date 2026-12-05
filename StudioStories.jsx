@@ -4,7 +4,7 @@ import company from './company.json';
 import {CtaBanner} from './Frame';
 import {AnimatedNumber} from './AnimatedNumber';
 import practicePhoto from './assets/fitout-hq.jpg';
-import drawingDesk from './assets/shop-drawings.jpg';
+import teamCover from './assets/render-executive-office-02.webp';
 import ahmedTarek from './assets/ahmed-tarek.jpg';
 import ahmedAdel from './assets/ahmed-adel.jpg';
 import './studio-stories.css';
@@ -36,7 +36,14 @@ export function AboutPage({ar, onNavigate}) {
             <p>{ar ? 'جدار مكتب هندسي في دمياط الجديدة، يعمل فيه المعماريون والمهندسون ومشرفو التنفيذ معًا على التصميم والبناء والتشطيب في مصر والخليج.' : 'Jedar is an architecture and engineering practice in New Damietta. Architects, engineers and site supervisors design, build and fit out spaces across Egypt and the Gulf.'}</p>
             <span className="practice-signature" dir="ltr" lang="en">{company.slogan}</span>
           </div>
-          <figure className="practice-photo"><img src={practicePhoto} alt={ar ? 'تفاصيل تشطيب ممر مكاتب بألواح خشبية وسقف مكشوف' : 'A finished office corridor with timber panels and an exposed ceiling'} /></figure>
+          <div className="practice-media">
+            <figure className="practice-photo"><img src={practicePhoto} alt={ar ? 'ممر مكتب جدار بتشطيب خشبي وسقف مكشوف' : 'A Jedar studio corridor with timber panels and an exposed ceiling'} /></figure>
+            <div className="practice-team" aria-label={ar ? 'فريق المهندسين في جدار' : 'Jedar engineering team'}>
+              <img src={ahmedTarek} alt={ar ? 'م. أحمد طارق المشد' : 'Eng. Ahmed Tarek Elmashad'} />
+              <img src={ahmedAdel} alt={ar ? 'م. أحمد عادل المرسي' : 'Eng. Ahmed Adel Elmorsy'} />
+              <span>{ar ? 'فريق المهندسين' : 'Engineering team'}</span>
+            </div>
+          </div>
         </div>
       </section>
       <section className="wrap section-pad leadership"><h2>{ar ? 'قيادة جدار' : 'Studio leadership'}</h2>
@@ -60,10 +67,10 @@ export function AboutPage({ar, onNavigate}) {
           </article>
         </div>
         <div className="leadership-stats">
-          <div><strong><AnimatedNumber value="+65" /></strong><span>{ar ? 'مهندسون' : 'Engineers'}</span></div>
-          <div><strong><AnimatedNumber value="+230" /></strong><span>{ar ? 'المشاريع' : 'Projects'}</span></div>
+          <div><strong><AnimatedNumber value="65+" /></strong><span>{ar ? 'مهندسون' : 'Engineers'}</span></div>
+          <div><strong><AnimatedNumber value="100+" /></strong><span>{ar ? 'المشاريع' : 'Projects'}</span></div>
           <div><strong><AnimatedNumber value="45+" /></strong><span>{ar ? 'الشراكات والتعاون' : 'Partnerships & collaboration'}</span></div>
-          <div><strong><AnimatedNumber value="115" /></strong><span>{ar ? 'العملاء' : 'Clients'}</span></div>
+          <div><strong><AnimatedNumber value="115+" /></strong><span>{ar ? 'العملاء' : 'Clients'}</span></div>
         </div>
         <p className="team-size">{ar ? 'فريق متعدد التخصصات: معماريون، مهندسون إنشائيون، MEP، BIM، ومشرفو تنفيذ.' : 'A multidisciplinary team of architects, structural and MEP engineers, BIM specialists and site supervisors.'}</p>
       </section>
@@ -97,13 +104,15 @@ export function AboutPage({ar, onNavigate}) {
 export function CareersHeader({ar}) {
   return (
     <section className="studio-careers-header">
-      <div className="wrap careers-header-spread">
-        <div>
-          <span className="kicker kicker-light">{ar ? 'العمل في جدار' : 'Working at Jedar'}</span>
-          <h1>{ar ? 'وظائف في جدار' : 'Careers at Jedar'}</h1>
-          <p>{ar ? 'من طاولة الرسم إلى الموقع، نرحب بالمعماريين والمصممين والمهندسين الراغبين في العمل ضمن فريق متعدد التخصصات. اختر تخصصك أدناه وأرسل لنا نبذة عن خبرتك.' : 'From the drawing table to the site, we welcome architects, designers and engineers who enjoy working across disciplines. Choose your discipline below and tell us about your experience.'}</p>
+      <div className="wrap careers-join">
+        <div className="careers-join-cover">
+          <img src={teamCover} alt={ar ? 'بيئة عمل مستودع ومشرفة في مكتب جدار' : 'A tidy, well-lit studio workspace at Jedar'} loading="lazy" />
+          <div className="careers-join-copy">
+            <span className="kicker kicker-light">{ar ? 'انضم إلينا' : 'Join the team'}</span>
+            <h2>{ar ? 'اعمل مع فريق واحد من الفكرة إلى الموقع' : 'Work with one team from concept to site'}</h2>
+            <p>{ar ? 'معماريون ومهندسون إنشائيون وMEP ومتخصصو BIM ومشرفو تنفيذ يعملون على نفس المشروع، من أول رسمة حتى التسليم، في بيئة عمل مفتوحة ومرنة.' : 'Architects, structural and MEP engineers, BIM specialists and site supervisors working on the same project, from first drawing to handover, in an open and collaborative studio.'}</p>
+          </div>
         </div>
-        <img src={drawingDesk} alt={ar ? 'طاولة عمل معمارية عليها مخططات وعيّنات خامات' : 'An architectural worktable with drawings and material samples'} />
       </div>
     </section>
   );

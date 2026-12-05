@@ -7,7 +7,7 @@
   "email": "info@jedar-arch.com",
   "careersEmail": "careers@jedar-arch.com",
   "links": {
-    "linkedin": "https://www.linkedin.com/in/jedararch/",
+    "linkedin": "https://www.linkedin.com/company/jedararch/",
     "behance": "https://www.behance.net/jedararch",
     "instagram": "https://www.instagram.com/jedar.eg/",
     "facebook": "https://www.facebook.com/Jedar2/",
@@ -16,11 +16,20 @@
   },
   "stats": [
     {
-      "value": "5+",
+      "value": "8",
       "label": [
         "دول نعمل بها",
         "Countries Served"
-      ]
+      ],
+      "metric": "countries"
+    },
+    {
+      "value": "100",
+      "label": [
+        "مشروعاً منفذاً",
+        "Projects Delivered"
+      ],
+      "metric": "projects"
     },
     {
       "value": "9",
@@ -29,13 +38,6 @@
         "Engineering & Build Services"
       ],
       "metric": "services"
-    },
-    {
-      "value": "BIM",
-      "label": [
-        "تنسيق BIM و MEP",
-        "BIM & MEP Coordination"
-      ]
     },
     {
       "value": "3",
@@ -119,7 +121,7 @@
           "Precision BIM & Shop Drawings"
         ],
         "desc": [
-          "تنسيق النماذج متعددة التخصصات وإعداد رسومات الورشة التنفيذية (Shop Drawings) بدقة عالية.",
+          "تنسيق النماذج متعددة التخصصات وإعداد الرسومات التنفيذية (Shop Drawings) بدقة عالية.",
           "Multidisciplinary BIM coordination and constructible shop drawings across all engineering trades."
         ]
       },
@@ -130,7 +132,7 @@
         ],
         "desc": [
           "متابعة دقيقة لأعمال الإنشاءات والتشطيبات والجدول الزمني حتى التسليم النهائي.",
-          "Rigorous oversight of construction, fit-out finishes, and quality standards through handover."
+          "Rigorous follow-up of construction, finishes and schedule through final handover."
         ]
       }
     ]
@@ -177,19 +179,19 @@
       "deliverables": [
         [
           "الفكرة التصميمية وتوزيع المساقط الأفقية",
-          "Concept design & floor plan optimization"
+          "Concept design & floor plan layout"
         ],
         [
           "تصميم الواجهات والقطاعات المعمارية",
-          "Façade design & architectural sections"
+          "Facade design & architectural sections"
         ],
         [
           "المخططات التنفيذية ومستندات التراخيص",
-          "Permit & construction documentation"
+          "Construction drawings & permit documentation"
         ],
         [
           "تصميم المسطحات الخضراء والممرات (Hard/Softscape)",
-          "Hardscape & softscape masterplanning"
+          "Hardscape & softscape design"
         ],
         [
           "عناصر الإضاءة الخارجية والبرجولات والمسطحات المائية",
@@ -197,7 +199,7 @@
         ],
         [
           "مخططات شبكات الري وتنفيذ الموقع العام",
-          "Irrigation layouts & site execution plans"
+          "Irrigation layouts & site execution drawings"
         ]
       ]
     },
@@ -209,8 +211,8 @@
         "Interior design"
       ],
       "summary": [
-        "نوزّع الفراغات ونختار الخامات والإضاءة، ونعرض النتيجة بمناظر 3D ولوحات تنفيذ.",
-        "We plan the layout, choose materials and lighting, then show the result in 3D views and execution boards."
+        "نوزّع الفراغات ونختار الخامات والإضاءة، ونعرض النتيجة بمناظر ثلاثية الأبعاد ورسومات تنفيذ.",
+        "We plan the layout, choose materials and lighting, then show the result in 3D visuals and execution drawings."
       ],
       "deliverables": [
         [
@@ -222,7 +224,7 @@
           "Photorealistic 3D & lighting design"
         ],
         [
-          "لوحات تنفيذية للخامات والتفاصيل الداخلية",
+          "رسومات تنفيذية للتفاصيل الداخلية ولوحات الخامات",
           "Interior shop drawings & material boards"
         ]
       ]
@@ -252,12 +254,12 @@
           "Site management & execution scheduling"
         ],
         [
-          "التحليل الإنشائي والنوتة الحسابية المعتمدة",
+          "التحليل الإنشائي ومذكرة الحسابات المعتمدة",
           "Structural analysis & design calculations"
         ],
         [
           "لوحات الأساسات والأعمدة والأسقف",
-          "Foundation, framing & slab detailing"
+          "Foundation, column & slab detailing"
         ],
         [
           "مراجعة إنشائية وهندسة قيمية للتكاليف",
@@ -279,7 +281,7 @@
       "deliverables": [
         [
           "حسابات الأحمال الحرارية وتصميم التكييف (HVAC)",
-          "Cooling load calculations & HVAC design"
+          "Thermal load calculations & HVAC design"
         ],
         [
           "شبكات التغذية والصرف الصحي",
@@ -287,7 +289,7 @@
         ],
         [
           "أنظمة مكافحة وإنذار الحريق (NFPA)",
-          "Fire-fighting & life safety systems"
+          "Fire-fighting & fire alarm systems"
         ],
         [
           "جداول الأحمال وتوزيع القوى الكهربائية",
@@ -298,8 +300,8 @@
           "Interior & exterior lighting layouts"
         ],
         [
-          "أنظمة التيار الخفيف (كاميرات، شبكة، صوتيات)",
-          "Low-current (CCTV, data, BMS & audio)"
+          "أنظمة التيار الخفيف (كاميرات، شبكة، صوتيات، BMS)",
+          "Low-current systems (CCTV, data, audio & BMS)"
         ]
       ]
     },
@@ -321,7 +323,7 @@
         ],
         [
           "كشف وحل التعارضات (Clash Detection & Navisworks)",
-          "Clash detection & coordination reports"
+          "Clash detection & resolution (Navisworks)"
         ],
         [
           "إخراج الرسومات التنفيذية (Shop Drawings) وحصر الكميات",
@@ -373,7 +375,7 @@
         ],
         [
           "تقارير متابعة دورية ومراجعة المستخلصات",
-          "Progress reporting & contractor billing review"
+          "Progress reporting & interim payment review"
         ],
         [
           "ضبط الجودة والسلامة في موقع العمل",
@@ -395,7 +397,7 @@
       "deliverables": [
         [
           "دراسات الجدوى الفنية ومراجعة المخططات",
-          "Technical feasibility & design audits"
+          "Technical feasibility & drawing reviews"
         ],
         [
           "الهندسة القيمية لترشيد تكلفة التنفيذ",
@@ -463,7 +465,7 @@
       "id": "hospitality",
       "title": [
         "الأندية والضيافة",
-        "Hospitality & Wellness"
+        "Clubs & Hospitality"
       ],
       "photo": "gym.jpg"
     }
@@ -473,7 +475,7 @@
       "photo": "hero-1.jpg",
       "title": [
         "تصميم معماري وتنفيذ بإشراف هندسي متكامل.",
-        "Architectural design, engineering, and turnkey delivery."
+        "Architectural design and execution under integrated engineering supervision."
       ],
       "label": [
         "عمارة معاصرة — مصر والخليج",
@@ -484,11 +486,11 @@
       "photo": "fitout-hq.jpg",
       "title": [
         "تجهيزات وتشطيبات إدارية وتجارية بأعلى جودة.",
-        "Turnkey corporate fit-out and architectural finishes."
+        "Corporate and commercial fit-out and finishes at the highest quality."
       ],
       "label": [
         "تشطيبات وتجهيز داخلي — القاهرة الجديدة",
-        "Corporate Fit-Out — New Cairo"
+        "Fit-out & interiors — New Cairo"
       ]
     },
     {
@@ -1129,8 +1131,8 @@
         "Interior fit-out"
       ],
       "summary": [
-        "شقة عائلية في كمبوند جنة بتشطيب هادئ وخامات دافئة؛ رُوعي فيها التخزين والإضاءة اليومية ومساحات الاستقبال.",
-        "A family apartment in Janna with calm finishes and warm materials, shaped around storage, everyday light and generous reception spaces."
+        "شقة عائلية في كمبوند جنة بتشطيب هادئ وخامات دافئة؛ رُوعي فيها التخزين والإضاءة الطبيعية ومساحات الاستقبال.",
+        "A family apartment in Janna with calm finishes and warm materials, shaped around storage, daylight and generous reception spaces."
       ],
       "areaSqm": 185,
       "featured": true,
@@ -1165,7 +1167,7 @@
       "category": "fitout",
       "scope": [
         "تصميم وتنفيذ مطبخ",
-        "Kitchen design & execution"
+        "Kitchen Design & Execution"
       ],
       "summary": [
         "مطبخ حديث بوحدات داكنة وأسطح رخامية وإضاءة خطية، صُمم حول حركة الطهي والتخزين اليومي.",
@@ -1262,13 +1264,8 @@
         "Facade design & execution"
       ],
       "summary": [
-        [
-          "واجهة عمران سكني بمساحات معمارية وخامات طبيعية؛ نُفّذت التفاصيل الخارجية مع الحفاظ على هوية العمارة والتوازن بين الخصوصية وواجهة الشارع.",
-          "A residential facade with architectural scope and natural materials, executed with care for privacy and a confident street presence."
-        ],
-        [
-          "A residential facade with architectural scope and natural materials, executed with care for privacy and a confident street presence."
-        ]
+        "واجهة مبنى سكني معاصر بكتل معمارية وخامات طبيعية؛ نُفّذت التفاصيل الخارجية مع الحفاظ على هوية العمارة والتوازن بين الخصوصية والحضور على الشارع.",
+        "A contemporary residential facade with architectural massing and natural materials, detailed to preserve the building's identity and balance privacy with a confident street presence."
       ],
       "featured": true,
       "city": [
@@ -1398,7 +1395,7 @@
       "category": "residential",
       "scope": [
         "تصميم داخلي فاخر",
-        "Luxury interior design"
+        "Luxury Interior Design"
       ],
       "summary": [
         "صالة معيشة بلمسة نيو كلاسيك هادئة: جبس مخفي، رخام فاتح، وأثاث منسّق حول جلسة عائلية واحدة.",
@@ -1425,7 +1422,7 @@
       "category": "residential",
       "scope": [
         "تصميم داخلي",
-        "Interior design"
+        "Interior Design"
       ],
       "summary": [
         "مجلس رجال بتفاصيل خشبية وإضاءة دافئة، مع لوحة خامات تجمع الرخام والخشب والأقمشة.",
@@ -1452,7 +1449,7 @@
       "category": "residential",
       "scope": [
         "تصميم داخلي متكامل",
-        "Full interior design"
+        "Full Interior Design"
       ],
       "summary": [
         "فيلا عائلية بتصميم داخلي متكامل يربط الصالة بالطعام والمدخل عبر خامات طبيعية وإضاءة نحتية.",
@@ -1480,16 +1477,11 @@
       "category": "residential",
       "scope": [
         "تصميم داخلي",
-        "Interior design"
+        "Interior Design"
       ],
       "summary": [
-        [
-          "فيلا عائلية بتصميم داخلي متكامل؛ فواصل المطبخ والحمامات بخامات طبيعية وخامات مريحة، مع إضاءة ناعمة تربط المكانات المعمارية.",
-          "A family villa with a complete interior design; kitchens and bathrooms in natural materials with comfortable light linking the spaces."
-        ],
-        [
-          "A family villa with a complete interior design; kitchens and bathrooms in natural materials with comfortable light linking the spaces."
-        ]
+        "فيلا عائلية بتصميم داخلي متكامل؛ خامات طبيعية وإضاءة ناعمة تربط الفراغات وتوازن بين الراحة والخصوصية.",
+        "A family villa with a complete interior scheme — natural materials and soft lighting connect the spaces and balance comfort with privacy."
       ],
       "areaSqm": 400,
       "alt": [
@@ -1512,7 +1504,7 @@
       "category": "residential",
       "scope": [
         "تصميم مجلس",
-        "Majlis design"
+        "Majlis Design"
       ],
       "summary": [
         "صالة استقبال واسعة بجلسات أرضية وإضاءة ثرية وتفاصيل جبسية، مصممة لاستقبال الضيوف في مجموعات كبيرة.",
@@ -1539,7 +1531,7 @@
       "category": "residential",
       "scope": [
         "تصميم داخلي وخارجي",
-        "Interior & exterior design"
+        "Interior & Exterior Design"
       ],
       "summary": [
         "فيلا بحديقة داخلية وصالة مفتوحة على الفراغ الخارجي؛ وُحّدت الخامات بين الداخل والواجهة.",
@@ -1593,7 +1585,7 @@
       "category": "residential",
       "scope": [
         "تصميم مجلس",
-        "Majlis design"
+        "Majlis Design"
       ],
       "summary": [
         "مجلس رجال بجلسات منخفضة وسجاد شرقي وإضاءة دافئة، مع جدار خلفي يحمل لوحة فنية كبيرة.",
@@ -1647,7 +1639,7 @@
       "category": "architecture",
       "scope": [
         "تصميم واجهة",
-        "Facade design"
+        "Facade Design"
       ],
       "summary": [
         "واجهة حجرية بكتل متدرجة ونوافذ رأسية، مع مدخل بارز وإضاءة تُبرز الملمس ليلاً.",
@@ -1674,7 +1666,7 @@
       "category": "architecture",
       "scope": [
         "تصميم واجهة ولاندسكيب",
-        "Facade & landscape"
+        "Facade & Landscape"
       ],
       "summary": [
         "واجهة بيضاء مع ممر حديقة وإضاءة أرضية؛ صُممت الواجهة واللاندسكيب كتجربة واحدة من الشارع إلى الباب.",
@@ -1701,7 +1693,7 @@
       "category": "architecture",
       "scope": [
         "تصميم واجهة ومدخل",
-        "Facade & entrance"
+        "Facade & Entrance"
       ],
       "summary": [
         "مدخل حجري بباب خشبي وإضاءة مخفية، تحيط به نباتات منسقة ومسطحات مائية.",
@@ -1728,7 +1720,7 @@
       "category": "architecture",
       "scope": [
         "واجهة ولاندسكيب ومسبح",
-        "Facade, landscape & pool"
+        "Facade, Landscape & Pool"
       ],
       "summary": [
         "واجهة زجاجية تفتح على مسبح وحديقة داخلية؛ صُممت الكتل والظلال لتمنح الخصوصية مع إطلالة مفتوحة.",
@@ -1756,7 +1748,7 @@
       "category": "architecture",
       "scope": [
         "تصميم واجهة كلاسيكية",
-        "Classic facade design"
+        "Classical Facade Design"
       ],
       "summary": [
         "واجهة نيو كلاسيك بإيقاع رأسي وزخارف محسوبة وإضاءة ليلية دافئة، مع مدخل سيارة منفصل.",
@@ -1783,7 +1775,7 @@
       "category": "architecture",
       "scope": [
         "تصميم واجهة",
-        "Facade design"
+        "Facade Design"
       ],
       "summary": [
         "واجهة بكتل بيضاء وشرائح خشبية ونوافذ طويلة، مع حديقة أمامية بسيطة وإضاءة موجهة.",
@@ -1869,7 +1861,7 @@
       ],
       "summary": [
         "كافيه صغير بخامات خشبية وأرفف عرض وإضاءة معلقة؛ رُوعيت فيه سرعة الخدمة وراحة الجلوس.",
-        "A compact café in timber, open shelving and pendant light, balancing quick service with a comfortable seat."
+        "A compact café in timber, open shelving and pendant lighting, balancing quick service with a comfortable seat."
       ],
       "areaSqm": 160,
       "alt": [
@@ -1892,7 +1884,7 @@
       "category": "commercial",
       "scope": [
         "تصميم صالون تجميل",
-        "Beauty salon design"
+        "Beauty Salon Design"
       ],
       "summary": [
         "صالون تجميل بمرايا كبيرة وإضاءة منتشرة ومحطات عمل منفصلة، مع مدخل يحمل هوية العلامة.",
@@ -1946,7 +1938,7 @@
       "category": "workplace",
       "scope": [
         "تصميم مكتب خاص",
-        "Private office design"
+        "Private Office Design"
       ],
       "summary": [
         "مكتب خاص بخشب دافئ وسجاد شرقي وإضاءة مكتبية، يوازن بين التركيز والاستقبال.",
@@ -1973,7 +1965,7 @@
       "category": "landscape",
       "scope": [
         "تصميم لاندسكيب",
-        "Landscape design"
+        "Landscape Design"
       ],
       "summary": [
         "حديقة منزلية بممرات حجرية ونباتات ظلية وإضاءة أرضية؛ صُممت للاستخدام المسائي وللصيانة المنخفضة.",
@@ -2000,7 +1992,7 @@
       "category": "landscape",
       "scope": [
         "تصميم حديقة وشلال",
-        "Garden & water feature"
+        "Garden & Water Feature"
       ],
       "summary": [
         "حديقة بجدار حجري وشلال مائي وممرات مضاءة، مع نباتات منسقة على طبقات.",
@@ -2027,7 +2019,7 @@
       "category": "commercial",
       "scope": [
         "تصميم متجر عبايات",
-        "Abaya boutique design"
+        "Abaya Boutique Design"
       ],
       "summary": [
         "متجر عبايات بواجهة زجاجية وأرفف معلقة وإضاءة هادئة تُبرز الأقمشة.",
@@ -2054,11 +2046,11 @@
       "category": "commercial",
       "scope": [
         "تصميم متجر",
-        "Retail design"
+        "Retail Design"
       ],
       "summary": [
         "متجر أزياء بجلسات قياس وأرفف عرض وإضاءة موجهة، مع مدخل يحمل هوية العلامة.",
-        "A fashion store with fitting areas, display rails and focused lighting, introduced by a branded entrance."
+        "A fashion store with fitting rooms, display rails and focused lighting, introduced by a branded entrance."
       ],
       "areaSqm": 110,
       "alt": [
@@ -2108,7 +2100,7 @@
       "category": "commercial",
       "scope": [
         "تصميم مساحة لعب",
-        "Play space design"
+        "Play Space Design"
       ],
       "summary": [
         "مساحة لعب داخلية بمنزلق وأرفف منخفضة وخامات آمنة، مع إضاءة ناعمة وزوايا للقراءة.",
@@ -2135,7 +2127,7 @@
       "category": "commercial",
       "scope": [
         "تصميم مساحة لعب",
-        "Play space design"
+        "Play Space Design"
       ],
       "summary": [
         "مساحة لعب عائلية بجلسات دائرية وألوان ترابية ومناطق أنشطة متعددة.",
@@ -2162,7 +2154,7 @@
       "category": "commercial",
       "scope": [
         "تصميم مساحة لعب",
-        "Play space design"
+        "Play Space Design"
       ],
       "summary": [
         "غرفة لعب بأقواس وألوان باستيل وأرفف منحنية، صُممت لحركة الأطفال ورؤية الوالدين.",
@@ -2193,7 +2185,7 @@
       ],
       "summary": [
         "درايف ثرو بواجهة منحنية وحلقة ضوئية تحمل العلامة؛ صُمم لحركة السيارات السريعة.",
-        "A drive-thru with a curved facade and a illuminated brand ring, planned around quick vehicle movement."
+        "A drive-thru with a curved facade and an illuminated brand ring, planned around quick vehicle movement."
       ],
       "areaSqm": 95,
       "alt": [
@@ -2216,7 +2208,7 @@
       "category": "workplace",
       "scope": [
         "تصميم مساحة عمل",
-        "Coworking design"
+        "Coworking Design"
       ],
       "summary": [
         "مساحة عمل مشتركة بأقواس بيضاء ومكاتب مفتوحة وغرف اجتماعات زجاجية، بهوية بصرية موحدة.",
@@ -2270,7 +2262,7 @@
       "category": "workplace",
       "scope": [
         "تصميم مقر وكالة",
-        "Agency workplace design"
+        "Agency Workplace Design"
       ],
       "summary": [
         "مقر وكالة بمساحة مفتوحة وغرف زجاجية ومنطقة ضيافة، مع ألوان وهوية بصرية داخل المساحة.",
@@ -2297,7 +2289,7 @@
       "category": "residential",
       "scope": [
         "تصميم مجلس كلاسيكي",
-        "Classical majlis design"
+        "Classical Majlis Design"
       ],
       "summary": [
         "مجلس كلاسيكي بزخارف جبسية وثريات وأثاث مخملي، صُمم لاستقبال الضيوف على الطريقة العراقية.",
@@ -2324,7 +2316,7 @@
       "category": "fitout",
       "scope": [
         "تصميم وتنفيذ مطبخ",
-        "Kitchen design & fit-out"
+        "Kitchen Design & Fit-Out"
       ],
       "summary": [
         "مطبخ بوحدات فاتحة وأسطح رخامية وإضاءة مخفية، مع تخزين عملي لاستخدام عائلي كثيف.",
@@ -2419,7 +2411,7 @@
       ],
       "summary": [
         "تصميم الكهرباء والتكييف والسباكة والحريق لمبنى تجاري، مع حصر كميات وتنسيق مع الإنشاءات.",
-        "Electrical, HVAC, plumbing and fire design for a commercial building, with quantity take-off and coordination against the structure."
+        "Electrical, HVAC, plumbing and fire-fighting design for a commercial building, with quantity take-off and coordination against the structure."
       ],
       "areaSqm": 24000,
       "city": [
@@ -2480,13 +2472,8 @@
         "Interior fit-out & execution"
       ],
       "summary": [
-        [
-          "تشطيب وتجهيز داخلي لمشروع فندق ساحلي بخامات بحريّة وإضاءة موروثة؛ نُفّذت الفراغات الداخلية وفق تفاصيل التصميم.",
-          "Interior fit-out for a coastal resort with maritime materials and inherited lighting, executed room by room."
-        ],
-        [
-          "Interior fit-out for a coastal resort with maritime materials and inherited lighting, executed room by room."
-        ]
+        "تشطيب وتجهيز داخلي وخارجي لمشروع فندق ساحلي بخامات بحرية وإضاءة تراثية؛ نُفّذت الفراغات الداخلية والخارجية وفق تفاصيل التصميم.",
+        "Interior and exterior fit-out for a coastal resort with maritime materials and heritage lighting, executed to the design details."
       ],
       "areaSqm": 260,
       "city": [
@@ -2516,13 +2503,8 @@
         "Restaurant design & fit-out"
       ],
       "summary": [
-        [
-          "مطعم بفضاء واسع وجدران تحاكية داخلية وجلسات مفتوحة؛ صُمم ليستوعب العائلات مع الحفاظ على هوية المكان.",
-          "A restaurant with generous space, evocative internal walls and open seating, planned for families."
-        ],
-        [
-          "A restaurant with generous space, evocative internal walls and open seating, planned for families."
-        ]
+        "مطعم بفضاء واسع وجدران داخلية بطابع تراثي وجلسات مفتوحة؛ صُمم ليستوعب العائلات مع الحفاظ على هوية المكان.",
+        "A restaurant with generous space, heritage-inspired interior walls and open seating, planned for families."
       ],
       "areaSqm": 180,
       "city": [
@@ -2552,13 +2534,8 @@
         "BIM coordination & clash detection"
       ],
       "summary": [
-        [
-          "نموذج BIM منسّق لمولى الكويت يتضمن الأنفاق والطوابق والممرات والخدمات المشتركة مع تقرير تعارضات وحلول.",
-          "A coordinated BIM model for Kuwait Mall covering basements, levels, corridors and shared services with a clash report and resolved solutions."
-        ],
-        [
-          "A coordinated BIM model for Kuwait Mall covering basements, levels, corridors and shared services with a clash report and resolved solutions."
-        ]
+        "نموذج BIM منسّق لمول الكويت يشمل البدرومات والطوابق والممرات والخدمات المشتركة مع تقرير تعارضات وحلول.",
+        "A coordinated BIM model for Kuwait Mall covering basements, levels, corridors and shared services, with a clash report and resolved solutions."
       ],
       "areaSqm": 52000,
       "city": [
@@ -2578,7 +2555,7 @@
     },
     {
       "name": [
-        "برج مرتفع - نموذج BIM موحد | تنسيق BIM، الرياض",
+        "برج مرتفع - نموذج BIM مجمّع | تنسيق BIM، الرياض",
         "High-Rise Tower - Federated BIM Model | BIM Coordination, Riyadh"
       ],
       "photo": "sa-bim-tower.jpg",
@@ -2589,13 +2566,8 @@
         "BIM coordination & clash detection"
       ],
       "summary": [
-        [
-          "نموذج BIM منسّق برج سعودي شامل الأنفاق والطوابق والخدمات المشتركة مع حصر كميات وتقرير تعارضات.",
-          "A comprehensive BIM model of a Saudi tower covering basements, levels and shared services with quantity take-off and clash reporting."
-        ],
-        [
-          "A comprehensive BIM model of a Saudi tower covering basements, levels and shared services with quantity take-off and clash reporting."
-        ]
+        "نموذج BIM مجمّع لبرج سعودي يشمل البدرومات والطوابق والخدمات المشتركة مع حصر كميات وتقرير تعارضات.",
+        "A federated BIM model of a Saudi tower covering basements, levels and shared services, with quantity take-off and clash reporting."
       ],
       "areaSqm": 88000,
       "city": [
@@ -2607,7 +2579,7 @@
         "Saudi Tower"
       ],
       "alt": [
-        "برج مرتفع - نموذج BIM موحد - تنسيق BIM",
+        "برج مرتفع - نموذج BIM مجمّع - تنسيق BIM",
         "High-Rise Tower - Federated BIM Model - BIM Coordination"
       ],
       "sourceUrl": "https://www.behance.net/gallery/257924373/Civil-BIM-Portfolio-Revit-Navisworks-Tekla-Dynamo",
@@ -2627,7 +2599,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 01 - تصميم واجهات",
@@ -2653,7 +2625,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 02 - تصميم واجهات",
@@ -2679,7 +2651,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 03 - تصميم واجهات",
@@ -2705,7 +2677,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 04 - تصميم واجهات",
@@ -2731,7 +2703,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 05 - تصميم واجهات",
@@ -2757,7 +2729,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 06 - تصميم واجهات",
@@ -2783,7 +2755,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 07 - تصميم واجهات",
@@ -2809,7 +2781,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 08 - تصميم واجهات",
@@ -2835,7 +2807,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 09 - تصميم واجهات",
@@ -2861,7 +2833,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 10 - تصميم واجهات",
@@ -2887,7 +2859,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 11 - تصميم واجهات",
@@ -2913,7 +2885,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 12 - تصميم واجهات",
@@ -2939,7 +2911,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 13 - تصميم واجهات",
@@ -2965,7 +2937,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 14 - تصميم واجهات",
@@ -2991,7 +2963,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 15 - تصميم واجهات",
@@ -3017,7 +2989,7 @@
       ],
       "summary": [
         "دراسة واجهات معمارية وتنسيق خارجي لفيلا سكنية: تقسيم الكتل، الخامات، والإضاءة، مع الحفاظ على الخصوصية وواجهة شارع واضحة.",
-        "Architectural facade study and exterior styling for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
+        "Architectural facade study and exterior design for a residential villa: massing, materials and lighting, keeping privacy while giving the street a clear presence."
       ],
       "alt": [
         "دراسة واجهة فيلا 16 - تصميم واجهات",
@@ -3031,26 +3003,26 @@
     },
     {
       "name": [
-        "فيلا الدرعية - شوب دروينج تنفيذي | توثيق تشطيب، السعودية",
-        "Diriyah Villa - Execution Shop Drawings | Fit-Out Documentation, Saudi Arabia"
+        "فيلا الدرعية - رسومات تنفيذية | توثيق تشطيب، السعودية",
+        "Diriyah Villa - Shop Drawings | Fit-Out Documentation, Saudi Arabia"
       ],
       "photo": "al-diriyah-shop-drawings.jpg",
       "region": "SA",
       "category": "fitout",
       "scope": [
-        "شوب دروينج تنفيذي وتفاصيل",
+        "رسومات تنفيذية وتفاصيل",
         "Shop drawings & execution details"
       ],
       "summary": [
-        "باقة تنفيذ لفيلا الدرعية: شوب دروينج للغرف (صالة، غرفة نوم، مطبخ، دريسنغ، مكتب ومساحات خارجية) مع التخطيط والتفاصيل اللازمة للتنفيذ والتسليم.",
-        "Execution package for Al Diriyah Villa: shop drawings for each space (hall, bedroom, kitchen, dressing, office and outdoor areas) with the plans and details needed to build and hand over."
+        "باقة تنفيذ لفيلا الدرعية: رسومات تنفيذية للغرف (صالة، غرفة نوم، مطبخ، غرفة ملابس، مكتب ومساحات خارجية) مع التخطيط والتفاصيل اللازمة للتنفيذ والتسليم.",
+        "Execution package for Al Diriyah Villa: shop drawings for each space (hall, bedroom, kitchen, dressing room, office and outdoor areas) with the plans and details needed to build and hand over."
       ],
       "alt": [
-        "فيلا الدرعية - شوب دروينج تنفيذي - توثيق تشطيب",
+        "فيلا الدرعية - رسومات تنفيذية - توثيق تشطيب",
         "Diriyah Villa - Execution Shop Drawings - Fit-Out Documentation"
       ],
       "typeLabel": [
-        "فيلا الدرعية",
+        "رسومات تنفيذية وتفاصيل",
         "Al Diriyah Villa"
       ],
       "date": "2019-03"
@@ -3061,11 +3033,11 @@
         "Master Bedroom - Layered Neutrals | Interior Design"
       ],
       "photo": "interior-study-01.jpg",
-      "region": "unknown",
+      "region": "EG",
       "category": "fitout",
       "scope": [
         "تصميم داخلي",
-        "Interior design"
+        "Interior Design"
       ],
       "summary": [
         "غرفة نوم رئيسية بتصميم هادئ يعتمد على الخشب الطبيعي والإضاءة المخفية ولوحة فنية محورية، مع تفاصيل منسقة للجدار والسرير ومنطقة التلفاز.",
@@ -3095,11 +3067,11 @@
         "Bedroom Suite & Walk-In Closet - Warm Timber | Interior Design"
       ],
       "photo": "interior-suite-05.jpg",
-      "region": "unknown",
+      "region": "EG",
       "category": "fitout",
       "scope": [
         "تصميم داخلي",
-        "Interior design"
+        "Interior Design"
       ],
       "summary": [
         "جناح نوم متكامل يضم غرفة ملابس مفتوحة وخزائن زجاجية وإضاءة خطية، مع منطقة جلوس صغيرة وتفاصيل خشبية دافئة.",
@@ -3135,11 +3107,11 @@
         "Living & Dining - Open Plan | Interior Design"
       ],
       "photo": "interior-study-03.jpg",
-      "region": "unknown",
+      "region": "EG",
       "category": "fitout",
       "scope": [
         "تصميم داخلي",
-        "Interior design"
+        "Interior Design"
       ],
       "summary": [
         "ريسبشن وسفرة مفتوحة بخامات ترافرتين وأخشاب دافئة، مع سقف جبس وإضاءة مخفية وتوزيع أثاث مريح للعائلة والضيافة.",
@@ -3163,22 +3135,22 @@
     },
     {
       "name": [
-        "فورنية | مطعم وكافيه + شوب دروينج Revit BIM",
-        "Fornieh | Restaurant & Cafe + Revit BIM Shop Drawings"
+        "فورنية | مطعم وكافيه + رسومات تنفيذية Revit BIM",
+        "Fornieh | Restaurant & Café + Revit BIM Shop Drawings"
       ],
       "photo": "fornieh-02.jpg",
-      "region": "unknown",
+      "region": "EG",
       "category": "commercial",
       "scope": [
         "تصميم + شوب دروينج Revit BIM",
-        "Design + Revit BIM shop drawings"
+        "Design + Revit BIM Shop Drawings"
       ],
       "summary": [
         "مشروع مطعم وكافيه باسم فورنية: تصميم داخلي ومخططات تنفيذ (شوب دروينج) مُعدّة ببرنامج Revit للنمذجة BIM والتنسيق والتسليم.",
-        "A restaurant and cafe project (Fornieh): interior design and execution drawings (shop drawings) prepared in Revit for BIM modelling, coordination and handover."
+        "A restaurant and café project (Fornieh): interior design and execution drawings (shop drawings) prepared in Revit for BIM modelling, coordination and handover."
       ],
       "alt": [
-        "فورنية - مطعم وكافيه وشوب دروينج Revit BIM",
+        "فورنية - مطعم وكافيه ورسومات تنفيذية Revit BIM",
         "Fornieh - restaurant, café and Revit BIM shop drawings"
       ],
       "typeLabel": [
@@ -3227,7 +3199,8 @@
         "render-villa-contemporary-08.webp",
         "render-villa-contemporary-09.webp",
         "render-villa-contemporary-10.webp"
-      ]
+      ],
+      "region": "EG"
     },
     {
       "name": [
@@ -3260,7 +3233,8 @@
         "render-apartment-warm-08.webp",
         "render-apartment-warm-09.webp",
         "render-apartment-warm-10.webp"
-      ]
+      ],
+      "region": "EG"
     },
     {
       "name": [
@@ -3291,7 +3265,8 @@
         "render-apartment-neutrals-08.webp",
         "render-apartment-neutrals-09.webp",
         "render-apartment-neutrals-10.webp"
-      ]
+      ],
+      "region": "EG"
     },
     {
       "name": [
@@ -3324,7 +3299,8 @@
         "render-apartment-living-bedrooms-08.webp",
         "render-apartment-living-bedrooms-09.webp",
         "render-apartment-living-bedrooms-10.webp"
-      ]
+      ],
+      "region": "EG"
     },
     {
       "name": [
@@ -3357,7 +3333,8 @@
         "render-villa-two-generation-08.webp",
         "render-villa-two-generation-09.webp",
         "render-villa-two-generation-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3386,7 +3363,8 @@
         "render-villa-classic-modern-06.webp",
         "render-villa-classic-modern-09.webp",
         "render-villa-classic-modern-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3415,7 +3393,8 @@
         "render-executive-office-04.webp",
         "render-executive-office-05.webp",
         "render-executive-office-06.webp"
-      ]
+      ],
+      "region": "EG"
     },
     {
       "name": [
@@ -3448,7 +3427,8 @@
         "render-playroom-calm-08.webp",
         "render-playroom-calm-09.webp",
         "render-playroom-calm-10.webp"
-      ]
+      ],
+      "region": "EG"
     },
     {
       "name": [
@@ -3479,7 +3459,8 @@
         "render-playroom-reading-06.webp",
         "render-playroom-reading-07.webp",
         "render-playroom-reading-08.webp"
-      ]
+      ],
+      "region": "EG"
     },
     {
       "name": [
@@ -3512,7 +3493,8 @@
         "render-teen-room-study-08.webp",
         "render-teen-room-study-09.webp",
         "render-teen-room-study-10.webp"
-      ]
+      ],
+      "region": "EG"
     },
     {
       "name": [
@@ -3545,7 +3527,8 @@
         "render-girls-room-soft-08.webp",
         "render-girls-room-soft-09.webp",
         "render-girls-room-soft-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3578,7 +3561,8 @@
         "render-villa-master-suite-08.webp",
         "render-villa-master-suite-09.webp",
         "render-villa-master-suite-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3611,7 +3595,8 @@
         "render-villa-living-majlis-08.webp",
         "render-villa-living-majlis-09.webp",
         "render-villa-living-majlis-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3644,7 +3629,8 @@
         "render-apartment-compact-08.webp",
         "render-apartment-compact-09.webp",
         "render-apartment-compact-10.webp"
-      ]
+      ],
+      "region": "EG"
     },
     {
       "name": [
@@ -3677,7 +3663,8 @@
         "render-villa-reception-wing-08.webp",
         "render-villa-reception-wing-09.webp",
         "render-villa-reception-wing-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3709,7 +3696,8 @@
         "render-majlis-sculptural-08.webp",
         "render-majlis-sculptural-09.webp",
         "render-majlis-sculptural-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3741,7 +3729,8 @@
         "render-villa-girls-living-07.webp",
         "render-villa-girls-living-09.webp",
         "render-villa-girls-living-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3770,7 +3759,8 @@
         "render-majlis-classic-04.webp",
         "render-majlis-classic-05.webp",
         "render-majlis-classic-06.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3797,7 +3787,8 @@
         "render-family-hall-02.webp",
         "render-family-hall-03.webp",
         "render-family-hall-04.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3830,7 +3821,8 @@
         "render-duplex-upper-suite-08.webp",
         "render-duplex-upper-suite-09.webp",
         "render-duplex-upper-suite-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3863,7 +3855,8 @@
         "render-villa-full-scheme-08.webp",
         "render-villa-full-scheme-09.webp",
         "render-villa-full-scheme-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3896,7 +3889,8 @@
         "render-apartment-open-reception-08.webp",
         "render-apartment-open-reception-09.webp",
         "render-apartment-open-reception-10.webp"
-      ]
+      ],
+      "region": "EG"
     },
     {
       "name": [
@@ -3929,7 +3923,8 @@
         "render-villa-neutral-palette-08.webp",
         "render-villa-neutral-palette-09.webp",
         "render-villa-neutral-palette-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3962,7 +3957,8 @@
         "render-villa-guest-reception-08.webp",
         "render-villa-guest-reception-09.webp",
         "render-villa-guest-reception-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -3995,7 +3991,8 @@
         "render-villa-living-dining-08.webp",
         "render-villa-living-dining-09.webp",
         "render-villa-living-dining-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
@@ -4028,12 +4025,13 @@
         "render-villa-master-bedroom-08.webp",
         "render-villa-master-bedroom-09.webp",
         "render-villa-master-bedroom-10.webp"
-      ]
+      ],
+      "region": "SA"
     },
     {
       "name": [
         "فيلا - تصميم داخلي مينيمال | تصميم داخلي",
-        "Villa Interior - Minimal Massing | Interior Design"
+        "Villa Interior - Minimal Detailing | Interior Design"
       ],
       "category": "residential",
       "scope": [
@@ -4041,19 +4039,20 @@
         "Interior Design"
       ],
       "summary": [
-        "دراسة واجهة تركز على الكتل والنسب والمواد وعلاقة المبنى بالشارع.",
-        "A facade study focused on massing, proportion, material and the building's relationship to the street."
+        "تصميم داخلي هادئ يقوم على النسب والخامات الطبيعية وربط الفراغات ببعضها.",
+        "A calm interior scheme built on proportion, natural materials and connected spaces."
       ],
       "alt": [
         "فيلا - تصميم داخلي مينيمال",
-        "Villa interior - minimal massing"
+        "Villa interior - minimal detailing"
       ],
       "featured": false,
       "date": "2026-04",
       "photo": "render-facade-minimal-02.webp",
       "photos": [
         "render-facade-minimal-01.webp"
-      ]
+      ],
+      "region": "EG"
     }
   ],
   "featured": [
@@ -4259,7 +4258,7 @@
         "Interior fit-out"
       ],
       "summary": [
-        "شقة عائلية في كمبوند جنة بتشطيب هادئ وخامات دافئة؛ رُوعي فيها التخزين والإضاءة اليومية ومساحات الاستقبال.",
+        "شقة عائلية في كمبوند جنة بتشطيب هادئ وخامات دافئة؛ رُوعي فيها التخزين والإضاءة الطبيعية ومساحات الاستقبال.",
         "A family apartment in Janna with calm finishes and warm materials, shaped around storage, everyday light and generous reception spaces."
       ],
       "areaSqm": 185,

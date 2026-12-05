@@ -3,8 +3,11 @@ import {
   FiArrowLeft, FiArrowRight, FiCheck, FiChevronRight, FiInfo, FiMapPin,
   FiMinus, FiPlus, FiPrinter, FiRefreshCw, FiSend, FiShield, FiTrash2
 } from 'react-icons/fi';
-import {FaWhatsapp} from 'react-icons/fa';
+import {
+  FaWhatsapp, FaInstagram, FaLinkedinIn, FaBehance, FaFacebookF, FaTiktok, FaSnapchatGhost
+} from 'react-icons/fa';
 import company from './company.json';
+import {Brand} from './Frame';
 import heroPhoto from './assets/janna-cairo-wide.jpg';
 import './calculator.css';
 
@@ -104,11 +107,11 @@ const CONDITIONS = [
 const FLOORS = [
   {id: 'ground', mult: 1.05, name: ['دور أرضي / بحديقة', 'Ground floor / garden'], hint: ['عزل رطوبة وحماية إضافية', 'Extra damp-proofing']},
   {id: 'typical', mult: 1, name: ['أدوار متكررة', 'Typical floor'], hint: ['تشوين قياسي', 'Standard access']},
-  {id: 'roof', mult: 1.07, name: ['دور عليا / روف', 'Upper floor / roof'], hint: ['عزل حراري ومائي', 'Thermal and water insulation']}
+  {id: 'roof', mult: 1.07, name: ['دور علوي / سطح المبنى', 'Upper floor / roof'], hint: ['عزل حراري ومائي', 'Thermal and water insulation']}
 ];
 
 const TIERS = [
-  {id: 'standard', rate: 3800, name: ['اقتصادي عملي', 'Practical standard'], tag: ['Standard', 'Standard'], desc: ['خامات مصرية معتمدة، سيراميك فرز أول، دهانات عملية، وتنفيذ هندسي منضبط.', 'Certified local materials, first-grade porcelain, practical paint and disciplined execution.']},
+  {id: 'standard', rate: 3800, name: ['اقتصادي عملي', 'Practical standard'], tag: ['Standard', 'Standard'], desc: ['خامات مصرية معتمدة، سيراميك فرز أول، دهانات عملية، وتنفيذ هندسي منضبط.', 'Certified local materials, first-grade ceramic, practical paint and disciplined execution.']},
   {id: 'balanced', rate: 5500, name: ['لوكس متوازن', 'Balanced luxe'], tag: ['الأكثر طلباً', 'Most popular'], desc: ['بورسلين فرز أول، دهانات جوتن، جبس بورد بإضاءات مخفية، وتأسيس كهرباء وسباكة متكامل.', 'First-grade porcelain, Jotun paint, concealed-lit gypsum ceilings and complete MEP first fix.']},
   {id: 'super', rate: 8200, name: ['سوبر لوكس', 'Super luxe'], tag: ['High-end', 'High-end'], desc: ['بورسلين مستورد، تجاليد بديل رخام وخشب، ألوميتال قطاعات حديثة، وتفاصيل معمارية دقيقة.', 'Imported porcelain, marble and wood-effect cladding, modern aluminium and precise architectural details.']},
   {id: 'vip', rate: 12500, name: ['VIP فاخر', 'VIP luxury'], tag: ['Luxury', 'Luxury'], desc: ['أرضيات رخام طبيعي، تأسيس Smart Home، تكييفات، إضاءات ماجنتيك وتشطيب فندقي.', 'Natural marble, smart-home infrastructure, air conditioning, magnetic lighting and hotel-grade finishes.']}
@@ -116,9 +119,18 @@ const TIERS = [
 
 const BIM_LEVELS = [
   {value: 0, name: ['تنفيذ وإشراف فقط', 'Execution & supervision only'], hint: ['بدون تصميم أو نموذج جديد', 'No new design or model'], tag: ['—', '—']},
-  {value: 22000, name: ['تصميم 3D + Shop Drawings', '3D design + shop drawings'], hint: ['تصميم ثلاثي الأبعاد ولوحات تنفيذ', '3D design and buildable drawings'], tag: ['LOD 300', 'LOD 300']},
+  {value: 22000, name: ['تصميم 3D + Shop Drawings', '3D design + shop drawings'], hint: ['تصميم ثلاثي الأبعاد ورسومات تنفيذ', '3D design and buildable drawings'], tag: ['LOD 300', 'LOD 300']},
   {value: 45000, name: ['BIM متكامل + Clash Detection', 'Coordinated BIM + clash detection'], hint: ['نموذج واحد يكشف تعارضات MEP', 'One model that catches MEP clashes'], tag: ['LOD 350', 'LOD 350']},
   {value: 75000, name: ['BIM تفصيلي + BOQ + 4D', 'Detailed BIM + BOQ + 4D'], hint: ['تفاصيل وكميات وجدول زمني', 'Details, quantities and schedule'], tag: ['LOD 400', 'LOD 400']}
+];
+
+const SOCIAL_FOLLOW = [
+  ['instagram', 'Instagram', FaInstagram],
+  ['linkedin', 'LinkedIn', FaLinkedinIn],
+  ['behance', 'Behance', FaBehance],
+  ['facebook', 'Facebook', FaFacebookF],
+  ['tiktok', 'TikTok', FaTiktok],
+  ['snapchat', 'Snapchat', FaSnapchatGhost]
 ];
 
 const FLOOR_FINISHES = [
@@ -158,9 +170,9 @@ const CEILING_FINISHES = [
 
 const KITCHEN_MATERIALS = [
   {value: 0, name: ['بدون تفصيل مطبخ', 'No kitchen units'], detail: ['بدون وحدات مطبخ في المقايسة.', 'No kitchen units in the estimate.']},
-  {value: 5800, name: ['كلادينج ألومنيوم', 'Aluminium cladding'], detail: ['هيكل مقاوم للرطوبة 18 مم، أبواب كلادينج ألومنيوم، تشطيب عملي، أدراج علاوية وسفلية وبارزة.', 'Moisture-resistant 18 mm carcass, aluminium cladding doors, practical finish; base, wall and pull-out units.']},
+  {value: 5800, name: ['كلادينج ألومنيوم', 'Aluminium cladding'], detail: ['هيكل مقاوم للرطوبة 18 مم، أبواب كلادينج ألومنيوم، تشطيب عملي، أدراج علوية وسفلية وبارزة.', 'Moisture-resistant 18 mm carcass, aluminium cladding doors, practical finish; base, wall and pull-out units.']},
   {value: 8000, name: ['HPL عالي الضغط', 'High-pressure HPL'], detail: ['ألواح HPL مقاومة للحرارة والخدش والرطوبة، حواف PVC محكمة، سماكة 16–18 مم، هيكل بالوني أو إيطالي.', 'Heat-, scratch- and moisture-resistant HPL, sealed PVC edges, 16–18 mm, honeycomb or European carcass.']},
-  {value: 9800, name: ['بولي لاك + سوفت كلوز', 'PolyLac + soft close'], detail: ['دهان بولي لاك لامع/مطفي، مفصلات سوفت كلوز، أدراج هيدروليك، هيكل 18 مم، حواف مطابقة.', 'PolyLac gloss/matt finish, soft-close hinges, hydraulic drawers, 18 mm carcass, matched edges.']},
+  {value: 9800, name: ['بولي لاك + سوفت كلوز', 'PolyLac + soft close'], detail: ['دهان بولي لاك لامع/مطفي، مفصلات سوفت كلوز، أدراج هيدروليك، هيكل 18 مم، حواف مطابقة.', 'PolyLac gloss/matt finish, soft-close hinges, hydraulic drawer runners, 18 mm carcass, matched edges.']},
   {value: 11800, name: ['أكريليك + إكسسوارات أوروبي', 'Acrylic + European hardware'], detail: ['واجهات أكريليك لامعة/مطفية، مفصلات سوفت كلوز، مجاري سحب إيطالية، مقابض وزوايا مخصصة.', 'Gloss/matt acrylic fronts, soft-close hinges, Italian runners, custom handles and corner pulls.']},
   {value: 14200, name: ['UV Lak / نانو مات', 'UV Lak / nano matte'], detail: ['تشطيب UV Lak أو نانو مات مقاوم للبصمات، مفصلات Blum/Hettich، هيكل MDF/بلوك بورد مغلف، ملحقات أوروبية.', 'UV Lak / nano-matte fingerprint-resistant finish, Blum/Hettich hinges, veneered MDF/blockboard carcass, European accessories.']}
 ];
@@ -168,7 +180,7 @@ const KITCHEN_MATERIALS = [
 const KITCHEN_HINGES = [
   {value: 0, name: ['مفصلات قياسية', 'Standard hinges'], detail: ['مفصلة 110° قياسية، سلك بلاستيك، تثبيت مخفي، بدون تخميد.', 'Standard 110° hinge, plastic sleeve, concealed screw fixing, no damping.']},
   {value: 900, name: ['سوفت كلوز Hettich / Blum', 'Hettich / Blum soft close'], detail: ['مفصلة سوفت كلوز معدنية بحساسية تخميد، مناسبة لأبواب المطبخ، فتح 95–110°، تثبيت مخفي.', 'Metal soft-close hinge with damping sensitivity, kitchen-grade, 95–110° opening, concealed fixing.']},
-  {value: 1600, name: ['سوفت كلوز + مجاري سحب كامل', 'Soft close + full pull-out runners'], detail: ['مفصلات سوفت كلوز + مجاري سحب كاملة قابلة للتنظيف، أدراج هيدروليك وزوايا/بلا زوايا، ملحقات أوروبية.', 'Soft-close hinges + full-extension removable runners, hydraulic drawers and corner pull-outs, European accessories.']}
+  {value: 1600, name: ['سوفت كلوز + مجاري سحب كامل', 'Soft close + full pull-out runners'], detail: ['مفصلات سوفت كلوز + مجاري سحب كاملة قابلة للتنظيف، أدراج هيدروليك وزوايا/بلا زوايا، ملحقات أوروبية.', 'Soft-close hinges + full-extension removable runners, hydraulic drawer runners and corner pull-outs, European accessories.']}
 ];
 
 const KITCHEN_CEILINGS = [
@@ -179,29 +191,12 @@ const KITCHEN_CEILINGS = [
 
 const COUNTER_MATERIALS = [
   {value: 'none', rate: 0, name: ['بدون كونترتوب إضافي', 'No extra countertop'], detail: ['بدون سطح عمل إضافي في المقايسة.', 'No extra worktop in the estimate.']},
-  {value: 'granite-eg', rate: 4300, name: ['جرانيت مصري فاخر', 'Premium Egyptian granite'], detail: ['جرانيت طبيعي مصقول، سماكة 2–3 سم، حواف مشطوفة/مقوسة، مقاوم للحرارة والخدش والبكتيريا؛ رقم روفنج ~60–90، يحتاج عزل/صيانة بمسحوق جرانيت.', 'Polished natural granite, 2–3 cm, polished/chamfered edge, heat-, scratch- and bacteria-resistant; Ra rating ~60–90; needs sealing.']},
-  {value: 'marble-eg', rate: 5200, name: ['رخام طبيعي مصري', 'Egyptian natural marble'], detail: ['رخام طبيعي مصري مثل القاش، سماكة 2 سم، تشطيب مصقول/هوند كاشيفو، حواف مشطوفة، رقم روفنج ~30–60، يحتاج عزل ضد البقع.', 'Egyptian natural marble (e.g. Calacatta-style), 2 cm, polished/honed, chamfered edge, Ra ~30–60, needs stain sealing.']},
+  {value: 'granite-eg', rate: 4300, name: ['جرانيت مصري فاخر', 'Premium Egyptian granite'], detail: ['جرانيت طبيعي مصقول، سماكة 2–3 سم، حواف مشطوفة/مقوسة، مقاوم للحرارة والخدش والبكتيريا؛ خشونة السطح Ra ~60–90، ويحتاج إلى عزل وصيانة بمسحوق الجرانيت.', 'Polished natural granite, 2–3 cm, chamfered or bullnose edges, heat-, scratch- and bacteria-resistant; surface roughness Ra ~60–90; needs sealing and granite-powder maintenance.']},
+  {value: 'marble-eg', rate: 5200, name: ['رخام طبيعي مصري', 'Egyptian natural marble'], detail: ['رخام طبيعي مصري مثل القاش، سماكة 2 سم، تشطيب مصقول/هوند كاشيفو، حواف مشطوفة، خشونة السطح Ra ~30–60، ويحتاج إلى عزل ضد البقع.', 'Egyptian natural marble (e.g. Calacatta-style), 2 cm, polished/honed, chamfered edge, surface roughness Ra ~30–60, needs stain sealing.']},
   {value: 'galaxy', rate: 7200, name: ['جرانيت جلاكسي', 'Galaxy granite'], detail: ['جرانيت طبيعي جلاكسي، حبيبات داكنة في قاعدة فاتحة، سماكة 2–3 سم، مصقول، مقاوم للحرارة والخدش، يحتاج عزل.', 'Natural Galaxy granite, dark veins in light base, 2–3 cm, polished, heat- & scratch-resistant, needs sealing.']},
   {value: 'corian', rate: 9200, name: ['كوريان صناعي (Solid Surface)', 'Corian solid surface'], detail: ['سطح متصل صناعي (أكريليك + ملء) بدون فواصل، سماكة ~12 مم، قابل للتجليخ والإصلاح، مقاوم للبكتيريا.', 'Seamless solid-surface (acrylic + filler), no seams, ~12 mm, sandable & repairable, bacteria-resistant.']},
-  {value: 'quartz', rate: 11500, name: ['كوارتز هندسي', 'Engineered quartz'], detail: ['كوارتز معدني ~93% + راتنج، سماكة 2–3 سم، مقاوم للخدش والبقع والحرارة، تشطيب موحد، رقم روفنج ~150+.', 'Engineered quartz ~93% mineral + resin, 2–3 cm, scratch-, stain- and heat-resistant, uniform, Ra ~150+.']},
+  {value: 'quartz', rate: 11500, name: ['كوارتز هندسي', 'Engineered quartz'], detail: ['كوارتز معدني ~93% + راتنج، سماكة 2–3 سم، مقاوم للخدش والبقع والحرارة، تشطيب موحد، خشونة السطح Ra ~150+.', 'Engineered quartz ~93% mineral + resin, 2–3 cm, scratch-, stain- and heat-resistant, uniform, surface roughness Ra ~150+.']},
   {value: 'marble-imported', rate: 9800, name: ['رخام مستورد', 'Imported marble'], detail: ['رخام طبيعي مستورد (مثلاً كارارا/كريما مرمريت/نيرو)، سماكة 2 سم، مصقول/هوند كاشيفو، حواف مشطوفة، يحتاج عزل.', 'Imported natural marble (e.g. Carrara/Thassos/Crema Marfil), 2 cm, polished/honed, chamfered edge, needs sealing.']}
-];
-
-const ELECTRICAL = [
-  {value: 'standard', rate: 0, name: ['كهرباء أساسية — بدون سمارت', 'Standard electrical — no smart'], detail: ['لوحات ونقاط إنارة ومآخذ وتأسيس تكييف، بدون تحكم ذكي.', 'Boards, lighting points, sockets and AC first fix, no smart control.']},
-  {value: 'smart-ready', rate: 220, name: ['تأسيس سمارت جاهز', 'Smart-ready first fix'], detail: ['نقاط وشبكة وكابلات جاهزة لإضافة السمارت لاحقًا.', 'Points, network and cabling ready for smart devices later.']},
-  {value: 'smart-full', rate: 480, name: ['سمارت متكامل', 'Full smart home'], detail: ['تحكم في الإضاءة والتكييف والستائر من التطبيق.', 'App control for lighting, AC and curtains.']}
-];
-
-const PLUMBING_ROUTES = [
-  {value: 'buried', rate: 0, name: ['تأسيس وتمديد مدفون بالكامل', 'Fully buried first fix'], detail: ['مواسير مدفونة في الحوائط والأرضيات مع اختبار ضغط.', 'Pipes buried in walls and floors with pressure testing.']},
-  {value: 'partial', rate: 60, name: ['مدفون جزئيًا + ظاهر في الخدمات', 'Part buried + exposed services'], detail: ['مدفون في الحوائط وظاهر في مناطق الخدمة.', 'Buried in walls, exposed in service areas.']},
-  {value: 'surface', rate: 30, name: ['تمديد ظاهر (Surface)', 'Surface-mounted pipework'], detail: ['مواسير ظاهرة بمشابك، أسهل للصيانة وأقل تكسيرًا.', 'Exposed clipped pipes, easier maintenance, less demolition.']}
-];
-
-const PLUMBING_BASE = [
-  {value: 'floor', rate: 0, name: ['قاعدة أرضية تقليدية', 'Traditional floor-mounted base'], detail: ['قاعدة أرضية مع تثبيت تقليدي.', 'Floor base with conventional fixing.']},
-  {value: 'suspended', rate: 2500, name: ['قاعدة معلقة (Suspended)', 'Suspended base'], detail: ['قاعدة معلقة تسهّل التنظيف وتخفي التمديدات.', 'Wall-hung base for easier cleaning and concealed pipework.']}
 ];
 
 const WINDOWS = [
@@ -221,7 +216,7 @@ const SHUTTERS = [
 const DOORS = [
   {value: 0, name: ['أبواب قياسية ضمن الباقة', 'Standard doors included']},
   {value: 26000, name: ['WPC / PVC مقاوم للرطوبة', 'Moisture-resistant WPC / PVC']},
-  {value: 44000, name: ['قشرة أرو / دوكو فرن', 'Oak veneer / oven-baked lacquer']}
+  {value: 44000, name: ['قشرة بلوط / دوكو فرن', 'Oak veneer / oven-baked lacquer']}
 ];
 
 const FURNITURE = [
@@ -233,7 +228,7 @@ const FURNITURE = [
 
 const CURTAINS = [
   {value: 0, name: ['بدون ستائر', 'No curtains'], detail: ['بدون ستائر في المقايسة.', 'No curtains in the estimate.']},
-  {value: 20000, name: ['شيفون + بلاك أوت', 'Sheer + blackout'], detail: ['قماش شيفون وبلاك أوت، مجرى عادي، تركيب وتكريب.', 'Sheer and blackout fabric, standard track, hanging and dressing.']},
+  {value: 20000, name: ['شيفون + بلاك أوت', 'Sheer + blackout'], detail: ['قماش شيفون وبلاك أوت، مجرى عادي، تركيب وتنسيق.', 'Sheer and blackout fabric, standard track, hanging and dressing.']},
   {value: 32000, name: ['ستائر ويفي بمجاري مخفية', 'Wave curtains with concealed tracks'], detail: ['قماش ويفي كثيف، مجاري مخفية داخل الجبس.', 'Dense wave fabric with tracks concealed in the gypsum.']},
   {value: 45000, name: ['رومان + ويفي + شيدر', 'Roman + wave + sheers'], detail: ['ستائر رومان للغرف + ويفي للريسبشن + شيدر خفيف.', 'Roman blinds for rooms, wave drapes for reception, light sheers.']},
   {value: 58000, name: ['ستائر كهربائية سمارت', 'Smart motorised curtains'], detail: ['موتور + ريموت + تكامل مع السمارت، مجاري مخفية.', 'Motor, remote and smart integration with concealed tracks.']}
@@ -288,7 +283,7 @@ const STEPS = [
   {id: 1, name: ['الموقع والوحدة', 'Location & unit']},
   {id: 2, name: ['الباقة و BIM', 'Package & BIM']},
   {id: 3, name: ['تفاصيل الفراغات', 'Spaces']},
-  {id: 4, name: ['المطبخ والرخام', 'Kitchen & marble']},
+  {id: 4, name: ['المطبخ والأحجار', 'Kitchen & stone']},
   {id: 5, name: ['الأبواب والفرش', 'Doors & FF&E']},
   {id: 6, name: ['احسب التكلفة', 'Get estimate']}
 ];
@@ -315,19 +310,6 @@ function OptionSelect({label, value, onChange, options, ar, hint}) {
         ))}
       </select>
       {hint && <small>{hint}</small>}
-    </label>
-  );
-}
-
-function RangeField({label, value, min, max, step = 1, unit, onChange}) {
-  return (
-    <label className="calc-field">
-      <span>{label}</span>
-      <div className="calc-range">
-        <input type="range" min={min} max={max} step={step} value={value} onChange={(event) => onChange(Number(event.target.value))} />
-        <input type="number" min={min} max={max} step={step} value={value} onChange={(event) => onChange(Number(event.target.value))} />
-        <b>{unit}</b>
-      </div>
     </label>
   );
 }
@@ -370,13 +352,10 @@ export function CalculatorPage({ar}) {
   const [spaces, setSpaces] = useState(() => clonePreset('apartment'));
   const [kitchenMaterial, setKitchenMaterial] = useState(9800);
   const [kitchenHinges, setKitchenHinges] = useState(900);
-  const [kitchenMeters, setKitchenMeters] = useState(5);
+  const [kitchenMeters, setKitchenMeters] = useState('');
   const [kitchenCeiling, setKitchenCeiling] = useState(0);
   const [counterMaterial, setCounterMaterial] = useState('galaxy');
   const [builtIn, setBuiltIn] = useState(false);
-  const [electrical, setElectrical] = useState('standard');
-  const [plumbingRoute, setPlumbingRoute] = useState('buried');
-  const [plumbingBase, setPlumbingBase] = useState('suspended');
   const [windowSystem, setWindowSystem] = useState(62000);
   const [shutterSystem, setShutterSystem] = useState(0);
   const [interiorDoors, setInteriorDoors] = useState(0);
@@ -443,76 +422,65 @@ export function CalculatorPage({ar}) {
   }
 
   const activeCounter = COUNTER_MATERIALS.find((item) => item.value === counterMaterial) || COUNTER_MATERIALS[0];
-  const activeElectrical = ELECTRICAL.find((item) => item.value === electrical) || ELECTRICAL[0];
-  const activePlumbing = PLUMBING_ROUTES.find((item) => item.value === plumbingRoute) || PLUMBING_ROUTES[0];
-  const activeBase = PLUMBING_BASE.find((item) => item.value === plumbingBase) || PLUMBING_BASE[0];
   const activeKitchenCeiling = KITCHEN_CEILINGS.find((item) => item.value === kitchenCeiling) || KITCHEN_CEILINGS[0];
 
   const totals = useMemo(() => {
     const marbleArea = spaces.filter((space) => space.floor === 'marble').reduce((sum, space) => sum + (Number(space.area) || 0), 0);
     const finishing = area * tier.rate * condition.mult * floor.mult;
     const bim = bimValue;
+    const meters = Math.max(0, Number(kitchenMeters) || 0);
     const kitchenSpace = spaces.find((space) => /مطبخ|kitchen/i.test(space.name.join(' ')));
-    const kitchenArea = Number(kitchenSpace?.area) || Math.max(10, kitchenMeters * 1.8);
-    const baths = Math.max(1, spaces.filter((space) => /حمام|bath/i.test(space.name.join(' '))).length);
+    const kitchenArea = Number(kitchenSpace?.area) || Math.max(10, meters * 1.8);
     const counterLengthCost = activeCounter.rate * 0.7;
-    const kitchenCeilingCost = activeKitchenCeiling.rate * kitchenArea;
-    const kitchen = (kitchenMaterial + kitchenHinges + counterLengthCost) * kitchenMeters + (builtIn ? 28000 : 0) + kitchenCeilingCost;
-    const electricalCost = area * activeElectrical.rate;
-    const plumbingCost = area * activePlumbing.rate + baths * activeBase.rate;
+    const kitchenCeilingCost = meters > 0 ? activeKitchenCeiling.rate * kitchenArea : 0;
+    const kitchen = (kitchenMaterial + kitchenHinges + counterLengthCost) * meters + (builtIn ? 28000 : 0) + kitchenCeilingCost;
     const openings = windowSystem + shutterSystem + interiorDoors;
     const ffe = area * furniturePackage + curtainsPackage + (decorPackage ? 22000 : 0);
-    const grand = finishing + bim + kitchen + electricalCost + plumbingCost + openings + ffe;
+    const grand = finishing + bim + kitchen + openings + ffe;
     return {
       marbleArea,
       finishing,
       bim,
       kitchen,
       kitchenArea,
+      kitchenMeters: meters,
       kitchenCeilingCost,
       counterLengthCost,
-      electrical: electricalCost,
-      plumbing: plumbingCost,
       openings,
       ffe,
       grand,
       min: Math.round((grand * 0.92) / 1000) * 1000,
       max: Math.round((grand * 1.08) / 1000) * 1000
     };
-  }, [area, tier, condition, floor, spaces, bimValue, kitchenMaterial, kitchenHinges, counterMaterial, kitchenMeters, kitchenCeiling, builtIn, electrical, plumbingRoute, plumbingBase, windowSystem, shutterSystem, interiorDoors, furniturePackage, curtainsPackage, decorPackage, activeCounter.rate, activeElectrical.rate, activePlumbing.rate, activeBase.rate, activeKitchenCeiling.rate]);
+  }, [area, tier, condition, floor, spaces, bimValue, kitchenMaterial, kitchenHinges, counterMaterial, kitchenMeters, kitchenCeiling, builtIn, windowSystem, shutterSystem, interiorDoors, furniturePackage, curtainsPackage, decorPackage, activeCounter.rate, activeKitchenCeiling.rate]);
 
   // Hide every price until the user presses "احسب التكلفة"; any change re-hides it.
   useEffect(() => { setCalculated(false); setReport(null); }, [
     area, tierId, conditionId, floorId, spaces, bimValue, kitchenMaterial, kitchenHinges, kitchenMeters, kitchenCeiling,
-    counterMaterial, builtIn, electrical, plumbingRoute, plumbingBase, windowSystem, shutterSystem, interiorDoors,
+    counterMaterial, builtIn, windowSystem, shutterSystem, interiorDoors,
     furniturePackage, curtainsPackage, decorPackage
   ]);
 
-  const spacesTotal = spaces.reduce((sum, space) => sum + (Number(space.area) || 0), 0);
-
-  function buildText() {
-    const place = `${gov.cities[cityIndex]?.[i] || ''} — ${gov.name[i]}`;
+  function buildText() {    const place = `${gov.cities[cityIndex]?.[i] || ''} — ${gov.name[i]}`;
     const lines = [
       ar ? 'طلب حاسبة تشطيب — JEDAR' : 'JEDAR finishing estimate request',
       `${ar ? 'الاسم' : 'Name'}: ${name}`,
       `${ar ? 'الهاتف' : 'Phone'}: ${phone}`,
       `${ar ? 'الموقع' : 'Location'}: ${place}`,
       `${ar ? 'الوحدة' : 'Unit'}: ${unit.name[i]} — ${area} ${ar ? 'م²' : 'm²'}`,
-      `${ar ? 'حالة التسليم' : 'Condition'}: ${condition.name[i]}`,
+      `${ar ? 'حالة التسليم' : 'Handover condition'}: ${condition.name[i]}`,
       `${ar ? 'الدور' : 'Floor'}: ${floor.name[i]}`,
       `${ar ? 'الباقة' : 'Package'}: ${tier.name[i]}`,
       `${ar ? 'BIM / LOD' : 'BIM / LOD'}: ${BIM_LEVELS.find((item) => item.value === bimValue)?.name[i] || '—'}`,
-      `${ar ? 'المطبخ' : 'Kitchen'}: ${KITCHEN_MATERIALS.find((item) => item.value === kitchenMaterial)?.name[i] || '—'} · ${KITCHEN_HINGES.find((item) => item.value === kitchenHinges)?.name[i] || '—'} — ${kitchenMeters} ${ar ? 'م.ط' : 'lm'}`,
+      `${ar ? 'المطبخ' : 'Kitchen'}: ${KITCHEN_MATERIALS.find((item) => item.value === kitchenMaterial)?.name[i] || '—'} · ${KITCHEN_HINGES.find((item) => item.value === kitchenHinges)?.name[i] || '—'}${totals.kitchenMeters > 0 ? ` — ${totals.kitchenMeters} ${ar ? 'م.ط' : 'lm'}` : ''}`,
       `${ar ? 'سقف المطبخ' : 'Kitchen ceiling'}: ${activeKitchenCeiling.name[i]}`,
-      `${ar ? 'الكونترتوب' : 'Countertop'}: ${activeCounter.name[i]} — ≈ ${money(activeCounter.rate, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'} (${money(kitchenMeters * 0.7, ar)} ${ar ? 'م² تقريبًا' : 'approx. m²'})${builtIn ? (ar ? ' + تجهيز أجهزة Built-in' : ' + built-in appliances') : ''}`,
-      `${ar ? 'الكهرباء' : 'Electrical'}: ${activeElectrical.name[i]}`,
-      `${ar ? 'السباكة' : 'Plumbing'}: ${activePlumbing.name[i]} · ${activeBase.name[i]}`,
+      `${ar ? 'الكونترتوب' : 'Countertop'}: ${activeCounter.name[i]}${totals.kitchenMeters > 0 ? ` — ≈ ${money(activeCounter.rate, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'} (${money(totals.kitchenMeters * 0.7, ar)} ${ar ? 'م² تقريبًا' : 'approx. m²'})` : ''}${builtIn ? (ar ? ' + تجهيز أجهزة Built-in' : ' + built-in appliances') : ''}`,
       `${ar ? 'الشبابيك' : 'Windows'}: ${WINDOWS.find((item) => item.value === windowSystem)?.name[i] || '—'}`,
       `${ar ? 'الشاتر' : 'Shutters'}: ${SHUTTERS.find((item) => item.value === shutterSystem)?.name[i] || '—'}`,
       `${ar ? 'الأبواب' : 'Doors'}: ${DOORS.find((item) => item.value === interiorDoors)?.name[i] || '—'}`,
       `${ar ? 'الفرش' : 'Furniture'}: ${FURNITURE.find((item) => item.value === furniturePackage)?.name[i] || '—'}`,
       `${ar ? 'الستائر' : 'Curtains'}: ${CURTAINS.find((item) => item.value === curtainsPackage)?.name[i] || '—'}${decorPackage ? (ar ? ' + ديكور وإكسسوارات' : ' + decor accessories') : ''}`,
-      `${ar ? 'الفراغات' : 'Spaces'}: ${spaces.map((space) => `${space.name[i]} (${space.area}${ar ? 'م²' : 'm²'}: ${FLOOR_FINISHES.find((item) => item.id === space.floor)?.name[i]}, ${ALL_WALL_FINISHES.find((item) => item.id === space.wall)?.name[i]}, ${CEILING_FINISHES.find((item) => item.id === space.ceiling)?.name[i]})`).join(' | ')}`,
+      `${ar ? 'الفراغات' : 'Spaces'}: ${spaces.map((space) => `${space.name[i]} (${FLOOR_FINISHES.find((item) => item.id === space.floor)?.name[i]}, ${ALL_WALL_FINISHES.find((item) => item.id === space.wall)?.name[i]}, ${CEILING_FINISHES.find((item) => item.id === space.ceiling)?.name[i]})`).join(' | ')}`,
       `${ar ? 'التقدير' : 'Estimate'}: ${money(totals.min, ar)} – ${money(totals.max, ar)} ${ar ? 'ج.م' : 'EGP'}`
     ];
     return lines.join('\n');
@@ -599,6 +567,15 @@ export function CalculatorPage({ar}) {
 
   const progress = Math.round((step / 6) * 100);
   const activeBim = BIM_LEVELS.find((item) => item.value === bimValue) || BIM_LEVELS[0];
+  const visitMessage = [
+    ar ? 'أرغب في حجز زيارة موقع مجانية — JEDAR' : 'I would like to book a free site visit — JEDAR',
+    `${ar ? 'الاسم' : 'Name'}: ${name.trim() || '—'}`,
+    `${ar ? 'الموقع' : 'Location'}: ${gov.cities[cityIndex]?.[i] || ''} — ${gov.name[i]}`,
+    `${ar ? 'الوحدة' : 'Unit'}: ${unit.name[i]} — ${area} ${ar ? 'م²' : 'm²'}`,
+    `${ar ? 'الباقة' : 'Package'}: ${tier.name[i]}`,
+    report ? `${ar ? 'التقدير' : 'Estimate'}: ${money(report.min, ar)} – ${money(report.max, ar)} ${ar ? 'ج.م' : 'EGP'}` : ''
+  ].filter(Boolean).join('\n');
+  const visitUrl = `https://wa.me/${company.offices[0].waNumber}?text=${encodeURIComponent(visitMessage)}`;
 
   return (
     <>
@@ -612,7 +589,7 @@ export function CalculatorPage({ar}) {
             <ul className="calc-hero-points">
               <li><FiCheck aria-hidden="true" />{ar ? 'تقدير فوري بعد إدخال الاسم والهاتف' : 'Instant estimate after your name and phone'}</li>
               <li><FiCheck aria-hidden="true" />{ar ? 'مقايسة قابلة للطباعة أو الإرسال' : 'Printable and shareable breakdown'}</li>
-              <li><FiCheck aria-hidden="true" />{ar ? 'فريق جدار يراجع التفاصيل معك' : 'A Jedar engineer reviews it with you'}</li>
+              <li><FiCheck aria-hidden="true" />{ar ? 'فريق جدار يراجع التفاصيل معك' : 'The Jedar team reviews the details with you'}</li>
             </ul>
           </div>
           <div className="calc-hero-badge" aria-hidden="true">
@@ -723,6 +700,22 @@ export function CalculatorPage({ar}) {
                   </button>
                 ))}
               </div>
+              <div className="calc-explainer" aria-label={ar ? 'شرح BIM و LOD' : 'BIM and LOD explained'}>
+                <div className="calc-explainer-item">
+                  <span className="calc-explainer-tag">BIM</span>
+                  <div>
+                    <b>{ar ? 'إيه هو البيم؟' : 'What is BIM?'}</b>
+                    <p>{ar ? 'نموذج رقمي ثلاثي الأبعاد للمبنى، كل عنصر فيه — جدار أو عمود أو ماسورة أو دكت — مربوط بأبعاده ومواصفاته وكميته. المعماري والإنشائي والـ MEP بيتنسقوا على نفس النموذج قبل ما ننزل الموقع، فالتعارضات بتتكشف على الشاشة بدل ما تتكشف في التنفيذ.' : 'A 3D digital model of the building where every wall, column, pipe and duct carries its size, specification and quantity. Architecture, structure and MEP are coordinated in one model before site work, so clashes are caught on screen instead of during construction.'}</p>
+                  </div>
+                </div>
+                <div className="calc-explainer-item">
+                  <span className="calc-explainer-tag">LOD 300</span>
+                  <div>
+                    <b>{ar ? 'و LOD 300 معناه إيه؟' : 'What does LOD 300 mean?'}</b>
+                    <p>{ar ? 'مستوى تفصيل بيحدد أبعاد وموقع وكمية كل عنصر بدقة كافية لاستخراج الرسومات التنفيذية والمقايسة. LOD 350 بيضيف تفاصيل التثبيت والتنسيق بين التخصصات، وLOD 400 بيوصل لتفاصيل التصنيع والجدول الزمني.' : 'A level of detail where every element has its exact size, location and quantity — enough to produce shop drawings and a bill of quantities. LOD 350 adds fixing details and cross-discipline coordination, while LOD 400 adds fabrication detail and scheduling.'}</p>
+                  </div>
+                </div>
+              </div>
               <div className="calc-note"><FiShield aria-hidden="true" />{ar ? 'الأسعار تقديرية وفق السوق المصري، وتُعتمد بعد المعاينة وحصر الكميات.' : 'Prices are indicative for the Egyptian market and confirmed after a site visit and quantity take-off.'}</div>
             </div>
           )}
@@ -731,17 +724,16 @@ export function CalculatorPage({ar}) {
             <div className="calc-section">
               <header className="calc-head">
                 <span>{ar ? 'الخطوة 3 من 6' : 'Step 3 of 6'}</span>
-                <h2>{ar ? 'تخصيص الفراغات والتشطيبات' : 'Customize rooms and finishes'}</h2>
-                <p>{ar ? 'عدّل مساحات الفراغات واختر الأرضيات والحوائط والسقف لكل فراغ.' : 'Adjust each room area and choose its floor, walls and ceiling.'}</p>
+                <h2>{ar ? 'تشطيبات كل فراغ' : 'Finishes for every room'}</h2>
+                <p>{ar ? 'اختر الأرضيات والحوائط والسقف لكل فراغ. المساحات محسوبة من إجمالي مساحة الوحدة في الخطوة الأولى، فلا حاجة لإدخالها مرة أخرى.' : 'Choose the floor, walls and ceiling for each room. Areas come from the unit total in step one, so there is nothing to re-enter.'}</p>
               </header>
               <div className="calc-spaces-bar">
-                <div><span>{ar ? 'مجموع مساحات الفراغات' : 'Total room area'}</span><strong>{money(spacesTotal, ar)} {ar ? 'م²' : 'm²'}</strong><small>{ar ? `من أصل ${area} م² للوحدة` : `of ${area} m² unit area`}</small></div>
+                <div><span>{ar ? 'الفراغات المختارة' : 'Selected rooms'}</span><strong>{spaces.length}</strong><small>{ar ? 'عدّل الأسماء أو أضف فراغًا خاصًا' : 'Rename rooms or add a custom space'}</small></div>
                 <div className="calc-spaces-actions">
                   <button type="button" className="calc-btn ghost" onClick={addSpace}><FiPlus aria-hidden="true" />{ar ? 'إضافة فراغ' : 'Add room'}</button>
                   <button type="button" className="calc-btn ghost" onClick={resetSpaces}><FiRefreshCw aria-hidden="true" />{ar ? 'استعادة الافتراضي' : 'Reset'}</button>
                 </div>
               </div>
-              {spacesTotal > area * 1.15 && <div className="calc-warn"><FiInfo aria-hidden="true" />{ar ? 'مجموع الفراغات أكبر من مساحة الوحدة. راجع المساحات أو عدّل مساحة الوحدة في الخطوة الأولى.' : 'Room areas exceed the unit area. Review the rooms or adjust the unit area in step one.'}</div>}
               <div className="calc-spaces">
                 {spaces.map((space) => (
                   <article className="calc-space" key={space.id}>
@@ -750,7 +742,6 @@ export function CalculatorPage({ar}) {
                       <button type="button" className="calc-icon-btn" aria-label={ar ? 'حذف الفراغ' : 'Remove room'} onClick={() => removeSpace(space.id)} disabled={spaces.length <= 1}><FiTrash2 aria-hidden="true" /></button>
                     </div>
                     <div className="calc-space-grid">
-                      <label className="calc-field"><span>{ar ? 'المساحة (م²)' : 'Area (m²)'}</span><input type="number" min="1" max="2000" value={space.area} onChange={(event) => updateSpace(space.id, 'area', event.target.value)} /></label>
                       <label className="calc-field"><span>{ar ? 'الأرضيات' : 'Floor'}</span><select value={space.floor} onChange={(event) => updateSpace(space.id, 'floor', event.target.value)}>{FLOOR_FINISHES.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select></label>
                       <label className="calc-field"><span>{ar ? 'الحوائط' : 'Walls'}</span><select value={space.wall} onChange={(event) => updateSpace(space.id, 'wall', event.target.value)}>{(isWetSpace(space) ? WET_WALL_FINISHES : WALL_FINISHES).map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select><small>{ar ? (isWetSpace(space) ? 'مطبخ/حمام: بورسلين أو رخام أو سيراميك — بدون دهانات.' : 'دهانات فقط.') : (isWetSpace(space) ? 'Kitchen/bath: porcelain, marble or ceramic — no paint.' : 'Paint only.')}</small></label>
                       <label className="calc-field"><span>{ar ? 'السقف والإضاءة' : 'Ceiling & lighting'}</span><select value={space.ceiling} onChange={(event) => updateSpace(space.id, 'ceiling', event.target.value)}>{CEILING_FINISHES.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select><small>{CEILING_FINISHES.find((item) => item.id === space.ceiling)?.hint?.[i]}</small></label>
@@ -765,8 +756,8 @@ export function CalculatorPage({ar}) {
             <div className="calc-section">
               <header className="calc-head">
                 <span>{ar ? 'الخطوة 4 من 6' : 'Step 4 of 6'}</span>
-                <h2>{ar ? 'المطبخ والرخام والأنظمة' : 'Kitchen, stone and systems'}</h2>
-                <p>{ar ? 'اختر خامة وحدات المطبخ والمفصلات والكونترتوب، وأضف الكهرباء والسباكة بالتفصيل.' : 'Choose kitchen units, hinges and countertop, then detail the electrical and plumbing scope.'}</p>
+                <h2>{ar ? 'المطبخ والأحجار' : 'Kitchen & stone'}</h2>
+                <p>{ar ? 'حدد خامة وحدات المطبخ والمفصلات وعدد الأمتار الطولية، ثم اختر سطح العمل وسقف المطبخ.' : 'Choose the kitchen units, hinges and the linear metres, then pick the countertop and kitchen ceiling.'}</p>
               </header>
               <div className="calc-grid-2">
                 <div className="calc-subcard">
@@ -776,10 +767,22 @@ export function CalculatorPage({ar}) {
                     <select value={kitchenMaterial} onChange={(event) => {setKitchenMaterial(Number(event.target.value)); setReport(null);}}>{KITCHEN_MATERIALS.map((item) => <option key={item.value} value={item.value}>{item.name[i]}</option>)}</select>
                     <small>{KITCHEN_MATERIALS.find((item) => item.value === kitchenMaterial)?.detail[i]}</small>
                   </label>
-                  {calculated && <div className="calc-price-line"><b>≈ {money(kitchenMaterial, ar)}</b> {ar ? 'ج.م / م.ط تقريبي' : 'EGP / lm approx.'}</div>}
+                  {calculated && totals.kitchenMeters > 0 && <div className="calc-price-line"><b>≈ {money(kitchenMaterial, ar)}</b> {ar ? 'ج.م / م.ط تقريبي' : 'EGP / lm approx.'}</div>}
                   <OptionSelect ar={ar} label={ar ? 'المفصلات والمجاري' : 'Hinges & runners'} value={kitchenHinges} onChange={(value) => {setKitchenHinges(Number(value)); setReport(null);}} options={KITCHEN_HINGES} />
                   <small className="calc-detail">{KITCHEN_HINGES.find((item) => item.value === kitchenHinges)?.detail[i]}</small>
-                  <RangeField label={ar ? 'عدد الأمتار الطولية' : 'Linear metres'} value={kitchenMeters} min={0} max={20} step={0.5} unit={ar ? 'م.ط' : 'lm'} onChange={(value) => {setKitchenMeters(Math.max(0, value)); setReport(null);}} />
+                  <label className="calc-field">
+                    <span>{ar ? 'الأمتار الطولية للمطبخ (م.ط)' : 'Kitchen linear metres (lm)'}</span>
+                    <div className="calc-number-row">
+                      <input
+                        type="number" inputMode="decimal" name="kitchen-meters" min={0} step={0.1}
+                        value={kitchenMeters}
+                        placeholder={ar ? 'اكتب العدد — مثال: 4.5' : 'Type a number — e.g. 4.5'}
+                        onChange={(event) => {setKitchenMeters(event.target.value); setReport(null);}}
+                      />
+                      <b>{ar ? 'م.ط' : 'lm'}</b>
+                    </div>
+                    <small>{ar ? 'اكتب عدد الأمتار الطولية لوحدات المطبخ يدويًا. اتركه فارغًا إذا لم تكن هناك وحدات مطبخ في المقايسة.' : 'Type the kitchen run in linear metres. Leave it empty if kitchen units are not part of the estimate.'}</small>
+                  </label>
                   <OptionSelect ar={ar} label={ar ? 'سقف المطبخ' : 'Kitchen ceiling'} value={kitchenCeiling} onChange={(value) => {setKitchenCeiling(value); setReport(null);}} options={KITCHEN_CEILINGS} />
                   <small className="calc-detail">{activeKitchenCeiling.detail[i]}{calculated && activeKitchenCeiling.rate > 0 ? ` · ≈ ${money(activeKitchenCeiling.rate, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'}` : ''}</small>
                 </div>
@@ -790,25 +793,10 @@ export function CalculatorPage({ar}) {
                     <select value={counterMaterial} onChange={(event) => {setCounterMaterial(event.target.value); setReport(null);}}>{COUNTER_MATERIALS.map((item) => <option key={item.value} value={item.value}>{item.name[i]}</option>)}</select>
                     <small>{activeCounter.detail[i]}</small>
                   </label>
-                  {calculated && <div className="calc-price-line"><b>≈ {money(activeCounter.rate, ar)}</b> {ar ? 'ج.م / م² تقريبي' : 'EGP / m² approx.'} <span>· {money(kitchenMeters * 0.7, ar)} {ar ? 'م²' : 'm²'}</span></div>}
-                  {calculated && <div className="calc-price-line total"><span>{ar ? 'إجمالي المطبخ والكونترتوب' : 'Kitchen & countertop total'}</span><b>{money(totals.kitchen, ar)} {ar ? 'ج.م' : 'EGP'}</b></div>}
+                  {calculated && totals.kitchenMeters > 0 && <div className="calc-price-line"><b>≈ {money(activeCounter.rate, ar)}</b> {ar ? 'ج.م / م² تقريبي' : 'EGP / m² approx.'} <span>· {money(totals.kitchenMeters * 0.7, ar)} {ar ? 'م²' : 'm²'}</span></div>}
+                  {calculated && (totals.kitchenMeters > 0 || builtIn) && <div className="calc-price-line total"><span>{ar ? 'إجمالي المطبخ والكونترتوب' : 'Kitchen & countertop total'}</span><b>{money(totals.kitchen, ar)} {ar ? 'ج.م' : 'EGP'}</b></div>}
+                  {!calculated && <div className="calc-note"><FiInfo aria-hidden="true" />{ar ? 'أدخل الأمتار الطولية أعلاه ثم اضغط «احسب التكلفة» لعرض تقدير المطبخ.' : 'Enter the linear metres above, then press “Calculate” to see the kitchen estimate.'}</div>}
                   <label className="calc-check"><input type="checkbox" checked={builtIn} onChange={(event) => {setBuiltIn(event.target.checked); setReport(null);}} /><span>{ar ? 'تجهيز أجهزة Built-in (فرن، مسطح، شفاط، ميكروويف، غسالة أطباق)' : 'Built-in appliance preparation (oven, hob, hood, microwave, dishwasher)'}</span></label>
-                </div>
-              </div>
-              <div className="calc-grid-2">
-                <div className="calc-subcard">
-                  <h3>{ar ? 'بند الكهرباء' : 'Electrical scope'}</h3>
-                  <OptionSelect ar={ar} label={ar ? 'مستوى الكهرباء والسمارت' : 'Electrical & smart level'} value={electrical} onChange={(value) => {setElectrical(value); setReport(null);}} options={ELECTRICAL} />
-                  <small className="calc-detail">{activeElectrical.detail[i]}</small>
-                  {calculated && <div className="calc-price-line"><span>{ar ? 'تقدير الكهرباء' : 'Electrical estimate'}</span><b>{activeElectrical.rate > 0 ? `${money(totals.electrical, ar)} ${ar ? 'ج.م' : 'EGP'}` : (ar ? 'مشمول بالباقة' : 'Included')}</b></div>}
-                </div>
-                <div className="calc-subcard">
-                  <h3>{ar ? 'بند السباكة' : 'Plumbing scope'}</h3>
-                  <OptionSelect ar={ar} label={ar ? 'نظام التمديد' : 'Pipe routing'} value={plumbingRoute} onChange={(value) => {setPlumbingRoute(value); setReport(null);}} options={PLUMBING_ROUTES} />
-                  <small className="calc-detail">{activePlumbing.detail[i]}</small>
-                  <OptionSelect ar={ar} label={ar ? 'قاعدة الحمام' : 'Bathroom base'} value={plumbingBase} onChange={(value) => {setPlumbingBase(value); setReport(null);}} options={PLUMBING_BASE} />
-                  <small className="calc-detail">{activeBase.detail[i]}</small>
-                  {calculated && <div className="calc-price-line"><span>{ar ? 'تقدير السباكة' : 'Plumbing estimate'}</span><b>{totals.plumbing ? `${money(totals.plumbing, ar)} ${ar ? 'ج.م' : 'EGP'}` : (ar ? 'مشمول بالباقة' : 'Included')}</b></div>}
                 </div>
               </div>
               <div className="calc-note"><FiInfo aria-hidden="true" />{ar ? 'أسعار المتر الطولي والمتر المربع تقديرية ومحدثة على السوق المصري، وتشمل التركيب بدون أجهزة كهربائية. تُعتمد بعد المعاينة وحصر الكميات.' : 'Per-metre and per-m² prices are indicative, updated for the Egyptian market, and include installation without appliances. Confirmed after a site survey and quantity take-off.'}</div>
@@ -819,7 +807,7 @@ export function CalculatorPage({ar}) {
             <div className="calc-section">
               <header className="calc-head">
                 <span>{ar ? 'الخطوة 5 من 6' : 'Step 5 of 6'}</span>
-                <h2>{ar ? 'الأبواب والشبابيك والشاتر والفرش' : 'Doors, windows, shutters and FF&E'}</h2>
+                <h2>{ar ? 'الأبواب والشبابيك والشاتر والفرش' : 'Doors, windows, shutters, furniture & curtains'}</h2>
                 <p>{ar ? 'اختر أنظمة الألوميتال أو UPVC والشاتر والأبواب الداخلية وباقة الفرش والستائر.' : 'Choose aluminium or UPVC systems, shutters, interior doors, furniture and curtains.'}</p>
               </header>
               <div className="calc-grid-2">
@@ -923,8 +911,7 @@ export function CalculatorPage({ar}) {
               <tbody>
                 <tr><td><strong>{ar ? 'التشطيب المعماري' : 'Architectural finishes'}</strong></td><td>{tier.name[i]} · {condition.name[i]} · {floor.name[i]}</td><td>{money(report.finishing, ar)}</td></tr>
                 <tr><td><strong>{ar ? 'BIM / التصميم' : 'BIM / design'}</strong></td><td>{activeBim.name[i]}</td><td>{report.bim ? money(report.bim, ar) : (ar ? 'غير مضاف' : 'Not included')}</td></tr>
-                <tr><td><strong>{ar ? 'المطبخ والكونترتوب' : 'Kitchen & countertop'}</strong></td><td>{KITCHEN_MATERIALS.find((item) => item.value === kitchenMaterial)?.name[i]} · {KITCHEN_HINGES.find((item) => item.value === kitchenHinges)?.name[i]} · {kitchenMeters} {ar ? 'م.ط' : 'lm'} · {activeCounter.name[i]} · {activeKitchenCeiling.name[i]}</td><td>{report.kitchen ? money(report.kitchen, ar) : (ar ? 'غير مضاف' : 'Not included')}</td></tr>
-                <tr><td><strong>{ar ? 'الكهرباء والسباكة' : 'Electrical & plumbing'}</strong></td><td>{activeElectrical.name[i]} · {activePlumbing.name[i]} · {activeBase.name[i]}</td><td>{(report.electrical + report.plumbing) ? money(report.electrical + report.plumbing, ar) : (ar ? 'مشمول بالباقة' : 'Included')}</td></tr>
+                <tr><td><strong>{ar ? 'المطبخ والكونترتوب' : 'Kitchen & countertop'}</strong></td><td>{KITCHEN_MATERIALS.find((item) => item.value === kitchenMaterial)?.name[i]} · {KITCHEN_HINGES.find((item) => item.value === kitchenHinges)?.name[i]}{report.kitchenMeters > 0 ? ` · ${report.kitchenMeters} ${ar ? 'م.ط' : 'lm'}` : ''} · {activeCounter.name[i]} · {activeKitchenCeiling.name[i]}</td><td>{report.kitchen ? money(report.kitchen, ar) : (ar ? 'غير مضاف' : 'Not included')}</td></tr>
                 <tr><td><strong>{ar ? 'الأبواب والشاتر' : 'Doors & shutters'}</strong></td><td>{WINDOWS.find((item) => item.value === windowSystem)?.name[i]} · {SHUTTERS.find((item) => item.value === shutterSystem)?.name[i]}</td><td>{report.openings ? money(report.openings, ar) : (ar ? 'ضمن الباقة' : 'Included')}</td></tr>
                 <tr><td><strong>{ar ? 'الفرش والستائر' : 'Furniture & curtains'}</strong></td><td>{FURNITURE.find((item) => item.value === furniturePackage)?.name[i]} · {CURTAINS.find((item) => item.value === curtainsPackage)?.name[i]}</td><td>{report.ffe ? money(report.ffe, ar) : (ar ? 'غير مضاف' : 'Not included')}</td></tr>
               </tbody>
@@ -933,11 +920,69 @@ export function CalculatorPage({ar}) {
           <h3 className="calc-report-title">{ar ? 'تفصيل الفراغات' : 'Room-by-room breakdown'}</h3>
           <div className="calc-table-wrap">
             <table>
-              <thead><tr><th>{ar ? 'الفراغ' : 'Room'}</th><th>{ar ? 'المساحة' : 'Area'}</th><th>{ar ? 'الأرضيات' : 'Floor'}</th><th>{ar ? 'الحوائط' : 'Walls'}</th><th>{ar ? 'السقف' : 'Ceiling'}</th></tr></thead>
-              <tbody>{spaces.map((space) => <tr key={space.id}><td><strong>{space.name[i]}</strong></td><td>{space.area} {ar ? 'م²' : 'm²'}</td><td>{FLOOR_FINISHES.find((item) => item.id === space.floor)?.name[i]}</td><td>{ALL_WALL_FINISHES.find((item) => item.id === space.wall)?.name[i]}</td><td>{CEILING_FINISHES.find((item) => item.id === space.ceiling)?.name[i]}</td></tr>)}</tbody>
+              <thead><tr><th>{ar ? 'الفراغ' : 'Room'}</th><th>{ar ? 'الأرضيات' : 'Floor'}</th><th>{ar ? 'الحوائط' : 'Walls'}</th><th>{ar ? 'السقف' : 'Ceiling'}</th></tr></thead>
+              <tbody>{spaces.map((space) => <tr key={space.id}><td><strong>{space.name[i]}</strong></td><td>{FLOOR_FINISHES.find((item) => item.id === space.floor)?.name[i]}</td><td>{ALL_WALL_FINISHES.find((item) => item.id === space.wall)?.name[i]}</td><td>{CEILING_FINISHES.find((item) => item.id === space.ceiling)?.name[i]}</td></tr>)}</tbody>
             </table>
           </div>
+          <div className="calc-follow-card">
+            <div className="calc-follow-copy">
+              <span className="kicker">{ar ? 'خطوتك التالية' : 'Your next step'}</span>
+              <h3>{ar ? 'خلّي التقدير يتحوّل لمشروع حقيقي' : 'Turn this estimate into a real project'}</h3>
+              <p>{ar ? 'تابع أعمالنا على السوشيال ميديا، أو احجز زيارة موقع مجانية مع فريق جدار لمراجعة التفاصيل وحصر الكميات على الطبيعة.' : 'Follow our work on social media, or book a free site visit with the Jedar team to review the details and take off quantities on site.'}</p>
+            </div>
+            <div className="calc-follow-side">
+              <div className="calc-social-follow">
+                <span>{ar ? 'تابعنا' : 'Follow us'}</span>
+                <div className="calc-socials">
+                  {SOCIAL_FOLLOW.map(([key, label, Icon]) => (
+                    <a key={key} href={company.links[key]} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}>
+                      <Icon aria-hidden="true" />
+                    </a>
+                  ))}
+                </div>
+              </div>
+              <a className="calc-btn primary calc-visit-btn" href={visitUrl} target="_blank" rel="noopener noreferrer">
+                <FaWhatsapp aria-hidden="true" />
+                {ar ? 'احجز زيارة موقع مجانية' : 'Book a free site visit'}
+              </a>
+            </div>
+          </div>
           <p className="calc-disclaimer">{ar ? '* الأسعار استرشادية وفق السوق المصري، وتُعتمد المقايسة النهائية بعد المعاينة الهندسية وحصر الكميات. لا تشمل رسوم التراخيص أو أعمال البنية التحتية خارج الوحدة.' : '* Indicative Egyptian-market pricing. The final estimate is confirmed after a site survey and quantity take-off. It excludes permits and infrastructure works outside the unit.'}</p>
+
+          <div className="calc-print-sheet" aria-hidden="true">
+            <div className="calc-print-watermark"><Brand name="JEDAR" onNavigate={() => {}} /></div>
+            <div className="calc-print-inner">
+              <span className="calc-print-kicker">JEDAR · {ar ? 'مقايسة تشطيب' : 'Finishing estimate'}</span>
+              <h2>{ar ? 'شكرًا لثقتك في جدار' : 'Thank you for choosing Jedar'}</h2>
+              <p>{ar ? 'تم تسجيل طلبك. هذه صفحة مراجعة سريعة لما يحدث بعد كده، وبيانات التواصل مع مكاتبنا.' : 'Your request is saved. This page is a quick review of what happens next, with our office contact details.'}</p>
+              <ol className="calc-print-steps">
+                <li><b>{ar ? 'مراجعة المقايسة' : 'Estimate review'}</b><span>{ar ? 'فريق جدار يراجع اختياراتك والمساحات قبل أي التزام.' : 'The Jedar team reviews your choices and areas before any commitment.'}</span></li>
+                <li><b>{ar ? 'زيارة الموقع' : 'Site visit'}</b><span>{ar ? 'نعاين الوحدة على الطبيعة ونثبت حدود العمل والكميات.' : 'We inspect the unit, confirm the scope and take off quantities.'}</span></li>
+                <li><b>{ar ? 'عرض السعر النهائي' : 'Final proposal'}</b><span>{ar ? 'تستلم مقايسة تفصيلية وجدول زمني قبل بدء التنفيذ.' : 'You receive a detailed quote and programme before work starts.'}</span></li>
+              </ol>
+              <div className="calc-print-offices">
+                {company.offices.map((office) => (
+                  <div key={office.id}>
+                    <b>{office.name[i]}</b>
+                    <span>{office.address[i]}</span>
+                    <a href={`tel:${office.phone}`} dir="ltr">{office.phone}</a>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <footer className="calc-print-footer">
+              <div className="calc-print-footer-brand"><Brand name="JEDAR" onNavigate={() => {}} /></div>
+              <div className="calc-print-footer-copy">
+                <strong>JEDAR</strong>
+                <span>{ar ? 'للإنشاءات والعمارة' : 'Construction & Architecture'}</span>
+                <a href={`mailto:${company.email}`}>{company.email}</a>
+                <span>www.jedar-arch.com</span>
+              </div>
+              <div className="calc-print-footer-phones">
+                {company.offices.map((office) => <a key={office.id} href={`tel:${office.phone}`} dir="ltr">{office.phone}</a>)}
+              </div>
+            </footer>
+          </div>
         </section>
       )}
     </>

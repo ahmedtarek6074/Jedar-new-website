@@ -17,6 +17,7 @@ import {
   FiCalendar, FiChevronLeft, FiDownload
 } from 'react-icons/fi';
 import {FaWhatsapp} from 'react-icons/fa';
+import {Analytics} from '@vercel/analytics/react';
 import './style.css';
 import './portfolio.css';
 import './refinements.css';
@@ -1424,5 +1425,5 @@ function App() {
   );
 }
 
-createRoot(document.getElementById('root')).render(<App />);
+createRoot(document.getElementById('root')).render(<><App /><Analytics /></>);
 

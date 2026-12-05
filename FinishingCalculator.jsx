@@ -120,7 +120,7 @@ const TIERS = [
 const BIM_LEVELS = [
   {value: 0, name: ['تنفيذ وإشراف فقط', 'Execution & supervision only'], hint: ['بدون تصميم أو نموذج جديد', 'No new design or model'], tag: ['—', '—']},
   {value: 22000, name: ['تصميم 3D + Shop Drawings', '3D design + shop drawings'], hint: ['تصميم ثلاثي الأبعاد ورسومات تنفيذ', '3D design and buildable drawings'], tag: ['LOD 300', 'LOD 300']},
-  {value: 45000, name: ['BIM متكامل + Clash Detection', 'Coordinated BIM + clash detection'], hint: ['نموذج واحد يكشف تعارضات MEP', 'One model that catches MEP clashes'], tag: ['LOD 350', 'LOD 350']},
+  {value: 45000, name: ['BIM متكامل + Clash Detection', 'Coordinated BIM + clash detection'], hint: ['نموذج واحد يكشف التعارضات', 'One model that catches clashes'], tag: ['LOD 350', 'LOD 350']},
   {value: 75000, name: ['BIM تفصيلي + BOQ + 4D', 'Detailed BIM + BOQ + 4D'], hint: ['تفاصيل وكميات وجدول زمني', 'Details, quantities and schedule'], tag: ['LOD 400', 'LOD 400']}
 ];
 
@@ -568,7 +568,7 @@ export function CalculatorPage({ar}) {
   const progress = Math.round((step / 6) * 100);
   const activeBim = BIM_LEVELS.find((item) => item.value === bimValue) || BIM_LEVELS[0];
   const visitMessage = [
-    ar ? 'أرغب في حجز زيارة موقع مجانية — JEDAR' : 'I would like to book a free site visit — JEDAR',
+    ar ? 'أرغب في حجز معاينة مجانية — JEDAR' : 'I would like to book a free inspection — JEDAR',
     `${ar ? 'الاسم' : 'Name'}: ${name.trim() || '—'}`,
     `${ar ? 'الموقع' : 'Location'}: ${gov.cities[cityIndex]?.[i] || ''} — ${gov.name[i]}`,
     `${ar ? 'الوحدة' : 'Unit'}: ${unit.name[i]} — ${area} ${ar ? 'م²' : 'm²'}`,
@@ -700,19 +700,19 @@ export function CalculatorPage({ar}) {
                   </button>
                 ))}
               </div>
-              <div className="calc-explainer" aria-label={ar ? 'شرح BIM و LOD' : 'BIM and LOD explained'}>
+              <div className="calc-explainer" aria-label={ar ? 'شرح بسيط' : 'Simple explanation'}>
                 <div className="calc-explainer-item">
-                  <span className="calc-explainer-tag">BIM</span>
+                  <span className="calc-explainer-tag">3D</span>
                   <div>
-                    <b>{ar ? 'إيه هو البيم؟' : 'What is BIM?'}</b>
-                    <p>{ar ? 'نموذج رقمي ثلاثي الأبعاد للمبنى، كل عنصر فيه — جدار أو عمود أو ماسورة أو دكت — مربوط بأبعاده ومواصفاته وكميته. المعماري والإنشائي والـ MEP بيتنسقوا على نفس النموذج قبل ما ننزل الموقع، فالتعارضات بتتكشف على الشاشة بدل ما تتكشف في التنفيذ.' : 'A 3D digital model of the building where every wall, column, pipe and duct carries its size, specification and quantity. Architecture, structure and MEP are coordinated in one model before site work, so clashes are caught on screen instead of during construction.'}</p>
+                    <b>{ar ? 'نموذج رقمي بسيط' : 'A simple digital model'}</b>
+                    <p>{ar ? 'نموذج ثلاثي الأبعاد يوضح الأحجام والمواقع ويكشف التعارضات قبل التنفيذ.' : 'A 3D model shows sizes and locations and catches clashes before work starts.'}</p>
                   </div>
                 </div>
                 <div className="calc-explainer-item">
                   <span className="calc-explainer-tag">LOD 300</span>
                   <div>
                     <b>{ar ? 'و LOD 300 معناه إيه؟' : 'What does LOD 300 mean?'}</b>
-                    <p>{ar ? 'مستوى تفصيل بيحدد أبعاد وموقع وكمية كل عنصر بدقة كافية لاستخراج الرسومات التنفيذية والمقايسة. LOD 350 بيضيف تفاصيل التثبيت والتنسيق بين التخصصات، وLOD 400 بيوصل لتفاصيل التصنيع والجدول الزمني.' : 'A level of detail where every element has its exact size, location and quantity — enough to produce shop drawings and a bill of quantities. LOD 350 adds fixing details and cross-discipline coordination, while LOD 400 adds fabrication detail and scheduling.'}</p>
+                    <p>{ar ? 'تفصيل كافي لإخراج الرسومات التنفيذية والمقايسة بدقة.' : 'Enough detail to produce shop drawings and an accurate estimate.'}</p>
                   </div>
                 </div>
               </div>
@@ -929,7 +929,7 @@ export function CalculatorPage({ar}) {
             <div className="calc-follow-copy">
               <span className="kicker">{ar ? 'خطوتك التالية' : 'Your next step'}</span>
               <h3>{ar ? 'خلّي التقدير يتحوّل لمشروع حقيقي' : 'Turn this estimate into a real project'}</h3>
-              <p>{ar ? 'تابع أعمالنا على السوشيال ميديا، أو احجز زيارة موقع مجانية مع فريق جدار لمراجعة التفاصيل وحصر الكميات على الطبيعة.' : 'Follow our work on social media, or book a free site visit with the Jedar team to review the details and take off quantities on site.'}</p>
+              <p>{ar ? 'تابع أعمالنا على السوشيال ميديا، أو احجز معاينة مجانية مع فريق جدار لمراجعة التفاصيل وحصر الكميات على الطبيعة.' : 'Follow our work on social media, or book a free inspection with the Jedar team to review the details and take off quantities on site.'}</p>
             </div>
             <div className="calc-follow-side">
               <div className="calc-social-follow">
@@ -944,7 +944,7 @@ export function CalculatorPage({ar}) {
               </div>
               <a className="calc-btn primary calc-visit-btn" href={visitUrl} target="_blank" rel="noopener noreferrer">
                 <FaWhatsapp aria-hidden="true" />
-                {ar ? 'احجز زيارة موقع مجانية' : 'Book a free site visit'}
+                {ar ? 'احجز معاينة مجانية' : 'Book a free inspection'}
               </a>
             </div>
           </div>

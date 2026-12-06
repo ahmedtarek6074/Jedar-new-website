@@ -9,3 +9,5 @@ skills-lock.json
 .env*
 
 google-sheets/.deploy/
+
+!.env.example

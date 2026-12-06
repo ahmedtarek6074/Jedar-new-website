@@ -1,4 +1,11 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jedar-arch.com/sitemap.xml
+# Internal tools / APIs — not content for indexing
+Disallow: /crm.html
+Disallow: /api/
+
+# Do NOT block CSS/JS/images; Google needs them to render the page.
+# Keep `crm.html` noindex too (it already has <meta name="robots" content="noindex">).
+
+Sitemap: https://www.jedar-arch.com/sitemap.xml

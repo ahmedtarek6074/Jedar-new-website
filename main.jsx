@@ -6,7 +6,7 @@ import company from './company.json';
 import {AboutPage, CareersHeader} from './StudioStories';
 import {CoordinationStudy} from './CoordinationStudy';
 import {CalculatorPage} from './FinishingCalculator';
-import {Header, CtaBanner, Footer} from './Frame';
+import {Header, CtaBanner, Footer, FloatingWhatsApp} from './Frame';
 import {AnimatedNumber} from './AnimatedNumber';
 import '@fontsource-variable/cairo';
 import '@fontsource-variable/plus-jakarta-sans';
@@ -18,6 +18,7 @@ import {
 } from 'react-icons/fi';
 import {FaWhatsapp} from 'react-icons/fa';
 import {Analytics} from '@vercel/analytics/react';
+import {initAnalytics, trackPageView} from './analytics';
 import './style.css';
 import './portfolio.css';
 import './refinements.css';
@@ -1329,11 +1330,18 @@ function App() {
 
   useEffect(() => {
     const onHashChange = () => {
-      setPage(readHashPage());
+      const nextPage = readHashPage();
+      setPage(nextPage);
       window.scrollTo({top: 0, behavior: 'auto'});
+      trackPageView(window.location.pathname + '#' + nextPage);
     };
     window.addEventListener('hashchange', onHashChange);
     return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  useEffect(() => {
+    initAnalytics();
+    trackPageView(window.location.pathname + '#' + readHashPage());
   }, []);
 
   const navigate = (nextPage) => {
@@ -1343,6 +1351,7 @@ function App() {
       window.history.pushState(null, '', `#${target}`);
     }
     window.scrollTo({top: 0, behavior: 'auto'});
+    trackPageView(window.location.pathname + '#' + target);
   };
 
   const selectService = (service) => {
@@ -1404,6 +1413,7 @@ function App() {
         {[[0,FiArrowUp,ar?'أعلى الصفحة':'Top of page'],[1,FiArrowDown,ar?'أسفل الصفحة':'Bottom of page']].map(([end,Icon,label])=><button key={end} type="button" aria-label={label} title={label} onClick={()=>window.scrollTo({top:end?document.documentElement.scrollHeight:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}><Icon aria-hidden="true"/></button>)}
       </nav>
       <Footer ar={ar} t={t} onNavigate={navigate} />
+      <FloatingWhatsApp ar={ar} />
       <ProjectModal
         project={selectedProject}
         ar={ar}

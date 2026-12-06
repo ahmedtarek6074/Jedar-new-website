@@ -193,6 +193,24 @@ export function Header({ar, t, page, onNavigate, onLanguage}) {
   );
 }
 
+export function FloatingWhatsApp({ar}) {
+  const office = company.offices[0];
+  const label = ar ? 'تواصل معنا على واتساب' : 'Chat with us on WhatsApp';
+  return (
+    <a
+      className="floating-whatsapp"
+      href={office.whatsapp}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={label}
+      title={label}
+    >
+      <FaWhatsapp aria-hidden="true" />
+      <span className="floating-whatsapp-label">WhatsApp</span>
+    </a>
+  );
+}
+
 export function CtaBanner({ar, onNavigate}) {
   return (
     <section className="wrap cta-wrap">

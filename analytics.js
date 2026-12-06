@@ -23,8 +23,10 @@ const env = (key) => {
   }
 };
 
-export const GTM_ID = env('VITE_GTM_ID');            // e.g. "GTM-XXXXXXX"
-export const META_PIXEL_ID = env('VITE_META_PIXEL_ID'); // e.g. "1234567890"
+// GTM container provided for Jedar. `VITE_GTM_ID` can override it.
+// NOTE: do NOT also paste Google's gtm.js snippet into index.html — this module injects it.
+export const GTM_ID = env('VITE_GTM_ID') || 'GTM-KG9KF8N6'; // e.g. "GTM-XXXXXXX"
+export const META_PIXEL_ID = env('VITE_META_PIXEL_ID');     // e.g. "1234567890"
 export const SITE_URL =
   env('VITE_SITE_URL') || 'https://www.jedar-arch.com';
 

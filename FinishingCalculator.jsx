@@ -111,10 +111,10 @@ const FLOORS = [
 ];
 
 const TIERS = [
-  {id: 'standard', rate: 3800, name: ['اقتصادي عملي', 'Practical standard'], tag: ['Standard', 'Standard'], desc: ['خامات مصرية معتمدة، سيراميك فرز أول، دهانات عملية، وتنفيذ هندسي منضبط.', 'Certified local materials, first-grade ceramic, practical paint and disciplined execution.']},
-  {id: 'balanced', rate: 5500, name: ['لوكس متوازن', 'Balanced luxe'], tag: ['الأكثر طلباً', 'Most popular'], desc: ['بورسلين فرز أول، دهانات جوتن، جبس بورد بإضاءات مخفية، وتشطيب متكامل.', 'First-grade porcelain, Jotun paint, concealed-lit gypsum ceilings and complete finishing first fix.']},
-  {id: 'super', rate: 8200, name: ['سوبر لوكس', 'Super luxe'], tag: ['High-end', 'High-end'], desc: ['بورسلين مستورد، تجاليد بديل رخام وخشب، ألوميتال قطاعات حديثة، وتفاصيل معمارية دقيقة.', 'Imported porcelain, marble and wood-effect cladding, modern aluminium and precise architectural details.']},
-  {id: 'vip', rate: 12500, name: ['VIP فاخر', 'VIP luxury'], tag: ['Luxury', 'Luxury'], desc: ['أرضيات رخام طبيعي، تأسيس Smart Home، تكييفات، إضاءات ماجنتيك وتشطيب فندقي.', 'Natural marble, smart-home infrastructure, air conditioning, magnetic lighting and hotel-grade finishes.']}
+  {id: 'standard', rate: 3600, name: ['اقتصادي عملي', 'Practical standard'], tag: ['Standard', 'Standard'], desc: ['خامات مصرية معتمدة، سيراميك فرز أول، دهانات عملية، وتنفيذ هندسي منضبط.', 'Certified local materials, first-grade ceramic, practical paint and disciplined execution.']},
+  {id: 'balanced', rate: 5000, name: ['لوكس متوازن', 'Balanced luxe'], tag: ['الأكثر طلباً', 'Most popular'], desc: ['بورسلين فرز أول، دهانات جوتن، جبس بورد بإضاءات مخفية، وتشطيب متكامل.', 'First-grade porcelain, Jotun paint, concealed-lit gypsum ceilings and complete finishing first fix.']},
+  {id: 'super', rate: 7200, name: ['سوبر لوكس', 'Super luxe'], tag: ['High-end', 'High-end'], desc: ['بورسلين مستورد، تجاليد بديل رخام وخشب، ألوميتال قطاعات حديثة، وتفاصيل معمارية دقيقة.', 'Imported porcelain, marble and wood-effect cladding, modern aluminium and precise architectural details.']},
+  {id: 'vip', rate: 10000, name: ['VIP فاخر', 'VIP luxury'], tag: ['Luxury', 'Luxury'], desc: ['أرضيات رخام طبيعي، تأسيس Smart Home، تكييفات، إضاءات ماجنتيك وتشطيب فندقي.', 'Natural marble, smart-home infrastructure, air conditioning, magnetic lighting and hotel-grade finishes.']}
 ];
 
 const BIM_LEVELS = [

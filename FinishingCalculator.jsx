@@ -8,7 +8,6 @@ import {
 } from 'react-icons/fa';
 import company from './company.json';
 import {Brand} from './Frame';
-import {trackEvent} from './analytics';
 import heroPhoto from './assets/janna-cairo-wide.jpg';
 import './calculator.css';
 
@@ -502,8 +501,6 @@ export function CalculatorPage({ar}) {
       const data = await response.json().catch(() => ({}));
       if (!response.ok || data.id !== id) throw new Error('save failed');
       setStatus({state: 'saved', message: ar ? 'تم تسجيل طلبك. التقدير ظاهر أدناه ويمكنك إرساله على واتساب أو طباعته.' : 'Your request is saved. Your estimate is below — send it on WhatsApp or print it.'});
-      // Conversion for GTM + Meta. No PII (name/phone are in `text`, never sent here).
-      trackEvent('generate_lead', {event_category: 'form', event_label: 'calculator', form_type: 'client', form_name: 'finishing_calculator', page_path: window.location.pathname + window.location.hash, event_id: id});
       return true;
     } catch {
       setStatus({state: 'error', message: ar ? 'لم نتمكن من تأكيد الحفظ في Google Sheets. التقدير ظاهر، ويمكنك إعادة المحاولة أو إرساله على واتساب.' : 'We could not confirm the Google Sheets save. Your estimate is shown — retry or send it on WhatsApp.'});

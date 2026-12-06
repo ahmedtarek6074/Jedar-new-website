@@ -1,4 +1,3 @@
-import {trackEvent} from './analytics';
 const attempts=new WeakMap();
 export async function recordThenOpen(form,type,text,destination,ar,onWhatsAppSaved) {
   const previous=attempts.get(form);
@@ -10,8 +9,6 @@ export async function recordThenOpen(form,type,text,destination,ar,onWhatsAppSav
   try{
     const response=await fetch('/api/requests',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,type,text}),signal:AbortSignal.timeout(12000)});
     if(!response.ok || (await response.json()).id!==id)throw Error();
-    // Conversion: the request was recorded. No PII is sent to analytics.
-    trackEvent('generate_lead',{event_category:'form', event_label:type, form_type:type, page_path:window.location.pathname+window.location.hash});
     if (onWhatsAppSaved && destination.startsWith('https://wa.me/')) {
       onWhatsAppSaved(destination);
     } else {

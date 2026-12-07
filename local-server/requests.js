@@ -24,6 +24,9 @@ export async function handle(req,res,local) {
     local?.add(row);
     await syncRequest(row);
     send(200,{id});
-  }catch{send(503,{error:'Storage unavailable'});}
+  }catch(error){
+    console.error('Request failed:', error instanceof Error ? error.message : String(error));
+    send(503,{error:'Storage unavailable'});
+  }
 }
 

@@ -314,7 +314,29 @@ function OptionSelect({label, value, onChange, options, ar, hint}) {
   );
 }
 
-// --- Finishing estimate calculation (no customer details required).
+// --- Finishing estimate calculation (customer name and phone are required).
+function normalizePhone(raw) {
+  let digits = String(raw || '').replace(/[\s().-]/g, '');
+  if (digits.startsWith('+')) digits = digits.slice(1);
+  else if (digits.startsWith('00')) digits = digits.slice(2);
+  return digits;
+}
+
+function isValidName(raw) {
+  const value = String(raw || '').trim().replace(/\s+/g, ' ');
+  return value.length >= 3 && value.length <= 80 && !/\d/.test(value) && /[\p{L}]/u.test(value);
+}
+
+function isValidPhone(raw) {
+  const digits = normalizePhone(raw);
+  if (!/^\d{8,15}$/.test(digits)) return false;
+  if (/^(\d)\1+$/.test(digits)) return false;
+  if (/^01[0125]\d{8}$/.test(digits)) return true;   // Egyptian mobile: 010/011/012/015 + 8 digits
+  if (/^201[0125]\d{8}$/.test(digits)) return true;  // +20 Egyptian mobile
+  if (/^0[2-9]\d{7,8}$/.test(digits)) return true;   // Egyptian landline
+  if (/^[1-9]\d{7,14}$/.test(digits)) return true;   // international number
+  return false;
+}
 
 export function CalculatorPage({ar}) {
   const i = ar ? 0 : 1;
@@ -340,6 +362,9 @@ export function CalculatorPage({ar}) {
   const [furniturePackage, setFurniturePackage] = useState(0);
   const [curtainsPackage, setCurtainsPackage] = useState(0);
   const [decorPackage, setDecorPackage] = useState(false);
+  const [name, setName] = useState('');
+  const [phone, setPhone] = useState('');
+  const [fieldErrors, setFieldErrors] = useState({name: '', phone: ''});
   const [status, setStatus] = useState({state: 'idle', message: ''});
   const [report, setReport] = useState(null);
   const [calculated, setCalculated] = useState(false);
@@ -439,6 +464,8 @@ export function CalculatorPage({ar}) {
     const place = `${gov.cities[cityIndex]?.[i] || ''} — ${gov.name[i]}`;
     const lines = [
       ar ? 'طلب حاسبة تشطيب — JEDAR' : 'JEDAR finishing estimate request',
+      `${ar ? 'الاسم' : 'Name'}: ${name}`,
+      `${ar ? 'الهاتف' : 'Phone'}: ${phone}`,
       `${ar ? 'الموقع' : 'Location'}: ${place}`,
       `${ar ? 'الوحدة' : 'Unit'}: ${unit.name[i]} — ${area} ${ar ? 'م²' : 'm²'}`,
       `${ar ? 'حالة التسليم' : 'Handover condition'}: ${condition.name[i]}`,
@@ -483,9 +510,20 @@ export function CalculatorPage({ar}) {
 
   async function calculate(event) {
     event?.preventDefault();
+    const nextErrors = {
+      name: isValidName(name) ? '' : (ar ? 'اكتب الاسم بالكامل (3 أحرف على الأقل، بدون أرقام).' : 'Enter your full name (at least 3 letters, no numbers).'),
+      phone: isValidPhone(phone) ? '' : (ar ? 'أدخل رقم موبايل صحيح مثل 01012345678 أو +201012345678.' : 'Enter a valid mobile number, e.g. 01012345678 or +201012345678.')
+    };
+    setFieldErrors(nextErrors);
+    if (nextErrors.name || nextErrors.phone) {
+      setStatus({state: 'error', message: ar ? 'الاسم ورقم الهاتف مطلوبان قبل حساب التكلفة.' : 'Name and phone number are required before calculating.'});
+      const input = document.querySelector(`.calc-lead input[name="${nextErrors.name ? 'name' : 'phone'}"]`);
+      input?.focus();
+      return;
+    }
     setStatus({state: 'idle', message: ''});
     leadIdRef.current = crypto.randomUUID();
-    setReport({...totals});
+    setReport({...totals, name: name.trim(), phone: phone.trim()});
     setCalculated(true);
     await saveLead();
     window.setTimeout(() => reportRef.current?.scrollIntoView({behavior: 'smooth', block: 'start'}), 80);
@@ -531,6 +569,7 @@ export function CalculatorPage({ar}) {
   const activeBim = BIM_LEVELS.find((item) => item.value === bimValue) || BIM_LEVELS[0];
   const visitMessage = [
     ar ? 'أرغب في حجز معاينة مجانية — JEDAR' : 'I would like to book a free inspection — JEDAR',
+    `${ar ? 'الاسم' : 'Name'}: ${name.trim() || '—'}`,
     `${ar ? 'الموقع' : 'Location'}: ${gov.cities[cityIndex]?.[i] || ''} — ${gov.name[i]}`,
     `${ar ? 'الوحدة' : 'Unit'}: ${unit.name[i]} — ${area} ${ar ? 'م²' : 'm²'}`,
     `${ar ? 'الباقة' : 'Package'}: ${tier.name[i]}`,
@@ -548,7 +587,7 @@ export function CalculatorPage({ar}) {
             <h1>{ar ? <>احسب تكلفة التشطيب <em>بنفسك</em></> : <>Estimate your finishing cost <em>yourself</em></>}</h1>
             <p>{ar ? 'ستة خطوات سريعة تحوّل اختياراتك في الخامات والفراغات والمطبخ إلى مقايسة تقديرية واضحة — بدون التزام وبدون أسعار مخفية.' : 'Six quick steps turn your choices for finishes, spaces and kitchen into a clear indicative estimate — no obligation, no hidden pricing.'}</p>
             <ul className="calc-hero-points">
-              <li><FiCheck aria-hidden="true" />{ar ? 'تقدير فوري بدون بيانات عميل' : 'Instant estimate without customer details'}</li>
+              <li><FiCheck aria-hidden="true" />{ar ? 'تقدير فوري بعد إدخال الاسم والهاتف' : 'Instant estimate after your name and phone'}</li>
               <li><FiCheck aria-hidden="true" />{ar ? 'مقايسة قابلة للطباعة أو الإرسال' : 'Printable and shareable breakdown'}</li>
               <li><FiCheck aria-hidden="true" />{ar ? 'فريق جدار يراجع التفاصيل معك' : 'The Jedar team reviews the details with you'}</li>
             </ul>
@@ -781,7 +820,7 @@ export function CalculatorPage({ar}) {
               <header className="calc-head">
                 <span>{ar ? 'الخطوة 6 من 6' : 'Step 6 of 6'}</span>
                 <h2>{ar ? 'احصل على تقديرك الآن' : 'Get your estimate now'}</h2>
-                <p>{ar ? 'مفيش حاجة إلزامية؛ اضغط «احسب التكلفة» لعرض المقايسة وتسجيل الطلب بدون بيانات عميل.' : 'Nothing else is required; press “Calculate” to reveal the breakdown and record the request without customer details.'}</p>
+                <p>{ar ? 'الاسم ورقم الهاتف مطلوبان. اضغط «احسب التكلفة» لعرض المقايسة وتسجيل الطلب.' : 'Name and phone number are required. Press “Calculate” to reveal the breakdown and record the request.'}</p>
               </header>
               <div className="calc-summary">
                 <div><span>{ar ? 'الموقع' : 'Location'}</span><strong>{gov.cities[cityIndex]?.[i]}</strong></div>
@@ -789,7 +828,29 @@ export function CalculatorPage({ar}) {
                 <div><span>{ar ? 'الباقة' : 'Package'}</span><strong>{tier.name[i]}</strong></div>
                 <div><span>{ar ? 'BIM' : 'BIM'}</span><strong>{activeBim.tag[i]}</strong></div>
               </div>
-              <form className="calc-lead calc-lead-simple" onSubmit={calculate} noValidate>
+              <form className="calc-lead" onSubmit={calculate} noValidate>
+                <label className={`calc-field${fieldErrors.name ? ' is-invalid' : ''}`}>
+                  <span>{ar ? 'الاسم بالكامل *' : 'Full name *'}</span>
+                  <input
+                    type="text" name="name" id="calc-name" autoComplete="name" maxLength={80} minLength={3}
+                    value={name} placeholder={ar ? 'مثال: م. أحمد محمود' : 'e.g. Ahmed Mahmoud'} required
+                    aria-invalid={fieldErrors.name ? 'true' : 'false'}
+                    aria-describedby={fieldErrors.name ? 'calc-name-error' : undefined}
+                    onChange={(event) => {setName(event.target.value); if (fieldErrors.name) setFieldErrors((current) => ({...current, name: ''}));}}
+                  />
+                  {fieldErrors.name && <small className="calc-field-error" id="calc-name-error" role="alert">{fieldErrors.name}</small>}
+                </label>
+                <label className={`calc-field${fieldErrors.phone ? ' is-invalid' : ''}`}>
+                  <span>{ar ? 'الهاتف / واتساب *' : 'Phone / WhatsApp *'}</span>
+                  <input
+                    type="tel" name="phone" id="calc-phone" autoComplete="tel" inputMode="tel" dir="ltr" maxLength={20}
+                    value={phone} placeholder="01012345678" required
+                    aria-invalid={fieldErrors.phone ? 'true' : 'false'}
+                    aria-describedby={fieldErrors.phone ? 'calc-phone-error' : undefined}
+                    onChange={(event) => {setPhone(event.target.value); if (fieldErrors.phone) setFieldErrors((current) => ({...current, phone: ''}));}}
+                  />
+                  {fieldErrors.phone && <small className="calc-field-error" id="calc-phone-error" role="alert">{fieldErrors.phone}</small>}
+                </label>
                 <button type="submit" className="calc-btn primary" disabled={status.state === 'saving'}>
                   {status.state === 'saving' ? <FiRefreshCw className="calc-spin" aria-hidden="true" /> : <FiSend aria-hidden="true" />}
                   {status.state === 'saving' ? (ar ? 'جارٍ الحساب…' : 'Calculating…') : (ar ? 'احسب التكلفة الآن' : 'Calculate my estimate')}
@@ -820,7 +881,7 @@ export function CalculatorPage({ar}) {
             <div>
               <span>{ar ? 'المقايسة التقديرية — JEDAR' : 'Indicative estimate — JEDAR'}</span>
               <h2>{money(report.min, ar)} – {money(report.max, ar)} <small>{ar ? 'ج.م' : 'EGP'}</small></h2>
-              <p>{gov.cities[cityIndex]?.[i]} · {unit.name[i]} {area} {ar ? 'م²' : 'm²'}</p>
+              <p>{report.name} · {report.phone} · {gov.cities[cityIndex]?.[i]} · {unit.name[i]} {area} {ar ? 'م²' : 'm²'}</p>
               <p className="calc-per-sqm">{ar ? 'سعر المتر المربع التقريبي للتشطيب الكامل' : 'Approx. rate per m² for the full finishing scope'}: <bdi dir="ltr">≈ {money(report.grand / (Number(area) || 1), ar)} {ar ? 'ج.م / م²' : 'EGP / m²'}</bdi></p>
             </div>
             <div className="calc-report-actions">

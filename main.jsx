@@ -563,8 +563,8 @@ function ServiceModal({service, ar, onClose}) {
     const text = [
       subject,
       office.name[i],
-      data.get('name') && `${ar ? 'الاسم' : 'Name'}: ${data.get('name')}`,
-      data.get('phone') && `${ar ? 'الهاتف' : 'Phone'}: ${data.get('phone')}`,
+      `${ar ? 'الاسم' : 'Name'}: ${data.get('name')}`,
+      `${ar ? 'الهاتف' : 'Phone'}: ${data.get('phone')}`,
       data.get('scope') && `${scopeLabel}: ${data.get('scope')}`,
       data.get('area') && `${ar ? 'المساحة أو الموقع' : 'Area or location'}: ${data.get('area')}`,
       data.get('notes') && `${ar ? 'تفاصيل المشروع' : 'Project brief'}: ${data.get('notes')}`,
@@ -592,7 +592,7 @@ function ServiceModal({service, ar, onClose}) {
           </button>
         </div>
         <form className="modal-form enquiry-form" onSubmit={sendInquiry}>
-            <small>{ar ? 'يُحفظ طلبك لدى جدار بدون الحاجة لبيانات عميل، ويفتح واتساب أو البريد مباشرة.' : 'Your request is recorded by Jedar without requiring customer details, then email or WhatsApp opens directly.'}</small>
+            <small>{ar ? 'الاسم ورقم الهاتف مطلوبان. يُحفظ طلبك لدى جدار ثم يفتح واتساب أو البريد مباشرة.' : 'Name and phone number are required. Your request is recorded by Jedar, then email or WhatsApp opens directly.'}</small>
           {service.deliverables?.length > 0 && (
             <details className="enquiry-disclosure">
               <summary>{ar ? 'ما الذي تتضمنه الخدمة؟' : 'What does this service include?'}</summary>
@@ -603,12 +603,12 @@ function ServiceModal({service, ar, onClose}) {
           )}
           <div className="form-row">
             <label>
-              <span>{ar ? 'الاسم الكامل (اختياري)' : 'Full name (optional)'}</span>
-              <input type="text" name="name" autoComplete="name" />
+              <span>{ar ? 'الاسم الكامل' : 'Full name'}</span>
+              <input type="text" name="name" required autoComplete="name" />
             </label>
             <label>
-              <span>{ar ? 'رقم الهاتف أو واتساب (اختياري)' : 'Phone or WhatsApp (optional)'}</span>
-              <input type="tel" name="phone" autoComplete="tel" dir="ltr" />
+              <span>{ar ? 'رقم الهاتف أو واتساب' : 'Phone or WhatsApp'}</span>
+              <input type="tel" name="phone" required autoComplete="tel" dir="ltr" />
             </label>
           </div>
           <label>
@@ -1206,8 +1206,8 @@ function ContactPage({ar, t}) {
     e.preventDefault();
     const selectedOffice = company.offices[0];
     const text = ar
-      ? `مرحباً جدار،${name ? `\nالاسم: ${name}` : ''}${phone ? `\nالهاتف: ${phone}` : ''}\nالرسالة: ${notes}`
-      : `Hello Jedar,${name ? `\nName: ${name}` : ''}${phone ? `\nPhone: ${phone}` : ''}\nMessage: ${notes}`;
+      ? `مرحباً جدار،\nالاسم: ${name}\nالهاتف: ${phone}\nالرسالة: ${notes}`
+      : `Hello Jedar,\nName: ${name}\nPhone: ${phone}\nMessage: ${notes}`;
     recordThenOpen(e.currentTarget,'client',text,`https://wa.me/${selectedOffice.waNumber}?text=${encodeURIComponent(text)}`,ar);
   };
 
@@ -1257,25 +1257,27 @@ function ContactPage({ar, t}) {
           </div>
 
           <form className="contact-form contact-form-simple" onSubmit={handleSubmit}>
-            <small>{ar ? 'يُسجَّل طلبك لدى جدار بدون الحاجة لبيانات عميل، ويفتح واتساب أو البريد مباشرة.' : 'Your request is recorded by Jedar without requiring customer details, then WhatsApp or email opens directly.'}</small>
+            <small>{ar ? 'الاسم ورقم الهاتف مطلوبان. يُسجَّل طلبك لدى جدار ثم يفتح واتساب أو البريد مباشرة.' : 'Name and phone number are required. Your request is recorded by Jedar, then WhatsApp or email opens directly.'}</small>
             <h3>{ar ? 'تواصل سريع' : 'Quick message'}</h3>
             <label>
-              <span>{ar ? 'الاسم (اختياري)' : 'Name (optional)'}</span>
+              <span>{ar ? 'الاسم' : 'Name'}</span>
               <input
                 type="text"
                 name="name"
                 autoComplete="name"
+                required
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder={ar ? 'مثال: أحمد محمد' : 'e.g. Ahmed Mohamed'}
               />
             </label>
             <label>
-              <span>{ar ? 'رقم الهاتف / واتساب (اختياري)' : 'Phone / WhatsApp (optional)'}</span>
+              <span>{ar ? 'رقم الهاتف / واتساب' : 'Phone / WhatsApp'}</span>
               <input
                 type="tel"
                 name="phone"
                 autoComplete="tel"
+                required
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 placeholder="+20 10..."

@@ -1,5 +1,14 @@
 const attempts=new WeakMap();
-export async function recordThenOpen(form,type,text,destination,ar,onWhatsAppSaved) {
+
+function openDestination(destination){
+  if(destination.startsWith('mailto:')){
+    window.location.assign(destination);
+    return;
+  }
+  window.open(destination,'_blank','noopener,noreferrer');
+}
+
+export async function recordThenOpen(form,type,text,destination,ar){
   const previous=attempts.get(form);
   if(previous?.pending)return;
   const id=previous?.text===text ? previous.id : crypto.randomUUID();
@@ -9,13 +18,9 @@ export async function recordThenOpen(form,type,text,destination,ar,onWhatsAppSav
   try{
     const response=await fetch('/api/requests',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,type,text}),signal:AbortSignal.timeout(12000)});
     if(!response.ok || (await response.json()).id!==id)throw Error();
-    if (onWhatsAppSaved && destination.startsWith('https://wa.me/')) {
-      onWhatsAppSaved(destination);
-    } else {
-      window.location.assign(destination);
-    }
+    openDestination(destination);
   }catch{
-    window.alert(ar?'لم تؤكد Google Sheets تسجيل الطلب. بياناتك ما زالت في النموذج. يمكنك إعادة المحاولة.':'Google Sheets did not confirm your request. Your details are still here. Please retry.');
+    window.alert(ar?'لم تؤكد Google Sheets تسجيل الطلب. يمكنك المحاولة مرة أخرى أو التواصل مباشرة.':'Google Sheets did not confirm your request. You can retry or contact us directly.');
   }finally{
     buttons.forEach(b=>b.disabled=false);
     attempts.set(form,{id,text,pending:false});

@@ -538,12 +538,10 @@ function ServiceCatalogue({ar, onSelect}) {
 function ServiceModal({service, ar, onClose}) {
   const dialog = useRef(null);
   const [files, setFiles] = useState([]);
-  const [savedWhatsApp, setSavedWhatsApp] = useState(null);
   const i = ar ? 0 : 1;
 
   useEffect(() => {
     if (service && dialog.current && !dialog.current.open) {
-      setSavedWhatsApp(null);
       setFiles([]);
       dialog.current.showModal();
       dialog.current.scrollTop = 0;
@@ -565,18 +563,19 @@ function ServiceModal({service, ar, onClose}) {
     const text = [
       subject,
       office.name[i],
-      `${ar ? 'الاسم' : 'Name'}: ${data.get('name')}`,
-      `${ar ? 'الهاتف' : 'Phone'}: ${data.get('phone')}`,
+      data.get('name') && `${ar ? 'الاسم' : 'Name'}: ${data.get('name')}`,
+      data.get('phone') && `${ar ? 'الهاتف' : 'Phone'}: ${data.get('phone')}`,
       data.get('scope') && `${scopeLabel}: ${data.get('scope')}`,
       data.get('area') && `${ar ? 'المساحة أو الموقع' : 'Area or location'}: ${data.get('area')}`,
       data.get('notes') && `${ar ? 'تفاصيل المشروع' : 'Project brief'}: ${data.get('notes')}`,
       files.length > 0 && `${ar ? 'ملفات المشروع' : 'Project files'}: ${files.map((file) => file.name + ' (' + file.size + ')').join(', ')}`
     ].filter(Boolean).join('\n');
 
-    const url=event.nativeEvent.submitter?.value === 'email'
+    const submitterValue = event.nativeEvent.submitter?.value;
+    const url=submitterValue === 'email'
       ? `mailto:${company.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`
       : `https://wa.me/${office.waNumber}?text=${encodeURIComponent(text)}`;
-    recordThenOpen(event.currentTarget,'client',text,url,ar,setSavedWhatsApp);
+    recordThenOpen(event.currentTarget,'client',text,url,ar);
   }
 
   return (
@@ -592,8 +591,8 @@ function ServiceModal({service, ar, onClose}) {
             <FiX aria-hidden="true" />
           </button>
         </div>
-        <form className="modal-form enquiry-form" onChange={() => setSavedWhatsApp(null)} onSubmit={sendInquiry}>
-            <small>{ar ? 'يُحفظ طلبك لدى جدار قبل فتح تطبيق التواصل.' : 'Your request is recorded by Jedar before your email or WhatsApp opens.'}</small>
+        <form className="modal-form enquiry-form" onSubmit={sendInquiry}>
+            <small>{ar ? 'يُحفظ طلبك لدى جدار بدون الحاجة لبيانات عميل، ويفتح واتساب أو البريد مباشرة.' : 'Your request is recorded by Jedar without requiring customer details, then email or WhatsApp opens directly.'}</small>
           {service.deliverables?.length > 0 && (
             <details className="enquiry-disclosure">
               <summary>{ar ? 'ما الذي تتضمنه الخدمة؟' : 'What does this service include?'}</summary>
@@ -604,12 +603,12 @@ function ServiceModal({service, ar, onClose}) {
           )}
           <div className="form-row">
             <label>
-              <span>{ar ? 'الاسم الكامل' : 'Full name'}</span>
-              <input type="text" name="name" required autoComplete="name" />
+              <span>{ar ? 'الاسم الكامل (اختياري)' : 'Full name (optional)'}</span>
+              <input type="text" name="name" autoComplete="name" />
             </label>
             <label>
-              <span>{ar ? 'رقم الهاتف أو واتساب' : 'Phone or WhatsApp'}</span>
-              <input type="tel" name="phone" required autoComplete="tel" dir="ltr" />
+              <span>{ar ? 'رقم الهاتف أو واتساب (اختياري)' : 'Phone or WhatsApp (optional)'}</span>
+              <input type="tel" name="phone" autoComplete="tel" dir="ltr" />
             </label>
           </div>
           <label>
@@ -648,10 +647,6 @@ function ServiceModal({service, ar, onClose}) {
             <button type="submit" value="whatsapp" className="btn-primary"><FaWhatsapp aria-hidden="true" />{ar ? 'متابعة عبر واتساب' : 'Continue in WhatsApp'}</button>
             <button type="submit" value="email" className="btn-outline"><FiMail aria-hidden="true" />{ar ? 'متابعة عبر البريد' : 'Continue by email'}</button>
           </div>
-          {savedWhatsApp && <p role="status">
-              {ar ? 'تم تسجيل طلبك. ' : 'Your request has been saved. '}
-              <a className="btn-primary" href={savedWhatsApp}>{ar ? 'افتح واتساب' : 'Open WhatsApp'}</a>
-            </p>}
           </form>
       </div>
     </dialog>
@@ -1202,7 +1197,6 @@ function CareersPage({ar, t, onNavigate, onSelectRole}) {
 }
 
 function ContactPage({ar, t}) {
-  const [savedWhatsApp, setSavedWhatsApp] = useState(null);
   const i = ar ? 0 : 1;
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
@@ -1212,9 +1206,9 @@ function ContactPage({ar, t}) {
     e.preventDefault();
     const selectedOffice = company.offices[0];
     const text = ar
-      ? `مرحباً جدار،\nالاسم: ${name}\nالهاتف: ${phone}\nالرسالة: ${notes}`
-      : `Hello Jedar,\nName: ${name}\nPhone: ${phone}\nMessage: ${notes}`;
-    recordThenOpen(e.currentTarget,'client',text,`https://wa.me/${selectedOffice.waNumber}?text=${encodeURIComponent(text)}`,ar,setSavedWhatsApp);
+      ? `مرحباً جدار،${name ? `\nالاسم: ${name}` : ''}${phone ? `\nالهاتف: ${phone}` : ''}\nالرسالة: ${notes}`
+      : `Hello Jedar,${name ? `\nName: ${name}` : ''}${phone ? `\nPhone: ${phone}` : ''}\nMessage: ${notes}`;
+    recordThenOpen(e.currentTarget,'client',text,`https://wa.me/${selectedOffice.waNumber}?text=${encodeURIComponent(text)}`,ar);
   };
 
   return (
@@ -1262,28 +1256,26 @@ function ContactPage({ar, t}) {
             </div>
           </div>
 
-          <form className="contact-form contact-form-simple" onChange={() => setSavedWhatsApp(null)} onSubmit={handleSubmit}>
-            <small>{ar ? 'يُحفظ طلبك لدى جدار قبل فتح تطبيق التواصل.' : 'Your request is recorded by Jedar before your WhatsApp opens.'}</small>
+          <form className="contact-form contact-form-simple" onSubmit={handleSubmit}>
+            <small>{ar ? 'يُسجَّل طلبك لدى جدار بدون الحاجة لبيانات عميل، ويفتح واتساب أو البريد مباشرة.' : 'Your request is recorded by Jedar without requiring customer details, then WhatsApp or email opens directly.'}</small>
             <h3>{ar ? 'تواصل سريع' : 'Quick message'}</h3>
             <label>
-              <span>{ar ? 'الاسم' : 'Name'}</span>
+              <span>{ar ? 'الاسم (اختياري)' : 'Name (optional)'}</span>
               <input
                 type="text"
                 name="name"
                 autoComplete="name"
-                required
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder={ar ? 'مثال: أحمد محمد' : 'e.g. Ahmed Mohamed'}
               />
             </label>
             <label>
-              <span>{ar ? 'رقم الهاتف / واتساب' : 'Phone / WhatsApp'}</span>
+              <span>{ar ? 'رقم الهاتف / واتساب (اختياري)' : 'Phone / WhatsApp (optional)'}</span>
               <input
                 type="tel"
                 name="phone"
                 autoComplete="tel"
-                required
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 placeholder="+20 10..."
@@ -1304,10 +1296,6 @@ function ContactPage({ar, t}) {
               <FiSend aria-hidden="true" />
               {ar ? 'إرسال عبر واتساب' : 'Send via WhatsApp'}
             </button>
-            {savedWhatsApp && <p role="status">
-              {ar ? 'تم تسجيل طلبك. ' : 'Your request has been saved. '}
-              <a className="btn-primary" href={savedWhatsApp}>{ar ? 'افتح واتساب' : 'Open WhatsApp'}</a>
-            </p>}
           </form>
         </div>
       </section>

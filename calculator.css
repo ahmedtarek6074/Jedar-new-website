@@ -1391,3 +1391,6 @@
   .calc-stage .calc-field.is-invalid input[type="tel"] { background: #2c1d1b; border-color: #b05648; color: #fff; box-shadow: 0 0 0 3px rgba(200, 80, 64, 0.15); }
   .calc-stage .calc-field-error { color: #f0a99f !important; }
 }
+
+.calc-lead-simple { display: flex; justify-content: flex-end; }
+@media print { .calc-lead-simple { display:none !important; } }

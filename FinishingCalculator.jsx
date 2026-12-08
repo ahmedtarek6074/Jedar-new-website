@@ -234,6 +234,20 @@ const CURTAINS = [
   {value: 58000, name: ['ستائر كهربائية سمارت', 'Smart motorised curtains'], detail: ['موتور + ريموت + تكامل مع السمارت، مجاري مخفية.', 'Motor, remote and smart integration with concealed tracks.']}
 ];
 
+const PHONE_COUNTRIES = [
+  {code: '+20', name: ['مصر', 'Egypt'], placeholder: '01012345678', flag: '🇪🇬'},
+  {code: '+966', name: ['السعودية', 'Saudi Arabia'], placeholder: '0553959269', flag: '🇸🇦'},
+  {code: '+971', name: ['الإمارات', 'United Arab Emirates'], placeholder: '0501234567', flag: '🇦🇪'},
+  {code: '+974', name: ['قطر', 'Qatar'], placeholder: '55123456', flag: '🇶🇦'},
+  {code: '+965', name: ['الكويت', 'Kuwait'], placeholder: '51234567', flag: '🇰🇼'},
+  {code: '+973', name: ['البحرين', 'Bahrain'], placeholder: '36001234', flag: '🇧🇭'},
+  {code: '+968', name: ['عُمان', 'Oman'], placeholder: '91234567', flag: '🇴🇲'},
+  {code: '+962', name: ['الأردن', 'Jordan'], placeholder: '791234567', flag: '🇯🇴'},
+  {code: '+964', name: ['العراق', 'Iraq'], placeholder: '7701234567', flag: '🇮🇶'},
+  {code: '+1', name: ['الولايات المتحدة / كندا', 'United States / Canada'], placeholder: '2025550123', flag: '🇺🇸'},
+  {code: '+44', name: ['المملكة المتحدة', 'United Kingdom'], placeholder: '2012345678', flag: '🇬🇧'}
+];
+
 const SPACE_PRESETS = {
   apartment: [
     {name: ['الريسبشن والطعام', 'Living & dining'], area: 50, floor: 'porcelain', wall: 'paint-decor', ceiling: 'gypsum'},
@@ -338,6 +352,14 @@ function isValidPhone(raw) {
   return false;
 }
 
+function composePhone(raw, countryCode = '+20') {
+  let value = String(raw || '').trim().replace(/[\s().-]/g, '');
+  if (!value) return '';
+  if (value.startsWith('+') || value.startsWith('00')) return value;
+  if (value.startsWith('0')) value = value.slice(1);
+  return `${countryCode}${value}`;
+}
+
 export function CalculatorPage({ar}) {
   const i = ar ? 0 : 1;
   const [step, setStep] = useState(1);
@@ -364,6 +386,7 @@ export function CalculatorPage({ar}) {
   const [decorPackage, setDecorPackage] = useState(false);
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
+  const [phoneCountry, setPhoneCountry] = useState('+20');
   const [fieldErrors, setFieldErrors] = useState({name: '', phone: ''});
   const [status, setStatus] = useState({state: 'idle', message: ''});
   const [report, setReport] = useState(null);
@@ -376,6 +399,7 @@ export function CalculatorPage({ar}) {
   const condition = CONDITIONS.find((item) => item.id === conditionId) || CONDITIONS[1];
   const floor = FLOORS.find((item) => item.id === floorId) || FLOORS[1];
   const tier = TIERS.find((item) => item.id === tierId) || TIERS[1];
+  const selectedPhoneCountry = PHONE_COUNTRIES.find((country) => country.code === phoneCountry) || PHONE_COUNTRIES[0];
 
   useEffect(() => {
     setCityIndex(0);
@@ -465,7 +489,7 @@ export function CalculatorPage({ar}) {
     const lines = [
       ar ? 'طلب حاسبة تشطيب — JEDAR' : 'JEDAR finishing estimate request',
       `${ar ? 'الاسم' : 'Name'}: ${name}`,
-      `${ar ? 'الهاتف' : 'Phone'}: ${phone}`,
+      `${ar ? 'الهاتف' : 'Phone'}: ${composePhone(phone, phoneCountry)}`,
       `${ar ? 'الموقع' : 'Location'}: ${place}`,
       `${ar ? 'الوحدة' : 'Unit'}: ${unit.name[i]} — ${area} ${ar ? 'م²' : 'm²'}`,
       `${ar ? 'حالة التسليم' : 'Handover condition'}: ${condition.name[i]}`,
@@ -512,7 +536,7 @@ export function CalculatorPage({ar}) {
     event?.preventDefault();
     const nextErrors = {
       name: isValidName(name) ? '' : (ar ? 'اكتب الاسم بالكامل (3 أحرف على الأقل، بدون أرقام).' : 'Enter your full name (at least 3 letters, no numbers).'),
-      phone: isValidPhone(phone) ? '' : (ar ? 'أدخل رقم موبايل صحيح مثل 01012345678 أو +201012345678.' : 'Enter a valid mobile number, e.g. 01012345678 or +201012345678.')
+      phone: isValidPhone(composePhone(phone, phoneCountry)) ? '' : (ar ? 'أدخل رقم موبايل صحيح مع كود البلد، مثل 01012345678 أو +201012345678.' : 'Enter a valid mobile number with country code, e.g. 01012345678 or +201012345678.')
     };
     setFieldErrors(nextErrors);
     if (nextErrors.name || nextErrors.phone) {
@@ -523,7 +547,7 @@ export function CalculatorPage({ar}) {
     }
     setStatus({state: 'idle', message: ''});
     leadIdRef.current = crypto.randomUUID();
-    setReport({...totals, name: name.trim(), phone: phone.trim()});
+    setReport({...totals, name: name.trim(), phone: composePhone(phone, phoneCountry)});
     setCalculated(true);
     await saveLead();
     window.setTimeout(() => reportRef.current?.scrollIntoView({behavior: 'smooth', block: 'start'}), 80);
@@ -578,7 +602,7 @@ export function CalculatorPage({ar}) {
   const visitUrl = `https://wa.me/${company.offices[0].waNumber}?text=${encodeURIComponent(visitMessage)}`;
 
   return (
-    <>
+    <div className="calc-root" dir={ar ? 'rtl' : 'ltr'} lang={ar ? 'ar' : 'en'}>
       <section className="calc-hero">
         <img src={heroPhoto} alt="" className="calc-hero-img" />
         <div className="wrap calc-hero-inner">
@@ -842,13 +866,27 @@ export function CalculatorPage({ar}) {
                 </label>
                 <label className={`calc-field${fieldErrors.phone ? ' is-invalid' : ''}`}>
                   <span>{ar ? 'الهاتف / واتساب *' : 'Phone / WhatsApp *'}</span>
-                  <input
-                    type="tel" name="phone" id="calc-phone" autoComplete="tel" inputMode="tel" dir="ltr" maxLength={20}
-                    value={phone} placeholder="01012345678" required
-                    aria-invalid={fieldErrors.phone ? 'true' : 'false'}
-                    aria-describedby={fieldErrors.phone ? 'calc-phone-error' : undefined}
-                    onChange={(event) => {setPhone(event.target.value); if (fieldErrors.phone) setFieldErrors((current) => ({...current, phone: ''}));}}
-                  />
+                  <div className="calc-phone-row">
+                    <select
+                      name="phone-country" id="calc-phone-country"
+                      aria-label={ar ? 'كود البلد' : 'Country code'}
+                      value={phoneCountry}
+                      onChange={(event) => {setPhoneCountry(event.target.value); if (fieldErrors.phone) setFieldErrors((current) => ({...current, phone: ''}));}}
+                    >
+                      {PHONE_COUNTRIES.map((country) => (
+                        <option key={country.code + country.name[1]} value={country.code}>
+                          {country.flag ? `${country.flag} ` : ''}{country.name[i]} ({country.code})
+                        </option>
+                      ))}
+                    </select>
+                    <input
+                      type="tel" name="phone" id="calc-phone" autoComplete="tel" inputMode="tel" dir="ltr" maxLength={20}
+                      value={phone} placeholder={selectedPhoneCountry.placeholder} required
+                      aria-invalid={fieldErrors.phone ? 'true' : 'false'}
+                      aria-describedby={fieldErrors.phone ? 'calc-phone-error' : undefined}
+                      onChange={(event) => {setPhone(event.target.value); if (fieldErrors.phone) setFieldErrors((current) => ({...current, phone: ''}));}}
+                    />
+                  </div>
                   {fieldErrors.phone && <small className="calc-field-error" id="calc-phone-error" role="alert">{fieldErrors.phone}</small>}
                 </label>
                 <button type="submit" className="calc-btn primary" disabled={status.state === 'saving'}>
@@ -974,6 +1012,6 @@ export function CalculatorPage({ar}) {
           </div>
         </section>
       )}
-    </>
+    </div>
   );
 }

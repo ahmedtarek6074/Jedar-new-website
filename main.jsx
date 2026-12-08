@@ -1392,7 +1392,7 @@ function App() {
         {page === 'services' && (
           <ServicesPage ar={ar} t={t} onNavigate={navigate} onSelectService={selectService} />
         )}
-        {page === 'calculator' && <CalculatorPage ar={ar} />}
+        {page === 'calculator' && <CalculatorPage ar={true} />}
         {page === 'projects' && (
           <ProjectsPage ar={ar} t={t} onNavigate={navigate} onSelectProject={setSelectedProject} />
         )}

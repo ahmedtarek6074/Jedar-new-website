@@ -318,7 +318,7 @@ function OptionSelect({label, value, onChange, options, ar, hint}) {
   return (
     <label className="calc-field">
       <span>{label}</span>
-      <select value={value} onChange={(event) => onChange(event.target.value)}>
+      <select value={value} onChange={(event) => onChange(event.target.value)} aria-label={label}>
         {options.map((option) => (
           <option key={String(option.value)} value={option.value}>{option.name[ar ? 0 : 1]}</option>
         ))}
@@ -659,19 +659,19 @@ export function CalculatorPage({ar}) {
               <div className="calc-grid-3">
                 <label className="calc-field">
                   <span>{ar ? 'المحافظة / الإقليم' : 'Governorate / region'}</span>
-                  <select value={govId} onChange={(event) => setGovId(event.target.value)}>
+                  <select value={govId} onChange={(event) => setGovId(event.target.value)} aria-label={ar ? 'المحافظة / الإقليم' : 'Governorate / region'}>
                     {GOVERNORATES.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}
                   </select>
                 </label>
                 <label className="calc-field">
                   <span>{ar ? 'المدينة / المنطقة' : 'City / area'}</span>
-                  <select value={cityIndex} onChange={(event) => setCityIndex(Number(event.target.value))}>
+                  <select value={cityIndex} onChange={(event) => setCityIndex(Number(event.target.value))} aria-label={ar ? 'المدينة / المنطقة' : 'City / area'}>
                     {gov.cities.map((city, index) => <option key={city[1]} value={index}>{city[i]}</option>)}
                   </select>
                 </label>
                 <label className="calc-field">
                   <span>{ar ? 'تصنيف الوحدة' : 'Unit type'}</span>
-                  <select value={unitId} onChange={(event) => chooseUnit(event.target.value)}>
+                  <select value={unitId} onChange={(event) => chooseUnit(event.target.value)} aria-label={ar ? 'تصنيف الوحدة' : 'Unit type'}>
                     {UNITS.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}
                   </select>
                 </label>
@@ -686,6 +686,7 @@ export function CalculatorPage({ar}) {
                   <input
                     type="number" inputMode="numeric" name="area" id="calc-area"
                     min={10} step={1} value={area} required
+                    aria-label={ar ? 'إجمالي المساحة التقريبية بالمتر المربع' : 'Approximate total area in square metres'}
                     placeholder={ar ? 'مثال: 120' : 'e.g. 120'}
                     aria-describedby="calc-area-hint"
                     onChange={(event) => {setArea(event.target.value); setReport(null);}}
@@ -750,9 +751,9 @@ export function CalculatorPage({ar}) {
                       <button type="button" className="calc-icon-btn" aria-label={ar ? 'حذف الفراغ' : 'Remove room'} onClick={() => removeSpace(space.id)} disabled={spaces.length <= 1}><FiTrash2 aria-hidden="true" /></button>
                     </div>
                     <div className="calc-space-grid">
-                      <label className="calc-field"><span>{ar ? 'الأرضيات' : 'Floor'}</span><select value={space.floor} onChange={(event) => updateSpace(space.id, 'floor', event.target.value)}>{FLOOR_FINISHES.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select></label>
-                      <label className="calc-field"><span>{ar ? 'الحوائط' : 'Walls'}</span><select value={space.wall} onChange={(event) => updateSpace(space.id, 'wall', event.target.value)}>{(isWetSpace(space) ? WET_WALL_FINISHES : WALL_FINISHES).map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select><small>{ar ? (isWetSpace(space) ? 'مطبخ/حمام: بورسلين أو رخام أو سيراميك — بدون دهانات.' : 'دهانات فقط.') : (isWetSpace(space) ? 'Kitchen/bath: porcelain, marble or ceramic — no paint.' : 'Paint only.')}</small></label>
-                      <label className="calc-field"><span>{ar ? 'السقف والإضاءة' : 'Ceiling & lighting'}</span><select value={space.ceiling} onChange={(event) => updateSpace(space.id, 'ceiling', event.target.value)}>{CEILING_FINISHES.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select><small>{CEILING_FINISHES.find((item) => item.id === space.ceiling)?.hint?.[i]}</small></label>
+                      <label className="calc-field"><span>{ar ? 'الأرضيات' : 'Floor'}</span><select value={space.floor} onChange={(event) => updateSpace(space.id, 'floor', event.target.value)} aria-label={ar ? 'أرضيات الفراغ' : 'Room floor'}>{FLOOR_FINISHES.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select></label>
+                      <label className="calc-field"><span>{ar ? 'الحوائط' : 'Walls'}</span><select value={space.wall} onChange={(event) => updateSpace(space.id, 'wall', event.target.value)} aria-label={ar ? 'حوائط الفراغ' : 'Room walls'}>{(isWetSpace(space) ? WET_WALL_FINISHES : WALL_FINISHES).map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select><small>{ar ? (isWetSpace(space) ? 'مطبخ/حمام: بورسلين أو رخام أو سيراميك — بدون دهانات.' : 'دهانات فقط.') : (isWetSpace(space) ? 'Kitchen/bath: porcelain, marble or ceramic — no paint.' : 'Paint only.')}</small></label>
+                      <label className="calc-field"><span>{ar ? 'السقف والإضاءة' : 'Ceiling & lighting'}</span><select value={space.ceiling} onChange={(event) => updateSpace(space.id, 'ceiling', event.target.value)} aria-label={ar ? 'سقف وإضاءة الفراغ' : 'Room ceiling and lighting'}>{CEILING_FINISHES.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select><small>{CEILING_FINISHES.find((item) => item.id === space.ceiling)?.hint?.[i]}</small></label>
                     </div>
                   </article>
                 ))}
@@ -772,7 +773,7 @@ export function CalculatorPage({ar}) {
                   <h3>{ar ? 'وحدات المطبخ' : 'Kitchen units'}</h3>
                   <label className="calc-field">
                     <span>{ar ? 'خامة الوحدات' : 'Unit material'}</span>
-                    <select value={kitchenMaterial} onChange={(event) => {setKitchenMaterial(Number(event.target.value)); setReport(null);}}>{KITCHEN_MATERIALS.map((item) => <option key={item.value} value={item.value}>{item.name[i]}</option>)}</select>
+                    <select value={kitchenMaterial} onChange={(event) => {setKitchenMaterial(Number(event.target.value)); setReport(null);}} aria-label={ar ? 'خامة وحدات المطبخ' : 'Kitchen unit material'}>{KITCHEN_MATERIALS.map((item) => <option key={item.value} value={item.value}>{item.name[i]}</option>)}</select>
                     <small>{KITCHEN_MATERIALS.find((item) => item.value === kitchenMaterial)?.detail[i]}</small>
                   </label>
                   {calculated && totals.kitchenMeters > 0 && <div className="calc-price-line"><b>≈ {money(kitchenMaterial, ar)}</b> {ar ? 'ج.م / م.ط تقريبي' : 'EGP / lm approx.'}</div>}
@@ -783,6 +784,7 @@ export function CalculatorPage({ar}) {
                     <div className="calc-number-row">
                       <input
                         type="number" inputMode="decimal" name="kitchen-meters" min={0} step={0.1}
+                        aria-label={ar ? 'الأمتار الطولية للمطبخ' : 'Kitchen linear metres'}
                         value={kitchenMeters}
                         placeholder={ar ? 'اكتب العدد — مثال: 4.5' : 'Type a number — e.g. 4.5'}
                         onChange={(event) => {setKitchenMeters(event.target.value); setReport(null);}}
@@ -798,7 +800,7 @@ export function CalculatorPage({ar}) {
                   <h3>{ar ? 'أسطح العمل والأحجار' : 'Countertops & stone'}</h3>
                   <label className="calc-field">
                     <span>{ar ? 'سطح العمل (Countertop)' : 'Countertop material'}</span>
-                    <select value={counterMaterial} onChange={(event) => {setCounterMaterial(event.target.value); setReport(null);}}>{COUNTER_MATERIALS.map((item) => <option key={item.value} value={item.value}>{item.name[i]}</option>)}</select>
+                    <select value={counterMaterial} onChange={(event) => {setCounterMaterial(event.target.value); setReport(null);}} aria-label={ar ? 'سطح العمل' : 'Countertop material'}>{COUNTER_MATERIALS.map((item) => <option key={item.value} value={item.value}>{item.name[i]}</option>)}</select>
                     <small>{activeCounter.detail[i]}</small>
                   </label>
                   {calculated && totals.kitchenMeters > 0 && <div className="calc-price-line"><b>≈ {money(activeCounter.rate, ar)}</b> {ar ? 'ج.م / م² تقريبي' : 'EGP / m² approx.'} <span>· {money(totals.kitchenMeters * 0.7, ar)} {ar ? 'م²' : 'm²'}</span></div>}
@@ -857,6 +859,7 @@ export function CalculatorPage({ar}) {
                   <span>{ar ? 'الاسم بالكامل *' : 'Full name *'}</span>
                   <input
                     type="text" name="name" id="calc-name" autoComplete="name" maxLength={80} minLength={3}
+                    aria-label={ar ? 'الاسم بالكامل' : 'Full name'}
                     value={name} placeholder={ar ? 'مثال: م. أحمد محمود' : 'e.g. Ahmed Mahmoud'} required
                     aria-invalid={fieldErrors.name ? 'true' : 'false'}
                     aria-describedby={fieldErrors.name ? 'calc-name-error' : undefined}
@@ -881,6 +884,7 @@ export function CalculatorPage({ar}) {
                     </select>
                     <input
                       type="tel" name="phone" id="calc-phone" autoComplete="tel" inputMode="tel" dir="ltr" maxLength={20}
+                      aria-label={ar ? 'رقم الهاتف أو واتساب' : 'Phone or WhatsApp'}
                       value={phone} placeholder={selectedPhoneCountry.placeholder} required
                       aria-invalid={fieldErrors.phone ? 'true' : 'false'}
                       aria-describedby={fieldErrors.phone ? 'calc-phone-error' : undefined}

@@ -78,7 +78,7 @@ export function AboutPage({ar, onNavigate}) {
         <div>
           <span className="kicker">{ar ? 'طريقة العمل' : 'Our approach'}</span>
           <h2>{ar ? 'من قراءة الموقع إلى التسليم' : 'From the first visit to handover'}</h2>
-          <a href="#services" className="text-link">{ar ? 'استكشف خدماتنا' : 'Explore our services'}<FiArrowUpRight className="flip-rtl" aria-hidden="true" /></a>
+          <a href="/services" className="text-link">{ar ? 'استكشف خدماتنا' : 'Explore our services'}<FiArrowUpRight className="flip-rtl" aria-hidden="true" /></a>
         </div>
         <ol className="process-stages">
           {stages.map(stage => <li key={stage.title[1]}><h3>{stage.title[i]}</h3><p>{stage.body[i]}</p></li>)}
@@ -109,7 +109,7 @@ export function CareersHeader({ar}) {
           <img src={teamCover} alt={ar ? 'بيئة عمل مستودع ومشرفة في مكتب جدار' : 'A tidy, well-lit studio workspace at Jedar'} loading="lazy" />
           <div className="careers-join-copy">
             <span className="kicker kicker-light">{ar ? 'انضم إلينا' : 'Join the team'}</span>
-            <h2>{ar ? 'اعمل مع فريق واحد من الفكرة إلى الموقع' : 'Work with one team from concept to site'}</h2>
+            <h1>{ar ? 'اعمل مع فريق واحد من الفكرة إلى الموقع' : 'Work with one team from concept to site'}</h1>
             <p>{ar ? 'معماريون ومهندسون إنشائيون وMEP ومتخصصو BIM ومشرفو تنفيذ يعملون على نفس المشروع، من أول رسمة حتى التسليم، في بيئة عمل مفتوحة ومرنة.' : 'Architects, structural and MEP engineers, BIM specialists and site supervisors working on the same project, from first drawing to handover, in an open and collaborative studio.'}</p>
           </div>
         </div>

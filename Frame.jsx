@@ -21,7 +21,7 @@ const networks = [
 export function Brand({name, onNavigate}) {
   const filter = useId().replace(/:/g, '');
   return (
-    <a className="brand" href="#home" aria-label={name} onClick={(e) => {e.preventDefault(); onNavigate('home');}}>
+    <a className="brand" href="/" aria-label={name} onClick={(e) => {e.preventDefault(); onNavigate('home');}}>
       <svg viewBox="198 598 1070 375" aria-hidden="true">
         <defs>
           <filter id={filter} colorInterpolationFilters="sRGB">
@@ -74,6 +74,10 @@ export function Header({ar, t, page, onNavigate, onLanguage}) {
     ['projects', t.projects, FiGrid],
     ['careers', t.careers, FiBriefcase]
   ];
+  // The desktop header already shows a "Get in Touch" button, but the mobile
+  // drawer needs an explicit Contact link so it is reachable there too.
+  const drawerItems = [...items, ['contact', t.contact, FiMail]];
+  const hrefFor = (id) => (id === 'home' ? '/' : `/${id}`);
 
   const solid = page !== 'home' || scrolled;
 
@@ -90,7 +94,7 @@ export function Header({ar, t, page, onNavigate, onLanguage}) {
           {items.map(([id, label]) => (
             <a
               key={id}
-              href={`#${id}`}
+              href={hrefFor(id)}
               aria-current={page === id ? 'page' : undefined}
               className={page === id ? 'is-active' : undefined}
               onClick={(e) => {e.preventDefault(); go(id);}}
@@ -102,7 +106,7 @@ export function Header({ar, t, page, onNavigate, onLanguage}) {
         <div className="tools">
           <a
             className="header-cta"
-            href="#contact"
+            href="/contact"
             onClick={(e) => {e.preventDefault(); go('contact');}}
           >
             {t.contact}
@@ -151,9 +155,9 @@ export function Header({ar, t, page, onNavigate, onLanguage}) {
             </button>
           </div>
           <nav aria-label={t.nav}>
-            {items.map(([id, label, Icon]) => (
+            {drawerItems.map(([id, label, Icon]) => (
               <a
-                href={`#${id}`}
+                href={hrefFor(id)}
                 key={id}
                 aria-current={page === id ? 'page' : undefined}
                 onClick={(e) => {e.preventDefault(); go(id);}}
@@ -226,7 +230,7 @@ export function CtaBanner({ar, onNavigate}) {
         </div>
         <a
           className="cta-btn"
-          href="#contact"
+          href="/contact"
           onClick={(e) => {e.preventDefault(); onNavigate('contact');}}
         >
           {ar ? 'اطلب استشارة' : 'Get in Touch'}
@@ -269,7 +273,7 @@ export function Footer({ar, t, onNavigate}) {
             ].map(([id, label]) => (
               <a
                 key={id}
-                href={`#${id}`}
+                href={id === 'home' ? '/' : `/${id}`}
                 onClick={(e) => {e.preventDefault(); onNavigate(id);}}
               >
                 {label}

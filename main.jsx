@@ -41,6 +41,15 @@ const words = {
     filter: 'تصفية حسب البلد',
     categoryFilter: 'نوع العمل',
     description: 'تقدّم جدار خدمات تصميم وهندسة متكاملة تشمل العمارة، التصميم الداخلي، اللاندسكيب، الهندسة الإنشائية والميكانيكية والكهربائية، وخدمات BIM.',
+    pageDescriptions: {
+      home: 'جدار مكتب هندسي للتصميم المعماري والإنشائي والتشطيب وتنسيق BIM في مصر والخليج. تصفح مشاريعنا واحسب تكلفة التشطيب.',
+      about: 'تعرّف على جدار: فريق من المعماريين والمهندسين ومشرفي التنفيذ في دمياط الجديدة والقاهرة وجدة، من الفكرة حتى التسليم.',
+      services: 'خدمات جدار: تصميم معماري وداخلي، هندسة إنشائية وMEP، تنسيق BIM، تنفيذ وإشراف، وتشطيبات Fit-Out في مصر والخليج.',
+      calculator: 'احسب تكلفة تشطيب وحدتك تقريبًا حسب المساحة والباقة ومستوى BIM، مع مقايسة تفصيلية ومعاينة مجانية من جدار.',
+      projects: 'معرض مشاريع جدار: واجهات، مكاتب، مطاعم وكافيهات، سكني، وBIM وMEP في مصر والسعودية والإمارات والخليج.',
+      careers: 'انضم إلى فريق جدار: وظائف للمعماريين والمهندسين الإنشائيين وMEP وBIM ومشرفي التنفيذ في مصر والسعودية.',
+      contact: 'تواصل مع جدار في القاهرة الجديدة أو دمياط الجديدة أو جدة، عبر واتساب أو الهاتف أو البريد الإلكتروني.'
+    },
     whatsapp: 'واتساب',
     egypt: 'مصر',
     saudi: 'السعودية',
@@ -60,6 +69,15 @@ const words = {
     filter: 'Filter by country',
     categoryFilter: 'Type of work',
     description: 'Jedar provides integrated design and engineering services across architecture, interior design, landscape, structural, MEP, and BIM coordination.',
+    pageDescriptions: {
+      home: 'Jedar is an architecture and engineering practice for design, construction, fit-out and BIM coordination across Egypt and the Gulf. Explore projects and estimate finishing costs.',
+      about: 'Meet Jedar: architects, engineers and site supervisors in New Damietta, New Cairo and Jeddah, working from concept to handover.',
+      services: 'Jedar services: architecture and interior design, structural and MEP engineering, BIM coordination, construction supervision and turnkey fit-out.',
+      calculator: 'Estimate your finishing cost by area, package and BIM level, with a detailed breakdown and a free site inspection from Jedar.',
+      projects: 'Jedar portfolio: facades, workplaces, cafés and restaurants, residential work, BIM and MEP across Egypt, Saudi Arabia, the UAE and the Gulf.',
+      careers: 'Join Jedar: roles for architects, structural and MEP engineers, BIM specialists and site supervisors in Egypt and Saudi Arabia.',
+      contact: 'Contact Jedar in New Cairo, New Damietta or Jeddah by WhatsApp, phone or email.'
+    },
     whatsapp: 'WhatsApp',
     egypt: 'Egypt',
     saudi: 'Saudi Arabia',
@@ -161,15 +179,22 @@ const SERVICE_GROUPS = [
 
 const photos = import.meta.glob('./assets/*.{jpeg,jpg,webp}', {eager: true, import: 'default'});
 
-function readHashPage() {
-  const raw = window.location.hash.replace('#', '').trim().toLowerCase();
-  return PAGES.includes(raw) ? raw : 'home';
+function readPageFromLocation() {
+  // Prefer clean paths (/about, /projects) and keep old #hash links working.
+  const path = window.location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+  if (PAGES.includes(path)) return path;
+  const hash = window.location.hash.replace('#', '').trim().toLowerCase();
+  return PAGES.includes(hash) ? hash : 'home';
+}
+
+function pagePath(page) {
+  return page === 'home' ? '/' : `/${page}`;
 }
 
 function PageHero({kicker, title, lead, photo}) {
   return (
     <section className="page-hero">
-      <img src={photos[`./assets/${photo}`]} alt="" className="page-hero-img" />
+      <img src={photos[`./assets/${photo}`]} alt={title} className="page-hero-img" />
       <div className="wrap page-hero-inner">
         <span className="kicker kicker-light">{kicker}</span>
         <h1>{title}</h1>
@@ -357,7 +382,7 @@ function ProjectGallery({project, ar}) {
               className={n === index ? 'is-active' : undefined}
               onClick={() => setIndex(n)}
             >
-              <img src={image.src} alt="" loading="lazy" decoding="async" />
+              <img src={image.src} alt={`${title} — ${ar ? 'صورة' : 'image'} ${n + 1}`} loading="lazy" decoding="async" />
             </button>
           ))}
         </div>
@@ -838,11 +863,11 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
                 : 'An engineering practice across Egypt and the Gulf uniting architectural creativity, structural rigor and build quality.'}
             </p>
             <div className="hero-actions">
-              <a href="#projects" onClick={(e) => {e.preventDefault(); onNavigate('projects');}}>
+              <a href="/projects" onClick={(e) => {e.preventDefault(); onNavigate('projects');}}>
                 {ar ? 'استعرض مشاريعنا' : 'Explore Projects'}
                 <FiChevronRight className="flip-rtl" aria-hidden="true" />
               </a>
-              <a href="#contact" onClick={(e) => {e.preventDefault(); onNavigate('contact');}}>
+              <a href="/contact" onClick={(e) => {e.preventDefault(); onNavigate('contact');}}>
                 {ar ? 'اطلب استشارة' : 'Request Consultation'}
                 <FiChevronRight className="flip-rtl" aria-hidden="true" />
               </a>
@@ -897,7 +922,7 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
             <p>{company.about.body[i]}</p>
             <a
               className="text-link"
-              href="#about"
+              href="/about"
               onClick={(e) => {e.preventDefault(); onNavigate('about');}}
             >
               {ar ? 'تعرّف على منهجية جدار' : 'Read our story'}
@@ -919,7 +944,7 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
             </div>
             <a
               className="text-link"
-              href="#services"
+              href="/services"
               onClick={(e) => {e.preventDefault(); onNavigate('services');}}
             >
               {ar ? 'تفاصيل الخدمات' : 'Explore services'}
@@ -938,7 +963,7 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
           </div>
           <a
             className="text-link"
-            href="#projects"
+            href="/projects"
             onClick={(e) => {e.preventDefault(); onNavigate('projects');}}
           >
             {ar ? 'تصفّح المعرض الكامل' : 'View full portfolio'}
@@ -976,7 +1001,7 @@ function HomePage({ar, t, onNavigate, onSelectProject, onSelectService}) {
               {partner.logo && (
                 <img
                   src={partner.logo}
-                  alt=""
+                  alt={partner.name[i]}
                   loading="lazy"
                   decoding="async"
                   onError={(event) => { event.currentTarget.style.display = 'none'; }}
@@ -1310,7 +1335,7 @@ function App() {
     try {return localStorage.getItem('jedar-lang') === 'ar' ? 'ar' : 'en';}
     catch {return 'en';}
   });
-  const [page, setPage] = useState(readHashPage);
+  const [page, setPage] = useState(readPageFromLocation);
   const [selectedProject, setSelectedProject] = useState(null);
   const [selectedService, setSelectedService] = useState(null);
   const [selectedRole, setSelectedRole] = useState(null);
@@ -1319,29 +1344,43 @@ function App() {
   const t = words[lang];
 
   useEffect(() => {
-    const onHashChange = () => {
-      const nextPage = readHashPage();
+    const onLocationChange = () => {
+      const nextPage = readPageFromLocation();
       setPage(nextPage);
       window.scrollTo({top: 0, behavior: 'auto'});
-      trackPageView(window.location.pathname + '#' + nextPage);
+      trackPageView(pagePath(nextPage));
     };
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
+    window.addEventListener('popstate', onLocationChange);
+    window.addEventListener('hashchange', onLocationChange);
+    return () => {
+      window.removeEventListener('popstate', onLocationChange);
+      window.removeEventListener('hashchange', onLocationChange);
+    };
   }, []);
 
   useEffect(() => {
     initAnalytics();
-    trackPageView(window.location.pathname + '#' + readHashPage());
+    trackPageView(pagePath(readPageFromLocation()));
+  }, []);
+
+  // Normalise old #page links (e.g. /#about) to clean paths on first load.
+  useEffect(() => {
+    const hash = window.location.hash.replace('#', '').trim().toLowerCase();
+    const path = window.location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+    if (PAGES.includes(hash) && !PAGES.includes(path)) {
+      window.history.replaceState({page: hash}, '', pagePath(hash));
+    }
   }, []);
 
   const navigate = (nextPage) => {
     const target = PAGES.includes(nextPage) ? nextPage : 'home';
     setPage(target);
-    if (window.location.hash !== `#${target}`) {
-      window.history.pushState(null, '', `#${target}`);
+    const path = pagePath(target);
+    if (window.location.pathname !== path) {
+      window.history.pushState({page: target}, '', path);
     }
     window.scrollTo({top: 0, behavior: 'auto'});
-    trackPageView(window.location.pathname + '#' + target);
+    trackPageView(path);
   };
 
   const selectService = (service) => {
@@ -1355,8 +1394,20 @@ function App() {
   useLayoutEffect(() => {
     document.documentElement.lang = lang;
     document.documentElement.dir = ar ? 'rtl' : 'ltr';
-    document.title = page === 'home' ? t.brand : `${t[page]} | ${t.brand}`;
-    document.querySelector('meta[name="description"]').content = t.description;
+    const pageTitle = page === 'home' ? t.brand : `${t[page]} | ${t.brand}`;
+    const description = t.pageDescriptions?.[page] || t.description;
+    document.title = pageTitle;
+    document.querySelector('meta[name="description"]').content = description;
+    // Keep canonical and Open Graph URLs in sync with the current clean path.
+    const url = `https://www.jedar-arch.com${pagePath(page)}`;
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.href = url;
+    const ogUrl = document.querySelector('meta[property="og:url"]');
+    if (ogUrl) ogUrl.content = url;
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.content = pageTitle;
+    const ogDescription = document.querySelector('meta[property="og:description"]');
+    if (ogDescription) ogDescription.content = description;
   }, [lang, ar, t, page]);
 
   const switchLanguage = () => {

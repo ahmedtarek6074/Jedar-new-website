@@ -9,9 +9,10 @@
 // Everything is OPTIONAL. If an id is missing/empty the matching tag is simply
 // not loaded and every `track*` call becomes a safe no-op. No invented ids.
 //
-// SPA note: this app uses hash routing. We push `page_view` manually on every
-// `navigate()` + `hashchange`. If you ALSO enable GTM's built-in History-Change
-// trigger or Meta's auto page-view, disable one source to avoid double counting.
+// SPA note: this app uses clean path routing (/about, /projects). We push
+// `page_view` manually on every `navigate()` + popstate/hashchange. If you ALSO
+// enable GTM's built-in History-Change trigger or Meta's auto page-view, disable
+// one source to avoid double counting.
 // ---------------------------------------------------------------------------
 
 const env = (key) => {

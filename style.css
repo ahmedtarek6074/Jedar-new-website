@@ -220,6 +220,8 @@ dialog#site-menu {
   width: min(420px, 92vw);
   height: 100dvh;
   max-height: 100dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 dialog#site-menu::backdrop {
@@ -2051,6 +2053,7 @@ img, picture, svg, video, canvas { max-width: 100%; height: auto; }
     linear-gradient(100deg, rgba(17, 20, 17, 0.9) 12%, rgba(17, 20, 17, 0.55) 48%, rgba(17, 20, 17, 0.1) 100%);
 }
 .careers-join-copy { align-self: center; max-width: 58ch; }
+.careers-join-copy h1,
 .careers-join-copy h2 {
   margin-top: 8px;
   font-size: clamp(26px, 3vw, 42px);
@@ -2159,4 +2162,15 @@ img, picture, svg, video, canvas { max-width: 100%; height: auto; }
   .drawer-end a { font-size: 13px; }
   .drawer .socials { margin-top: 11px; gap: 7px; }
   .drawer .socials a { width: 32px; height: 32px; font-size: 14px; }
+}
+
+/* Drawer actions stack on separate rows so the email never breaks mid-word */
+.drawer-end { display: flex; flex-direction: column; align-items: stretch; }
+.drawer-end > a[href^="mailto:"] { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.drawer .profile-download { width: 100%; justify-content: center; }
+
+/* Calculator: hide floating shortcuts that overlap the fixed bottom dock on phones */
+@media (max-width: 700px) {
+  body:has(.calc-root) .floating-whatsapp,
+  body:has(.calc-root) .quick-scroll { display: none !important; }
 }

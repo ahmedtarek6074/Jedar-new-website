@@ -1,3 +1,9 @@
+/* The calculator is Arabic-first, so keep the site's primary Arabic font even when
+   the page language is switched to English (html:lang(en) otherwise swaps the body font). */
+.calc-root {
+  font-family: "Cairo Variable", "Cairo", Tahoma, Arial, sans-serif;
+}
+
 .calc-hero {
   position: relative;
   isolation: isolate;
@@ -1161,22 +1167,17 @@
 .calc-print-sheet {
   position: relative;
   overflow: hidden;
-  background: #000;
-  color: #fff;
+  background: #fff;
+  color: var(--ink);
 }
 
 .calc-print-watermark {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  opacity: 0.07;
-  pointer-events: none;
+  display: none;
 }
-.calc-print-watermark .brand {
-  width: min(560px, 82%);
+.calc-print-watermark img {
+  width: min(620px, 82%);
   height: auto;
-  aspect-ratio: 1070 / 375;
+  filter: grayscale(1) invert(1);
 }
 
 .calc-print-inner {
@@ -1190,9 +1191,9 @@
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #edc188;
-  border: 1px solid #5a4a2b;
-  background: #1a1a1a;
+  color: var(--brass-deep);
+  border: 1px solid #e2d6c2;
+  background: #faf7f1;
   border-radius: 999px;
   padding: 4px 10px;
 }
@@ -1205,7 +1206,7 @@
 .calc-print-inner > p {
   margin-top: 8px;
   max-width: 65ch;
-  color: #cfd2c9;
+  color: var(--muted);
   font-size: 13px;
   line-height: 1.6;
 }
@@ -1262,11 +1263,11 @@
   gap: 10px;
   margin-top: 12px;
   padding-top: 12px;
-  border-top: 1px solid #333;
+  border-top: 1px solid var(--line);
 }
-.calc-print-offices > div { display: grid; gap: 2px; font-size: 11.5px; color: #cfd2c9; }
-.calc-print-offices b { color: #fff; font-size: 12.5px; }
-.calc-print-offices a { font-weight: 700; color: #f2efe8; font-variant-numeric: tabular-nums; }
+.calc-print-offices > div { display: grid; gap: 2px; font-size: 11.5px; color: var(--muted); }
+.calc-print-offices b { color: var(--ink); font-size: 12.5px; }
+.calc-print-offices a { font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
 
 .calc-print-footer {
   position: relative;
@@ -1277,23 +1278,27 @@
   justify-content: space-between;
   gap: 14px 24px;
   padding: 16px 20px;
-  background: #111310 !important;
-  color: #f2efe8 !important;
+  background: #0b0b0b !important;
+  border-top: 1px solid #0b0b0b;
+  color: #f4f1e8 !important;
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
 }
-.calc-print-footer-brand .brand {
+.calc-print-footer-brand .calc-print-logo {
+  display: block;
   width: 132px;
-  height: 52px;
+  height: auto;
+  /* The PNG has a black matte; it blends into the black footer. */
+  filter: none;
 }
 .calc-print-footer-copy {
   display: grid;
   gap: 1px;
   font-size: 11px;
-  color: #cfd2c9;
+  color: #c9c5bb;
 }
-.calc-print-footer-copy strong { color: #edc188; font-size: 13px; letter-spacing: 0.06em; }
-.calc-print-footer-copy a { color: #f2efe8; }
+.calc-print-footer-copy strong { color: #de963b; font-size: 13px; letter-spacing: 0.06em; }
+.calc-print-footer-copy a { color: #f4f1e8; }
 .calc-print-footer-phones {
   display: grid;
   gap: 2px;
@@ -1301,7 +1306,7 @@
   font-size: 11px;
   font-variant-numeric: tabular-nums;
 }
-.calc-print-footer-phones a { color: #f2efe8; }
+.calc-print-footer-phones a { color: #f4f1e8; }
 
 @media (max-width: 1000px) {
   .calc-stepper { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -1342,31 +1347,81 @@
   .calc-report-actions .calc-btn { flex: 1; }
 }
 
+@page { size: A4; margin: 10mm; }
+
 @media print {
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .calc-hero, .calc-progress, .calc-panel, .calc-dock, .calc-report-actions, .calc-status, .calc-follow-card, .site-header, .site-footer, .quick-scroll, .skip-content { display: none !important; }
+  .calc-hero, .calc-progress, .calc-panel, .calc-dock, .calc-report-actions, .calc-status, .calc-follow-card, .site-header, .site-footer, #footer, .quick-scroll, .skip-content, .calc-dock-meta, .cta-wrap { display: none !important; }
   .calc-shell { display: none !important; }
-  body { background: #000 !important; color: #fff !important; }
-  .calc-report { display: block !important; border: 0; margin: 0; padding: 0; background: #000 !important; color: #fff !important; }
-  .calc-report-hero { background: #111 !important; color: #fff !important; }
-  .calc-table-wrap { overflow: visible; background: #000 !important; border-color: #333 !important; }
-  .calc-table-wrap table { background: #000 !important; color: #fff !important; }
-  .calc-table-wrap th { background: #111 !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .calc-table-wrap td { background: #000 !important; color: #f2efe8 !important; border-bottom-color: #333 !important; }
-  .calc-disclaimer { color: #cfd2c9 !important; }
+  html, body { background: #fff !important; color: #191a18 !important; }
+  .calc-root { font-family: "Cairo Variable", "Cairo", Tahoma, Arial, sans-serif; }
+
+  /* Page 1 — the estimate itself, on white */
+  .calc-report {
+    display: block !important;
+    position: relative;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    background: #fff !important;
+    color: #191a18 !important;
+  }
+  .calc-report > *:not(.calc-print-watermark) { position: relative; z-index: 1; }
+  .calc-report-hero {
+    background: #fbf8f2 !important;
+    color: #191a18 !important;
+    border: 1px solid #e2ddd2;
+    border-radius: 10px;
+    padding: 10px 12px !important;
+  }
+  .calc-report-hero > div:first-child > span { color: var(--brass-deep) !important; }
+  .calc-report-hero h2 { color: #111 !important; font-size: 22px !important; }
+  .calc-report-hero h2 small { color: #8b5d24 !important; }
+  .calc-report-hero p { color: #4b4f4a !important; }
+  .calc-report-hero .calc-per-sqm,
+  .calc-report-hero .calc-per-sqm bdi { color: #8b5d24 !important; }
+  .calc-table-wrap { overflow: visible; background: #fff !important; border-color: #e2ddd2 !important; }
+  .calc-table-wrap table { background: #fff !important; color: #191a18 !important; font-size: 10.5px !important; }
+  .calc-table-wrap th {
+    background: #f4f0e7 !important; color: #191a18 !important;
+    padding: 5px 7px !important; font-size: 10px !important;
+  }
+  .calc-table-wrap td {
+    background: #fff !important; color: #22251f !important;
+    border-bottom-color: #e6e2d8 !important;
+    padding: 4px 7px !important; line-height: 1.45 !important;
+  }
+  .calc-table-wrap + .calc-table-wrap { margin-top: 8px !important; }
+  .calc-report-title { margin: 10px 0 4px !important; font-size: 13px !important; }
+  .calc-disclaimer { color: #6b7069 !important; font-size: 9.5px !important; line-height: 1.45 !important; }
+
+  /* One full-page PNG logo watermark, repeated on every printed page */
+  .calc-print-watermark {
+    display: grid !important;
+    position: fixed;
+    inset: 0;
+    place-items: center;
+    opacity: 0.07;
+    z-index: 0;
+    pointer-events: none;
+  }
+  .calc-print-watermark img { width: min(160mm, 86%); height: auto; filter: grayscale(1) invert(1); mix-blend-mode: multiply; }
+
+  /* Page 2 — thank-you, next steps and contacts */
   .calc-print-sheet {
     display: flex !important;
     flex-direction: column;
     justify-content: space-between;
     page-break-before: always;
     break-before: page;
-    min-height: 238mm;
-    background: #000 !important;
-    color: #fff !important;
+    min-height: 265mm;
+    background: #fff !important;
+    color: #191a18 !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
-  .calc-print-watermark { opacity: 0.06; }
+  .calc-print-sheet .calc-print-footer { background: #0b0b0b !important; color: #f4f1e8 !important; }
+  .calc-print-steps li { background: #fbfaf7 !important; border-color: #e2ddd2 !important; }
 }
 
 /* ---- Lead validation (name + phone) ---- */
@@ -1426,8 +1481,8 @@
 @media screen {
   .calc-stage {
     background:
-      radial-gradient(1000px 300px at 50% -10%, rgba(222, 150, 59, 0.1), transparent 72%),
-      #f5f2ea;
+      radial-gradient(1000px 300px at 50% -10%, rgba(222, 150, 59, 0.09), transparent 72%),
+      #e9e9e6;
     color: #191a18;
   }
 

@@ -1498,7 +1498,7 @@
   .calc-stage .calc-step.is-active > span { background: #d9a05a; color: #171a18; }
   .calc-stage .calc-step.is-done > span { background: #3a4a3d; color: #e8efe6; }
 
-  .calc-stage .calc-panel { background: #2a302c; border-color: #414a43; box-shadow: 0 30px 70px -50px #000; }
+  .calc-stage .calc-panel { background: #343c36; border-color: #4a544c; box-shadow: 0 30px 70px -50px #000; }
   .calc-stage .calc-head { border-color: #333b34; }
   .calc-stage .calc-head > span { background: #2b2a1d; border-color: #5a4a2b; color: #e6bd86; }
   .calc-stage .calc-head h2 { color: #f4f1ea; }

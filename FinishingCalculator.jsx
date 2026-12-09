@@ -171,11 +171,11 @@ const CEILING_FINISHES = [
 // value = indicative price per linear metre (EGP, before the 15% market markup); whole numbers, no cents.
 const KITCHEN_MATERIALS = [
   {value: 0, name: ['بدون تفصيل مطبخ', 'No kitchen units'], detail: ['بدون وحدات مطبخ في المقايسة.', 'No kitchen units in the estimate.']},
-  {value: 4420, name: ['كلادينج دابل ألومنيوم', 'Double aluminium cladding'], detail: ['هيكل مقاوم للرطوبة 18 مم، أبواب كلادينج دابل ألومنيوم، تشطيب عملي ضد الرطوبة، أدراج علوية وسفلية وبارزة.', 'Moisture-resistant 18 mm carcass, double aluminium cladding doors, practical damp-proof finish; base, wall and pull-out units.']},
-  {value: 5440, name: ['HPL عالي الضغط', 'High-pressure HPL'], detail: ['ألواح HPL مقاومة للحرارة والخدش والرطوبة والبكتيريا، حواف PVC محكمة، سماكة 16–18 مم، هيكل بالوني أو إيطالي، سهلة التنظيف ومتينة مع الاستخدام اليومي.', 'Heat-, scratch-, moisture- and bacteria-resistant HPL, sealed PVC edges, 16–18 mm, honeycomb or European carcass; easy to clean and durable for daily use.']},
-  {value: 6664, name: ['بولي لاك + سوفت كلوز', 'PolyLac + soft close'], detail: ['دهان بولي لاك لامع/مطفي، مقاوم للرطوبة، مفصلات سوفت كلوز، أدراج هيدروليك، هيكل 18 مم، حواف مطابقة — تشطيب أرقى من الـ HPL.', 'PolyLac gloss/matt finish, moisture-resistant, soft-close hinges, hydraulic drawers, 18 mm carcass, matched edges — a step above HPL.']},
-  {value: 8024, name: ['أكريليك + إكسسوارات أوروبي', 'Acrylic + European hardware'], detail: ['واجهات أكريليك لامعة/مطفية عالية اللمعان، مفصلات سوفت كلوز، مجاري سحب إيطالية، مقابض وزوايا مخصصة، مقاومة للبصمات.', 'High-gloss/matt acrylic fronts, soft-close hinges, Italian runners, custom handles and corner pull-outs, fingerprint-resistant.']},
-  {value: 9656, name: ['UV Lak / نانو مات', 'UV Lak / nano matte'], detail: ['تشطيب UV Lak أو نانو مات مقاوم للبصمات والخدش، مفصلات Blum/Hettich، هيكل MDF/بلوك بورد مغلف، ملحقات أوروبية.', 'UV Lak / nano-matte fingerprint- and scratch-resistant finish, Blum/Hettich hinges, veneered MDF/blockboard carcass, European accessories.']},
+  {value: 5200, name: ['كلادينج دابل ألومنيوم', 'Double aluminium cladding'], detail: ['هيكل مقاوم للرطوبة 18 مم، أبواب كلادينج دابل ألومنيوم، تشطيب عملي ضد الرطوبة، أدراج علوية وسفلية وبارزة.', 'Moisture-resistant 18 mm carcass, double aluminium cladding doors, practical damp-proof finish; base, wall and pull-out units.']},
+  {value: 7800, name: ['HPL عالي الضغط', 'High-pressure HPL'], detail: ['ألواح HPL مقاومة للحرارة والخدش والرطوبة والبكتيريا، حواف PVC محكمة، سماكة 16–18 مم، هيكل بالوني أو إيطالي، سهلة التنظيف ومتينة مع الاستخدام اليومي.', 'Heat-, scratch-, moisture- and bacteria-resistant HPL, sealed PVC edges, 16–18 mm, honeycomb or European carcass; easy to clean and durable for daily use.']},
+  {value: 8500, name: ['بولي لاك + سوفت كلوز', 'PolyLac + soft close'], detail: ['دهان بولي لاك لامع/مطفي، مقاوم للرطوبة، مفصلات سوفت كلوز، أدراج هيدروليك، هيكل 18 مم، حواف مطابقة — تشطيب أرقى من الـ HPL.', 'PolyLac gloss/matt finish, moisture-resistant, soft-close hinges, hydraulic drawers, 18 mm carcass, matched edges — a step above HPL.']},
+  {value: 9500, name: ['أكريليك + إكسسوارات أوروبي', 'Acrylic + European hardware'], detail: ['واجهات أكريليك لامعة/مطفية عالية اللمعان، مفصلات سوفت كلوز، مجاري سحب إيطالية، مقابض وزوايا مخصصة، مقاومة للبصمات.', 'High-gloss/matt acrylic fronts, soft-close hinges, Italian runners, custom handles and corner pull-outs, fingerprint-resistant.']},
+  {value: 11200, name: ['UV Lak / نانو مات', 'UV Lak / nano matte'], detail: ['تشطيب UV Lak أو نانو مات مقاوم للبصمات والخدش، مفصلات Blum/Hettich، هيكل MDF/بلوك بورد مغلف، ملحقات أوروبية.', 'UV Lak / nano-matte fingerprint- and scratch-resistant finish, Blum/Hettich hinges, veneered MDF/blockboard carcass, European accessories.']},
   {value: 11220, name: ['قشرة خشب طبيعي (Veneer)', 'Natural wood veneer'], detail: ['قشرة خشب طبيعي (بلوط/جوز) بتشطيب لاك شفاف، دفء وشكل فاخر، تحتاج صيانة وتنظيف بمنتج مناسب للخشب، الأعلى سعرًا.', 'Natural wood veneer (oak/walnut) with clear lacquer, warm and luxurious, needs care with wood-safe cleaners; the highest price point.']}
 ];
 
@@ -456,7 +456,7 @@ export function CalculatorPage({ar}) {
     if (maxId > spaceSeed) spaceSeed = maxId;
     return restored.map((space) => ({...space, ac: Number(space.ac) || 0}));
   });
-  const [kitchenMaterial, setKitchenMaterial] = useState(() => KITCHEN_MATERIALS.some((item) => item.value === draft.kitchenMaterial) ? draft.kitchenMaterial : 4420);
+  const [kitchenMaterial, setKitchenMaterial] = useState(() => KITCHEN_MATERIALS.some((item) => item.value === draft.kitchenMaterial) ? draft.kitchenMaterial : 5200);
   const [kitchenHinges, setKitchenHinges] = useState(typeof draft.kitchenHinges === 'number' ? draft.kitchenHinges : 900);
   const [kitchenMeters, setKitchenMeters] = useState(draft.kitchenMeters ?? '');
   const [kitchenCeiling, setKitchenCeiling] = useState(draft.kitchenCeiling ?? 0);
@@ -588,7 +588,7 @@ export function CalculatorPage({ar}) {
     setTierId('balanced');
     setBimValue(0);
     setSpaces(clonePreset(first.kind));
-    setKitchenMaterial(4420);
+    setKitchenMaterial(5200);
     setKitchenHinges(900);
     setKitchenMeters('');
     setKitchenCeiling(0);

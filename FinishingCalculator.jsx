@@ -7,11 +7,14 @@ import {
   FaWhatsapp, FaInstagram, FaLinkedinIn, FaBehance, FaFacebookF, FaTiktok, FaSnapchatGhost
 } from 'react-icons/fa';
 import company from './company.json';
+import {Footer} from './Frame';
 import heroPhoto from './assets/janna-cairo-wide.jpg';
 import logo from './assets/jedar.png';
 import './calculator.css';
 
 const money = (value, ar) => new Intl.NumberFormat(ar ? 'ar-EG' : 'en-EG', {maximumFractionDigits: 0}).format(Math.max(0, Math.round(value || 0)));
+
+const moneyRoundHundreds = (value, ar) => money(Math.round(Math.max(0, Number(value) || 0) / 100) * 100, ar);
 
 const formatArea = (value, ar) => new Intl.NumberFormat(ar ? 'ar-EG' : 'en-EG', {maximumFractionDigits: 2}).format(Math.max(0, Number(value) || 0));
 
@@ -173,18 +176,18 @@ const CEILING_FINISHES = [
 // value = indicative price per linear metre (EGP, before the 15% market markup); whole numbers, no cents.
 const KITCHEN_MATERIALS = [
   {value: 0, name: ['بدون تفصيل مطبخ', 'No kitchen units'], detail: ['بدون وحدات مطبخ في المقايسة.', 'No kitchen units in the estimate.']},
-  {value: 5200, name: ['كلادينج دابل ألومنيوم', 'Double aluminium cladding'], detail: ['هيكل مقاوم للرطوبة 18 مم، أبواب كلادينج دابل ألومنيوم، تشطيب عملي ضد الرطوبة، أدراج علوية وسفلية وبارزة.', 'Moisture-resistant 18 mm carcass, double aluminium cladding doors, practical damp-proof finish; base, wall and pull-out units.']},
-  {value: 7800, name: ['HPL عالي الضغط', 'High-pressure HPL'], detail: ['ألواح HPL مقاومة للحرارة والخدش والرطوبة والبكتيريا، حواف PVC محكمة، سماكة 16–18 مم، هيكل بالوني أو إيطالي، سهلة التنظيف ومتينة مع الاستخدام اليومي.', 'Heat-, scratch-, moisture- and bacteria-resistant HPL, sealed PVC edges, 16–18 mm, honeycomb or European carcass; easy to clean and durable for daily use.']},
-  {value: 8500, name: ['بولي لاك + سوفت كلوز', 'PolyLac + soft close'], detail: ['دهان بولي لاك لامع/مطفي، مقاوم للرطوبة، مفصلات سوفت كلوز، أدراج هيدروليك، هيكل 18 مم، حواف مطابقة — تشطيب أرقى من الـ HPL.', 'PolyLac gloss/matt finish, moisture-resistant, soft-close hinges, hydraulic drawers, 18 mm carcass, matched edges — a step above HPL.']},
-  {value: 9500, name: ['أكريليك + إكسسوارات أوروبي', 'Acrylic + European hardware'], detail: ['واجهات أكريليك لامعة/مطفية عالية اللمعان، مفصلات سوفت كلوز، مجاري سحب إيطالية، مقابض وزوايا مخصصة، مقاومة للبصمات.', 'High-gloss/matt acrylic fronts, soft-close hinges, Italian runners, custom handles and corner pull-outs, fingerprint-resistant.']},
-  {value: 11200, name: ['UV Lak / نانو مات', 'UV Lak / nano matte'], detail: ['تشطيب UV Lak أو نانو مات مقاوم للبصمات والخدش، مفصلات Blum/Hettich، هيكل MDF/بلوك بورد مغلف، ملحقات أوروبية.', 'UV Lak / nano-matte fingerprint- and scratch-resistant finish, Blum/Hettich hinges, veneered MDF/blockboard carcass, European accessories.']},
-  {value: 11220, name: ['قشرة خشب طبيعي (Veneer)', 'Natural wood veneer'], detail: ['قشرة خشب طبيعي (بلوط/جوز) بتشطيب لاك شفاف، دفء وشكل فاخر، تحتاج صيانة وتنظيف بمنتج مناسب للخشب، الأعلى سعرًا.', 'Natural wood veneer (oak/walnut) with clear lacquer, warm and luxurious, needs care with wood-safe cleaners; the highest price point.']}
+  {value: 4700, name: ['كلادينج دابل ألومنيوم', 'Double aluminium cladding'], detail: ['هيكل مقاوم للرطوبة 18 مم، أبواب كلادينج دابل ألومنيوم، تشطيب عملي ضد الرطوبة، أدراج علوية وسفلية وبارزة.', 'Moisture-resistant 18 mm carcass, double aluminium cladding doors, practical damp-proof finish; base, wall and pull-out units.']},
+  {value: 7000, name: ['HPL عالي الضغط', 'High-pressure HPL'], detail: ['ألواح HPL مقاومة للحرارة والخدش والرطوبة والبكتيريا، حواف PVC محكمة، سماكة 16–18 مم، هيكل بالوني أو إيطالي، سهلة التنظيف ومتينة مع الاستخدام اليومي.', 'Heat-, scratch-, moisture- and bacteria-resistant HPL, sealed PVC edges, 16–18 mm, honeycomb or European carcass; easy to clean and durable for daily use.']},
+  {value: 7700, name: ['بولي لاك + سوفت كلوز', 'PolyLac + soft close'], detail: ['دهان بولي لاك لامع/مطفي، مقاوم للرطوبة، مفصلات سوفت كلوز، أدراج هيدروليك، هيكل 18 مم، حواف مطابقة — تشطيب أرقى من الـ HPL.', 'PolyLac gloss/matt finish, moisture-resistant, soft-close hinges, hydraulic drawers, 18 mm carcass, matched edges — a step above HPL.']},
+  {value: 8600, name: ['أكريليك + إكسسوارات أوروبي', 'Acrylic + European hardware'], detail: ['واجهات أكريليك لامعة/مطفية عالية اللمعان، مفصلات سوفت كلوز، مجاري سحب إيطالية، مقابض وزوايا مخصصة، مقاومة للبصمات.', 'High-gloss/matt acrylic fronts, soft-close hinges, Italian runners, custom handles and corner pull-outs, fingerprint-resistant.']},
+  {value: 10100, name: ['UV Lak / نانو مات', 'UV Lak / nano matte'], detail: ['تشطيب UV Lak أو نانو مات مقاوم للبصمات والخدش، مفصلات Blum/Hettich، هيكل MDF/بلوك بورد مغلف، ملحقات أوروبية.', 'UV Lak / nano-matte fingerprint- and scratch-resistant finish, Blum/Hettich hinges, veneered MDF/blockboard carcass, European accessories.']},
+  {value: 10100, name: ['قشرة خشب طبيعي (Veneer)', 'Natural wood veneer'], detail: ['قشرة خشب طبيعي (بلوط/جوز) بتشطيب لاك شفاف، دفء وشكل فاخر، تحتاج صيانة وتنظيف بمنتج مناسب للخشب، الأعلى سعرًا.', 'Natural wood veneer (oak/walnut) with clear lacquer, warm and luxurious, needs care with wood-safe cleaners; the highest price point.']}
 ];
 
 // value = indicative add-on price per linear metre (EGP, before the 15% markup).
 const KITCHEN_HINGES = [
   {value: 0, name: ['مفصلات عادية (صيني)', 'Standard hinges'], detail: ['مفصلة 110° عادية بسلك بلاستيك، بدون تخميد، أرخص اختيار ومتاحة للميزانية المحدودة.', 'Standard 110° hinge with plastic sleeve, no damping — the cheapest budget choice.']},
-  {value: 650, name: ['مفصلات تركي (Turan / Samet)', 'Turkish hinges (Turan / Samet)'], detail: ['مفصلة تركي معدنية بضمان متوسط، تتحمل الاستخدام اليومي، سعر اقتصادي وجودة أفضل من الصيني.', 'Turkish metal hinge with a mid-range warranty; handles daily use and costs more than Chinese but less than European.']},
+  {value: 700, name: ['مفصلات تركي (Turan / Samet)', 'Turkish hinges (Turan / Samet)'], detail: ['مفصلة تركي معدنية بضمان متوسط، تتحمل الاستخدام اليومي، سعر اقتصادي وجودة أفضل من الصيني.', 'Turkish metal hinge with a mid-range warranty; handles daily use and costs more than Chinese but less than European.']},
   {value: 900, name: ['Titus سوفت كلوز', 'Titus soft close'], detail: ['Titus (ماليزيا / تركيا) بتخميد هادي وغلق ناعم، بديل اقتصادي للماركات الأوروبية.', 'Titus (Malaysia/Turkey) with quiet damping and soft close; an economical alternative to European brands.']},
   {value: 1200, name: ['JustTop', 'JustTop'], detail: ['JustTop، مفصلة تجارية معدنية سوفت كلوز، تتحمل الاستخدام العالي وسعرها اقتصادي وجودة أفضل من الصيني.', 'JustTop commercial metal soft-close hinge; handles heavy use at an economical price with better quality than basic Chinese hinges.']},
   {value: 1600, name: ['Hettich سوفت كلوز + مجاري كاملة', 'Hettich soft close + full-extension runners'], detail: ['Hettich الألماني + مجاري سحب كاملة قابلة للفك والتنظيف وأدراج هيدروليك وزوايا/بلا زوايا.', 'German Hettich + full-extension removable runners, hydraulic drawers and corner pull-outs.']},
@@ -208,13 +211,12 @@ const COUNTER_MATERIALS = [
   {value: 'brazilian-green', rate: 2100, name: ['أخضر برازيلي', 'Brazilian Green'], detail: ['جرانيت من القائمة السوقية، سماكة 2–3 سم، مصقول، يحتاج عزل ومعاينة العينة الأصلية وصيانة حسب الخامة.', 'granite; 2–3 cm polished surface; needs sealing, sample checking and appropriate maintenance.']},
   {value: 'tiger', rate: 2100, name: ['تايجر', 'Tiger Granite'], detail: ['جرانيت من القائمة السوقية، سماكة 2–3 سم، مصقول، يحتاج عزل ومعاينة العينة الأصلية وصيانة حسب الخامة.', 'granite; 2–3 cm polished surface; needs sealing, sample checking and appropriate maintenance.']},
   {value: 'quseir-brown', rate: 2400, name: ['بني القصير', 'Quseir Brown'], detail: ['جرانيت من القائمة السوقية، سماكة 2–3 سم، مصقول، يحتاج عزل ومعاينة العينة الأصلية وصيانة حسب الخامة.', 'granite; 2–3 cm polished surface; needs sealing, sample checking and appropriate maintenance.']},
-  {value: 'hpl', rate: 3000, name: ['HPL عالي الضغط (اقتصادي)', 'High-pressure HPL (budget)'], detail: ['سطح HPL مضغوط 12 مم على قلب مقاوم للرطوبة، مقاوم للخدش والحرارة المعتدلة، بدون فواصل ظاهرة، سعر اقتصادي لكن الحواف تحتاج عناية.', '12 mm compact HPL on a moisture-resistant core, scratch- and moderate-heat resistant, no visible seams; budget price but the edges need care.']},
   {value: 'aswan-black', rate: 3200, name: ['أسود أسواني', 'Aswan Black'], detail: ['جرانيت من القائمة السوقية، سماكة 2–3 سم، مصقول، يحتاج عزل ومعاينة العينة الأصلية وصيانة حسب الخامة.', 'granite; 2–3 cm polished surface; needs sealing, sample checking and appropriate maintenance.']},
   {value: 'baltic-brown', rate: 3600, name: ['بالتك براون', 'Baltic Brown'], detail: ['جرانيت من القائمة السوقية، سماكة 2–3 سم، مصقول، يحتاج عزل ومعاينة العينة الأصلية وصيانة حسب الخامة.', 'granite; 2–3 cm polished surface; needs sealing, sample checking and appropriate maintenance.']},
   {value: 'kashmir-white', rate: 3700, name: ['كشمير وايت', 'Kashmir White'], detail: ['جرانيت من القائمة السوقية، سماكة 2–3 سم، مصقول، يحتاج عزل ومعاينة العينة الأصلية وصيانة حسب الخامة.', 'granite; 2–3 cm polished surface; needs sealing, sample checking and appropriate maintenance.']},
   {value: 'double-black', rate: 4000, name: ['دبل بلاك', 'Double Black'], detail: ['جرانيت من القائمة السوقية، سماكة 2–3 سم، مصقول، يحتاج عزل ومعاينة العينة الأصلية وصيانة حسب الخامة.', 'granite; 2–3 cm polished surface; needs sealing, sample checking and appropriate maintenance.']},
   {value: 'tan-brown', rate: 4200, name: ['تان براون', 'Tan Brown'], detail: ['جرانيت من القائمة السوقية، سماكة 2–3 سم، مصقول، يحتاج عزل ومعاينة العينة الأصلية وصيانة حسب الخامة.', 'granite; 2–3 cm polished surface; needs sealing, sample checking and appropriate maintenance.']},
-  {value: 'black-galaxy-india', rate: 5500, name: ['بلاك جلاكسي هندي', 'Black Galaxy'], detail: ['جرانيت من القائمة السوقية، سماكة 2–3 سم، مصقول، يحتاج عزل ومعاينة العينة الأصلية وصيانة حسب الخامة.', 'granite; 2–3 cm polished surface; needs sealing, sample checking and appropriate maintenance.']},
+  {value: 'black-galaxy-india', rate: 5500, name: ['بلاك جلاكسي', 'Black Galaxy'], detail: ['جرانيت طبيعي بلاك جلاكسي من الهند، حبيبات داكنة في قاعدة فاتحة، سماكة 2–3 سم، مصقول، من أقوى الخامات للحرارة والخدش، يحتاج عزل وتلميع.', 'Indian natural Black Galaxy granite with dark flecks in a light base, 2–3 cm, polished; one of the strongest options for heat and scratches, needs sealing and polishing.']},
   {value: 'corian', rate: 7400, name: ['كوريان صناعي (Solid Surface)', 'Corian solid surface'], detail: ['سطح متصل صناعي (أكريليك + ملء) بدون فواصل، سماكة ~12 مم، قابل للتجليخ وإصلاح الخدوش، مقاوم للبكتيريا، لكنه بيتأثر بالحرارة العالية (حط قاعدة تحت الحلل).', 'Seamless solid surface (acrylic + filler), ~12 mm, sandable with repairable scratches, bacteria-resistant; sensitive to high heat, so use trivets under hot pots.']},
   {value: 'brescia-daino', rate: 7500, name: ['بريشيا داينو', 'Brescia Daino'], detail: ['مستورد، سماكة 2–3 سم، مصقول، يحتاج عزل ومعاينة العينة الأصلية وصيانة حسب الخامة.', 'imported stone; 2–3 cm polished surface; needs sealing, sample checking and appropriate maintenance.']},
   {value: 'marble-imported', rate: 7800, name: ['رخام مستورد (كارارا / كريما مرمريت)', 'Imported marble (Carrara / Crema Marfil)'], detail: ['رخام طبيعي مستورد، سماكة 2 سم، مصقول أو هوند، عروق وشكل فاخر، امتصاص أعلى من الجرانيت، بيتأثر بالأحماض وبيحتاج عزل قوي وصيانة منتظمة.', 'Imported natural marble, 2 cm, polished or honed; luxurious veining, higher absorption than granite, affected by acids and needs strong sealing and regular care.']},
@@ -434,7 +436,21 @@ function composePhone(raw, countryCode = '+20') {
   return `${countryCode}${value}`;
 }
 
-export function CalculatorPage({ar}) {
+// The printed second page reuses the website's Footer component.
+function printFooterFallbackT(ar) {
+  return {
+    brand: ar ? company.name.ar : company.name.en,
+    about: ar ? 'عن جدار' : 'About',
+    services: ar ? 'الخدمات' : 'Services',
+    calculator: ar ? 'حاسبة التكلفة' : 'Cost estimate',
+    projects: ar ? 'الأعمال' : 'Projects',
+    careers: ar ? 'الوظائف' : 'Careers',
+    contact: ar ? 'تواصل معنا' : 'Contact',
+    whatsapp: 'WhatsApp'
+  };
+}
+
+export function CalculatorPage({ar, footerT, footerAr, onNavigate}) {
   const i = ar ? 0 : 1;
   const draft = useMemo(readDraft, []);
   const initialUnit = UNITS.find((item) => item.id === draft.unitId) || UNITS[0];
@@ -457,11 +473,11 @@ export function CalculatorPage({ar}) {
     if (maxId > spaceSeed) spaceSeed = maxId;
     return restored.map((space) => ({...space, ac: Number(space.ac) || 0}));
   });
-  const [kitchenMaterial, setKitchenMaterial] = useState(() => KITCHEN_MATERIALS.some((item) => item.value === draft.kitchenMaterial) ? draft.kitchenMaterial : 5200);
+  const [kitchenMaterial, setKitchenMaterial] = useState(() => KITCHEN_MATERIALS.some((item) => item.value === draft.kitchenMaterial) ? draft.kitchenMaterial : 4700);
   const [kitchenHinges, setKitchenHinges] = useState(typeof draft.kitchenHinges === 'number' ? draft.kitchenHinges : 900);
   const [kitchenMeters, setKitchenMeters] = useState(draft.kitchenMeters ?? '');
   const [counterMeters, setCounterMeters] = useState(draft.counterMeters ?? '');
-  const [counterMaterial, setCounterMaterial] = useState(() => COUNTER_MATERIALS.some((item) => item.value === draft.counterMaterial) ? draft.counterMaterial : 'hpl');
+  const [counterMaterial, setCounterMaterial] = useState(() => COUNTER_MATERIALS.some((item) => item.value === draft.counterMaterial) ? draft.counterMaterial : 'black-galaxy-india');
   const [backsplash, setBacksplash] = useState(() => BACKSPLASH.some((item) => item.value === draft.backsplash) ? draft.backsplash : 'walls');
   const [builtIn, setBuiltIn] = useState(typeof draft.builtIn === 'boolean' ? draft.builtIn : false);
   const [windowSystem, setWindowSystem] = useState(typeof draft.windowSystem === 'number' ? draft.windowSystem : 0);
@@ -589,11 +605,11 @@ export function CalculatorPage({ar}) {
     setTierId('balanced');
     setBimValue(0);
     setSpaces(clonePreset(first.kind));
-    setKitchenMaterial(5200);
+    setKitchenMaterial(4700);
     setKitchenHinges(900);
     setKitchenMeters('');
     setCounterMeters('');
-    setCounterMaterial('hpl');
+    setCounterMaterial('black-galaxy-india');
     setBacksplash('walls');
     setBuiltIn(false);
     setWindowSystem(0);
@@ -642,7 +658,7 @@ export function CalculatorPage({ar}) {
     } catch {}
   }
 
-  const activeCounter = COUNTER_MATERIALS.find((item) => item.value === counterMaterial) || COUNTER_MATERIALS.find((item) => item.value === 'hpl') || COUNTER_MATERIALS[0];
+  const activeCounter = COUNTER_MATERIALS.find((item) => item.value === counterMaterial) || COUNTER_MATERIALS.find((item) => item.value === 'black-galaxy-india') || COUNTER_MATERIALS[0];
   const activeBacksplash = BACKSPLASH.find((item) => item.value === backsplash) || BACKSPLASH[0];
 
   const totals = useMemo(() => {
@@ -706,9 +722,9 @@ export function CalculatorPage({ar}) {
       `${ar ? 'مستوى التشطيب' : 'Finish level'}: ${tier.name[i]}`,
       `${ar ? 'BIM / LOD' : 'BIM / LOD'}: ${BIM_LEVELS.find((item) => item.value === bimValue)?.name[i] || '—'}`,
       `${ar ? 'المطبخ' : 'Kitchen'}: ${KITCHEN_MATERIALS.find((item) => item.value === kitchenMaterial)?.name[i] || '—'} · ${KITCHEN_HINGES.find((item) => item.value === kitchenHinges)?.name[i] || '—'}${totals.kitchenMeters > 0 ? ` — ${totals.kitchenMeters} ${ar ? 'م.ط' : 'lm'}` : ''}`,
-      `${ar ? 'الكونترتوب' : 'Countertop'}: ${activeCounter.name[i]}${totals.counterArea > 0 ? ` — ≈ ${money(activeCounter.rate * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'} (${formatArea(totals.counterArea, ar)} ${ar ? 'م² تقريبًا' : 'approx. m²'})` : ''}${builtIn ? (ar ? ' + تجهيز أجهزة Built-in' : ' + built-in appliances') : ''}`,
+      `${ar ? 'الكونترتوب' : 'Countertop'}: ${activeCounter.name[i]}${totals.counterArea > 0 ? ` — ≈ ${moneyRoundHundreds(activeCounter.rate * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'} (${formatArea(totals.counterArea, ar)} ${ar ? 'م² تقريبًا' : 'approx. m²'})` : ''}${builtIn ? (ar ? ' + تجهيز أجهزة Built-in' : ' + built-in appliances') : ''}`,
       `${ar ? 'كام متر رخام' : 'Marble area'}: ${formatArea(totals.counterArea, ar)} ${ar ? 'م²' : 'm²'}`,
-      `${ar ? 'الباك سبلاش (المسافة بين الوحدتين)' : 'Backsplash (space between kitchen units)'}: ${activeBacksplash.name[i]}${totals.backsplashRate > 0 ? ` — ≈ ${money(totals.backsplashRate * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'} (${money(totals.backsplashArea, ar)} ${ar ? 'م² تقريبًا' : 'approx. m²'})` : (ar ? ' — مشمول ضمن الباقة' : ' — included in the package')}`,
+      `${ar ? 'الباك سبلاش (المسافة بين الوحدتين)' : 'Backsplash (space between kitchen units)'}: ${activeBacksplash.name[i]}${totals.backsplashRate > 0 ? ` — ≈ ${moneyRoundHundreds(totals.backsplashRate * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'} (${formatArea(totals.backsplashArea, ar)} ${ar ? 'م² تقريبًا' : 'approx. m²'})` : (ar ? ' — مشمول ضمن الباقة' : ' — included in the package')}`,
       `${ar ? 'الشبابيك' : 'Windows'}: ${WINDOWS.find((item) => item.value === windowSystem)?.name[i] || '—'}`,
       `${ar ? 'الأبواب' : 'Doors'}: ${DOORS.find((item) => item.value === interiorDoors)?.name[i] || '—'}`,
       `${ar ? 'الفرش' : 'Furniture'}: ${FURNITURE.find((item) => item.value === furniturePackage)?.name[i] || '—'}`,
@@ -1004,10 +1020,10 @@ export function CalculatorPage({ar}) {
                   <h3>{ar ? 'وحدات المطبخ' : 'Kitchen units'}</h3>
                   <label className="calc-field">
                     <span>{ar ? 'خامة الوحدات' : 'Unit material'}</span>
-                    <select value={kitchenMaterial} onChange={(event) => {setKitchenMaterial(Number(event.target.value)); setReport(null);}} aria-label={ar ? 'خامة وحدات المطبخ' : 'Kitchen unit material'}>{KITCHEN_MATERIALS.map((item) => <option key={item.value} value={item.value}>{item.name[i]}{item.value > 0 ? ` — ≈ ${money(item.value * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م.ط' : 'EGP/lm'}` : ''}</option>)}</select>
+                    <select value={kitchenMaterial} onChange={(event) => {setKitchenMaterial(Number(event.target.value)); setReport(null);}} aria-label={ar ? 'خامة وحدات المطبخ' : 'Kitchen unit material'}>{KITCHEN_MATERIALS.map((item) => <option key={item.value} value={item.value}>{item.name[i]}{item.value > 0 ? ` — ≈ ${moneyRoundHundreds(item.value * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م.ط' : 'EGP/lm'}` : ''}</option>)}</select>
                     <small>{KITCHEN_MATERIALS.find((item) => item.value === kitchenMaterial)?.detail[i]}</small>
                   </label>
-                  {kitchenMaterial > 0 && <div className="calc-price-line"><b>≈ {money(kitchenMaterial * PRICE_MARKUP, ar)}</b> {ar ? 'ج.م / م.ط تقريبي' : 'EGP / lm approx.'} <span>· {ar ? 'الكلادينج دابل ألومنيوم هو الخامة البديلة' : 'Double aluminium cladding is the baseline'}</span></div>}
+                  {kitchenMaterial > 0 && <div className="calc-price-line"><b>≈ {moneyRoundHundreds(kitchenMaterial * PRICE_MARKUP, ar)}</b> {ar ? 'ج.م / م.ط تقريبي' : 'EGP / lm approx.'} <span>· {ar ? 'الكلادينج دابل ألومنيوم هو الخامة البديلة' : 'Double aluminium cladding is the baseline'}</span></div>}
                   <OptionSelect ar={ar} label={ar ? 'المفصلات والمجاري' : 'Hinges & runners'} value={kitchenHinges} onChange={(value) => {setKitchenHinges(Number(value)); setReport(null);}} options={KITCHEN_HINGES} />
                   <small className="calc-detail">{KITCHEN_HINGES.find((item) => item.value === kitchenHinges)?.detail[i]}</small>
                   <label className="calc-field">
@@ -1029,7 +1045,7 @@ export function CalculatorPage({ar}) {
                   <h3>{ar ? 'كاونتر توب عادي / رخامة المطبخ' : 'Countertop / kitchen marble'}</h3>
                   <label className="calc-field">
                     <span>{ar ? 'خامة الكاونتر (الرخامة)' : 'Countertop (stone) material'}</span>
-                    <select value={counterMaterial} onChange={(event) => {setCounterMaterial(event.target.value); setReport(null);}} aria-label={ar ? 'خامة الكونترتوب' : 'Countertop material'}>{COUNTER_MATERIALS.map((item) => <option key={item.value} value={item.value}>{item.name[i]}{item.rate > 0 ? ` — ≈ ${money(item.rate * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'}` : ''}</option>)}</select>
+                    <select value={counterMaterial} onChange={(event) => {setCounterMaterial(event.target.value); setReport(null);}} aria-label={ar ? 'خامة الكونترتوب' : 'Countertop material'}>{COUNTER_MATERIALS.map((item) => <option key={item.value} value={item.value}>{item.name[i]}{item.rate > 0 ? ` — ≈ ${moneyRoundHundreds(item.rate * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'}` : ''}</option>)}</select>
                     <small>{activeCounter.detail[i]}</small>
                   </label>
                   <label className="calc-field">
@@ -1043,10 +1059,10 @@ export function CalculatorPage({ar}) {
                     />
                     <small>{ar ? 'مساحة الرخام/الجرانيت/الكاونتر توب بالمتر المربع. لو تركته فارغ، نحسبها تقديريًا من متر المطبخ.' : 'Marble/granite/countertop area in m². Empty uses an estimate from kitchen run.'}</small>
                   </label>
-                  {activeCounter.rate > 0 && <div className="calc-price-line"><b>≈ {money(activeCounter.rate * PRICE_MARKUP, ar)}</b> {ar ? 'ج.م / م² تقريبي' : 'EGP / m² approx.'} <span>· {formatArea(totals.counterArea, ar)} {ar ? 'م²' : 'm²'}</span></div>}
+                  {activeCounter.rate > 0 && <div className="calc-price-line"><b>≈ {moneyRoundHundreds(activeCounter.rate * PRICE_MARKUP, ar)}</b> {ar ? 'ج.م / م² تقريبي' : 'EGP / m² approx.'} <span>· {formatArea(totals.counterArea, ar)} {ar ? 'م²' : 'm²'}</span></div>}
                   <OptionSelect ar={ar} label={ar ? 'الباك سبلاش (المسافة بين الوحدتين)' : 'Backsplash (space between kitchen units)'} value={backsplash} onChange={(value) => {setBacksplash(value); setReport(null);}} options={BACKSPLASH} />
                   <small className="calc-detail">{activeBacksplash.detail[i]}</small>
-                  {activeBacksplash.rate !== 0 && <div className="calc-price-line"><b>≈ {money(totals.backsplashRate * PRICE_MARKUP, ar)}</b> {ar ? 'ج.م / م² تقريبي' : 'EGP / m² approx.'} <span>· {money(totals.backsplashArea, ar)} {ar ? 'م²' : 'm²'}</span></div>}
+                  {activeBacksplash.rate !== 0 && <div className="calc-price-line"><b>≈ {moneyRoundHundreds(totals.backsplashRate * PRICE_MARKUP, ar)}</b> {ar ? 'ج.م / م² تقريبي' : 'EGP / m² approx.'} <span>· {formatArea(totals.backsplashArea, ar)} {ar ? 'م²' : 'm²'}</span></div>}
                   {calculated && (totals.kitchenMeters > 0 || totals.counterArea > 0 || builtIn) && <div className="calc-price-line total"><span>{ar ? 'إجمالي المطبخ والكونترتوب' : 'Kitchen & countertop total'}</span><b>{money(totals.kitchen, ar)} {ar ? 'ج.م' : 'EGP'}</b></div>}
                   {!calculated && <div className="calc-note"><FiInfo aria-hidden="true" />{ar ? 'أدخل الأمتار الطولية أعلاه ثم اضغط «احسب التكلفة» لعرض تقدير المطبخ.' : 'Enter the linear metres above, then press “Calculate” to see the kitchen estimate.'}</div>}
                   <label className="calc-check"><input type="checkbox" checked={builtIn} onChange={(event) => {setBuiltIn(event.target.checked); setReport(null);}} /><span>{ar ? 'تجهيز أجهزة Built-in (فرن، مسطح، شفاط، ميكروويف، غسالة أطباق)' : 'Built-in appliance preparation (oven, hob, hood, microwave, dishwasher)'}</span></label>
@@ -1161,8 +1177,8 @@ export function CalculatorPage({ar}) {
             <span>{area} {ar ? 'م²' : 'm²'}</span>
           </div>
           <div className="calc-dock-actions">
-            {step < STEP_COUNT ? <button type="button" className="calc-btn primary" onClick={next}>{ar ? 'التالي' : 'Next'}<FiArrowRight className="flip-rtl" aria-hidden="true" /></button> : <button type="button" className="calc-btn primary" onClick={() => document.querySelector('.calc-lead')?.requestSubmit()}><FiCheck aria-hidden="true" />{ar ? 'احسب التكلفة' : 'Calculate'}</button>}
-            <button type="button" className="calc-btn ghost" onClick={() => goTo(step - 1)} disabled={step === 1}><FiArrowLeft className="flip-rtl" aria-hidden="true" />{ar ? 'السابق' : 'Back'}</button>
+            {step < STEP_COUNT ? <button type="button" className="calc-btn primary" onClick={next}>{ar ? 'التالي' : 'Next'}<FiArrowRight aria-hidden="true" /></button> : <button type="button" className="calc-btn primary" onClick={() => document.querySelector('.calc-lead')?.requestSubmit()}><FiCheck aria-hidden="true" />{ar ? 'احسب التكلفة' : 'Calculate'}</button>}
+            <button type="button" className="calc-btn ghost" onClick={() => goTo(step - 1)} disabled={step === 1}><FiArrowLeft aria-hidden="true" />{ar ? 'السابق' : 'Back'}</button>
           </div>
         </div>
         </div>
@@ -1244,28 +1260,12 @@ export function CalculatorPage({ar}) {
                 <li><b>{ar ? 'زيارة الموقع' : 'Site visit'}</b><span>{ar ? 'نعاين الوحدة على الطبيعة ونثبت حدود العمل والكميات.' : 'We inspect the unit, confirm the scope and take off quantities.'}</span></li>
                 <li><b>{ar ? 'عرض السعر النهائي' : 'Final proposal'}</b><span>{ar ? 'تستلم مقايسة تفصيلية وجدول زمني قبل بدء التنفيذ.' : 'You receive a detailed quote and programme before work starts.'}</span></li>
               </ol>
-              <div className="calc-print-offices">
-                {company.offices.map((office) => (
-                  <div key={office.id}>
-                    <b>{office.name[i]}</b>
-                    <span>{office.address[i]}</span>
-                    <a href={`tel:${office.phone}`} dir="ltr">{office.phone}</a>
-                  </div>
-                ))}
-              </div>
             </div>
-            <footer className="calc-print-footer">
-              <div className="calc-print-footer-brand"><img src={logo} alt="JEDAR" className="calc-print-logo" /></div>
-              <div className="calc-print-footer-copy">
-                <strong>JEDAR</strong>
-                <span>{ar ? 'للإنشاءات والعمارة' : 'Construction & Architecture'}</span>
-                <a href={`mailto:${company.email}`}>{company.email}</a>
-                <span>www.jedar-arch.com</span>
-              </div>
-              <div className="calc-print-footer-phones">
-                {company.offices.map((office) => <a key={office.id} href={`tel:${office.phone}`} dir="ltr">{office.phone}</a>)}
-              </div>
-            </footer>
+            <Footer
+              ar={footerAr ?? ar}
+              t={{...printFooterFallbackT(footerAr ?? ar), ...(footerT || {})}}
+              onNavigate={onNavigate || (() => {})}
+            />
           </div>
         </section>
       )}

@@ -172,7 +172,7 @@ const CEILING_FINISHES = [
 const KITCHEN_MATERIALS = [
   {value: 0, name: ['بدون تفصيل مطبخ', 'No kitchen units'], detail: ['بدون وحدات مطبخ في المقايسة.', 'No kitchen units in the estimate.']},
   {value: 4420, name: ['كلادينج دابل ألومنيوم', 'Double aluminium cladding'], detail: ['هيكل مقاوم للرطوبة 18 مم، أبواب كلادينج دابل ألومنيوم، تشطيب عملي ضد الرطوبة، أدراج علوية وسفلية وبارزة.', 'Moisture-resistant 18 mm carcass, double aluminium cladding doors, practical damp-proof finish; base, wall and pull-out units.']},
-  {value: 5440, name: ['HPL عالي الضغط (الأساسي)', 'High-pressure HPL (baseline)'], detail: ['الخامة الأساسية في المقايسة: ألواح HPL مقاومة للحرارة والخدش والرطوبة والبكتيريا، حواف PVC محكمة، سماكة 16–18 مم، هيكل بالوني أو إيطالي، سهلة التنظيف ومتينة مع الاستخدام اليومي.', 'The baseline specification: heat-, scratch-, moisture- and bacteria-resistant HPL, sealed PVC edges, 16–18 mm, honeycomb or European carcass; easy to clean and durable for daily use.']},
+  {value: 5440, name: ['HPL عالي الضغط', 'High-pressure HPL'], detail: ['ألواح HPL مقاومة للحرارة والخدش والرطوبة والبكتيريا، حواف PVC محكمة، سماكة 16–18 مم، هيكل بالوني أو إيطالي، سهلة التنظيف ومتينة مع الاستخدام اليومي.', 'Heat-, scratch-, moisture- and bacteria-resistant HPL, sealed PVC edges, 16–18 mm, honeycomb or European carcass; easy to clean and durable for daily use.']},
   {value: 6664, name: ['بولي لاك + سوفت كلوز', 'PolyLac + soft close'], detail: ['دهان بولي لاك لامع/مطفي، مقاوم للرطوبة، مفصلات سوفت كلوز، أدراج هيدروليك، هيكل 18 مم، حواف مطابقة — تشطيب أرقى من الـ HPL.', 'PolyLac gloss/matt finish, moisture-resistant, soft-close hinges, hydraulic drawers, 18 mm carcass, matched edges — a step above HPL.']},
   {value: 8024, name: ['أكريليك + إكسسوارات أوروبي', 'Acrylic + European hardware'], detail: ['واجهات أكريليك لامعة/مطفية عالية اللمعان، مفصلات سوفت كلوز، مجاري سحب إيطالية، مقابض وزوايا مخصصة، مقاومة للبصمات.', 'High-gloss/matt acrylic fronts, soft-close hinges, Italian runners, custom handles and corner pull-outs, fingerprint-resistant.']},
   {value: 9656, name: ['UV Lak / نانو مات', 'UV Lak / nano matte'], detail: ['تشطيب UV Lak أو نانو مات مقاوم للبصمات والخدش، مفصلات Blum/Hettich، هيكل MDF/بلوك بورد مغلف، ملحقات أوروبية.', 'UV Lak / nano-matte fingerprint- and scratch-resistant finish, Blum/Hettich hinges, veneered MDF/blockboard carcass, European accessories.']},
@@ -456,7 +456,7 @@ export function CalculatorPage({ar}) {
     if (maxId > spaceSeed) spaceSeed = maxId;
     return restored.map((space) => ({...space, ac: Number(space.ac) || 0}));
   });
-  const [kitchenMaterial, setKitchenMaterial] = useState(() => KITCHEN_MATERIALS.some((item) => item.value === draft.kitchenMaterial) ? draft.kitchenMaterial : 5440);
+  const [kitchenMaterial, setKitchenMaterial] = useState(() => KITCHEN_MATERIALS.some((item) => item.value === draft.kitchenMaterial) ? draft.kitchenMaterial : 4420);
   const [kitchenHinges, setKitchenHinges] = useState(typeof draft.kitchenHinges === 'number' ? draft.kitchenHinges : 900);
   const [kitchenMeters, setKitchenMeters] = useState(draft.kitchenMeters ?? '');
   const [kitchenCeiling, setKitchenCeiling] = useState(draft.kitchenCeiling ?? 0);
@@ -588,7 +588,7 @@ export function CalculatorPage({ar}) {
     setTierId('balanced');
     setBimValue(0);
     setSpaces(clonePreset(first.kind));
-    setKitchenMaterial(5440);
+    setKitchenMaterial(4420);
     setKitchenHinges(900);
     setKitchenMeters('');
     setKitchenCeiling(0);
@@ -1008,7 +1008,7 @@ export function CalculatorPage({ar}) {
                     <select value={kitchenMaterial} onChange={(event) => {setKitchenMaterial(Number(event.target.value)); setReport(null);}} aria-label={ar ? 'خامة وحدات المطبخ' : 'Kitchen unit material'}>{KITCHEN_MATERIALS.map((item) => <option key={item.value} value={item.value}>{item.name[i]}{item.value > 0 ? ` — ≈ ${money(item.value * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م.ط' : 'EGP/lm'}` : ''}</option>)}</select>
                     <small>{KITCHEN_MATERIALS.find((item) => item.value === kitchenMaterial)?.detail[i]}</small>
                   </label>
-                  {kitchenMaterial > 0 && <div className="calc-price-line"><b>≈ {money(kitchenMaterial * PRICE_MARKUP, ar)}</b> {ar ? 'ج.م / م.ط تقريبي' : 'EGP / lm approx.'} <span>· {ar ? 'الـ HPL هو الخامة الأساسية' : 'HPL is the baseline'}</span></div>}
+                  {kitchenMaterial > 0 && <div className="calc-price-line"><b>≈ {money(kitchenMaterial * PRICE_MARKUP, ar)}</b> {ar ? 'ج.م / م.ط تقريبي' : 'EGP / lm approx.'} <span>· {ar ? 'الكلادينج دابل ألومنيوم هو الخامة البديلة' : 'Double aluminium cladding is the baseline'}</span></div>}
                   <OptionSelect ar={ar} label={ar ? 'المفصلات والمجاري' : 'Hinges & runners'} value={kitchenHinges} onChange={(value) => {setKitchenHinges(Number(value)); setReport(null);}} options={KITCHEN_HINGES} />
                   <small className="calc-detail">{KITCHEN_HINGES.find((item) => item.value === kitchenHinges)?.detail[i]}</small>
                   <label className="calc-field">

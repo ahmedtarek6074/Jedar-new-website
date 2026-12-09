@@ -1481,8 +1481,8 @@
 @media screen {
   .calc-stage {
     background:
-      radial-gradient(1000px 300px at 50% -10%, rgba(222, 150, 59, 0.09), transparent 72%),
-      #e9e9e6;
+      radial-gradient(1000px 300px at 50% -10%, rgba(222, 150, 59, 0.05), transparent 72%),
+      #f3f0ea;
     color: #191a18;
   }
 

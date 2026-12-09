@@ -1454,7 +1454,7 @@ function App() {
         {[[0,FiArrowUp,ar?'أعلى الصفحة':'Top of page'],[1,FiArrowDown,ar?'أسفل الصفحة':'Bottom of page']].map(([end,Icon,label])=><button key={end} type="button" aria-label={label} title={label} onClick={()=>window.scrollTo({top:end?document.documentElement.scrollHeight:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}><Icon aria-hidden="true"/></button>)}
       </nav>
       <Footer ar={ar} t={t} onNavigate={navigate} />
-      <FloatingWhatsApp ar={ar} />
+      {page !== 'calculator' && <FloatingWhatsApp ar={ar} />}
       <ProjectModal
         project={selectedProject}
         ar={ar}

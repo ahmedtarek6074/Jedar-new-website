@@ -1,7 +1,7 @@
 import React, {useEffect, useMemo, useRef, useState} from 'react';
 import {
-  FiArrowLeft, FiArrowRight, FiCheck, FiChevronRight, FiInfo, FiMapPin,
-  FiMinus, FiPlus, FiPrinter, FiRefreshCw, FiSend, FiShield, FiTrash2
+  FiArrowLeft, FiArrowRight, FiCheck, FiChevronRight, FiEdit3, FiInfo, FiMapPin,
+  FiMinus, FiPlus, FiPrinter, FiRefreshCw, FiSend, FiShield, FiTrash2, FiUser
 } from 'react-icons/fi';
 import {
   FaWhatsapp, FaInstagram, FaLinkedinIn, FaBehance, FaFacebookF, FaTiktok, FaSnapchatGhost
@@ -296,11 +296,22 @@ const SPACE_PRESETS = {
 const STEPS = [
   {id: 1, name: ['الموقع والوحدة', 'Location & unit']},
   {id: 2, name: ['الباقة', 'Package']},
-  {id: 3, name: ['تفاصيل الفراغات', 'Spaces']},
-  {id: 4, name: ['المطبخ والأحجار', 'Kitchen & stone']},
-  {id: 5, name: ['الأبواب والفرش', 'Doors & FF&E']},
-  {id: 6, name: ['احسب التكلفة', 'Get estimate']}
+  {id: 3, name: ['التفاصيل (اختياري)', 'Details (optional)']},
+  {id: 4, name: ['بياناتك والتقدير', 'Your details']}
 ];
+
+const STEP_COUNT = STEPS.length;
+const DRAFT_KEY = 'jedar-calc-draft-v1';
+
+function readDraft() {
+  try {
+    const raw = localStorage.getItem(DRAFT_KEY);
+    const value = raw ? JSON.parse(raw) : null;
+    return value && typeof value === 'object' ? value : {};
+  } catch {
+    return {};
+  }
+}
 
 let spaceSeed = 100;
 
@@ -362,28 +373,44 @@ function composePhone(raw, countryCode = '+20') {
 
 export function CalculatorPage({ar}) {
   const i = ar ? 0 : 1;
+  const draft = useMemo(readDraft, []);
+  const initialUnit = UNITS.find((item) => item.id === draft.unitId) || UNITS[0];
+  const initialGov = GOVERNORATES.find((item) => item.id === draft.govId) || GOVERNORATES[0];
   const [step, setStep] = useState(1);
-  const [govId, setGovId] = useState('delta');
-  const [cityIndex, setCityIndex] = useState(0);
-  const [unitId, setUnitId] = useState('apartment');
-  const [conditionId, setConditionId] = useState('semi');
-  const [floorId, setFloorId] = useState('typical');
-  const [area, setArea] = useState(160);
-  const [tierId, setTierId] = useState('balanced');
-  const [bimValue, setBimValue] = useState(22000);
-  const [spaces, setSpaces] = useState(() => clonePreset('apartment'));
-  const [kitchenMaterial, setKitchenMaterial] = useState(9800);
-  const [kitchenHinges, setKitchenHinges] = useState(900);
-  const [kitchenMeters, setKitchenMeters] = useState('');
-  const [kitchenCeiling, setKitchenCeiling] = useState(0);
-  const [counterMaterial, setCounterMaterial] = useState('galaxy');
-  const [builtIn, setBuiltIn] = useState(false);
-  const [windowSystem, setWindowSystem] = useState(62000);
-  const [shutterSystem, setShutterSystem] = useState(0);
-  const [interiorDoors, setInteriorDoors] = useState(0);
-  const [furniturePackage, setFurniturePackage] = useState(0);
-  const [curtainsPackage, setCurtainsPackage] = useState(0);
-  const [decorPackage, setDecorPackage] = useState(false);
+  const [govId, setGovId] = useState(initialGov.id);
+  const [cityIndex, setCityIndex] = useState(() => Math.min(Math.max(0, Number(draft.cityIndex) || 0), initialGov.cities.length - 1));
+  const [unitId, setUnitId] = useState(initialUnit.id);
+  const [conditionId, setConditionId] = useState(draft.conditionId || 'semi');
+  const [floorId, setFloorId] = useState(draft.floorId || 'typical');
+  const [area, setArea] = useState(draft.area || 160);
+  const [tierId, setTierId] = useState(draft.tierId || 'balanced');
+  const [bimValue, setBimValue] = useState(typeof draft.bimValue === 'number' ? draft.bimValue : 0);
+  const [spaces, setSpaces] = useState(() => {
+    const restored = Array.isArray(draft.spaces)
+      ? draft.spaces.filter((space) => space && Array.isArray(space.name) && space.name.length === 2)
+      : [];
+    if (!restored.length) return clonePreset(initialUnit.kind);
+    const maxId = restored.reduce((max, space) => Math.max(max, Number(space.id) || 0), 0);
+    if (maxId > spaceSeed) spaceSeed = maxId;
+    return restored;
+  });
+  const [kitchenMaterial, setKitchenMaterial] = useState(typeof draft.kitchenMaterial === 'number' ? draft.kitchenMaterial : 9800);
+  const [kitchenHinges, setKitchenHinges] = useState(typeof draft.kitchenHinges === 'number' ? draft.kitchenHinges : 900);
+  const [kitchenMeters, setKitchenMeters] = useState(draft.kitchenMeters ?? '');
+  const [kitchenCeiling, setKitchenCeiling] = useState(draft.kitchenCeiling ?? 0);
+  const [counterMaterial, setCounterMaterial] = useState(draft.counterMaterial || 'galaxy');
+  const [builtIn, setBuiltIn] = useState(typeof draft.builtIn === 'boolean' ? draft.builtIn : false);
+  const [windowSystem, setWindowSystem] = useState(typeof draft.windowSystem === 'number' ? draft.windowSystem : 0);
+  const [shutterSystem, setShutterSystem] = useState(typeof draft.shutterSystem === 'number' ? draft.shutterSystem : 0);
+  const [interiorDoors, setInteriorDoors] = useState(typeof draft.interiorDoors === 'number' ? draft.interiorDoors : 0);
+  const [furniturePackage, setFurniturePackage] = useState(typeof draft.furniturePackage === 'number' ? draft.furniturePackage : 0);
+  const [curtainsPackage, setCurtainsPackage] = useState(typeof draft.curtainsPackage === 'number' ? draft.curtainsPackage : 0);
+  const [decorPackage, setDecorPackage] = useState(typeof draft.decorPackage === 'boolean' ? draft.decorPackage : false);
+  const [quickFloor, setQuickFloor] = useState('porcelain');
+  const [quickWall, setQuickWall] = useState('paint');
+  const [quickCeiling, setQuickCeiling] = useState('gypsum');
+  const [hasDraft, setHasDraft] = useState(() => Object.keys(draft).length > 0);
+  const [contactsSupported, setContactsSupported] = useState(false);
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [phoneCountry, setPhoneCountry] = useState('+20');
@@ -393,6 +420,8 @@ export function CalculatorPage({ar}) {
   const [calculated, setCalculated] = useState(false);
   const reportRef = useRef(null);
   const leadIdRef = useRef('');
+  const skipDraftRef = useRef(false);
+  const firstSaveRef = useRef(true);
 
   const gov = GOVERNORATES.find((item) => item.id === govId) || GOVERNORATES[0];
   const unit = UNITS.find((item) => item.id === unitId) || UNITS[0];
@@ -406,8 +435,36 @@ export function CalculatorPage({ar}) {
   }, [govId]);
 
   useEffect(() => {
-    if (step === 6) setStatus((current) => current.state === 'error' ? current : {state: 'idle', message: ''});
+    if (step === STEP_COUNT) setStatus((current) => current.state === 'error' ? current : {state: 'idle', message: ''});
   }, [step]);
+
+  useEffect(() => {
+    setContactsSupported(typeof navigator !== 'undefined' && 'contacts' in navigator && 'ContactsManager' in window);
+  }, []);
+
+  // Keep the visitor's choices if they refresh or come back later (no personal data).
+  useEffect(() => {
+    if (skipDraftRef.current) {
+      skipDraftRef.current = false;
+      try { localStorage.removeItem(DRAFT_KEY); } catch {}
+      return;
+    }
+    if (firstSaveRef.current) {
+      firstSaveRef.current = false;
+      if (!hasDraft) return;
+    }
+    try {
+      localStorage.setItem(DRAFT_KEY, JSON.stringify({
+        govId, cityIndex, unitId, conditionId, floorId, area, tierId, bimValue, spaces,
+        kitchenMaterial, kitchenHinges, kitchenMeters, kitchenCeiling, counterMaterial, builtIn,
+        windowSystem, shutterSystem, interiorDoors, furniturePackage, curtainsPackage, decorPackage
+      }));
+    } catch {}
+  }, [
+    govId, cityIndex, unitId, conditionId, floorId, area, tierId, bimValue, spaces,
+    kitchenMaterial, kitchenHinges, kitchenMeters, kitchenCeiling, counterMaterial, builtIn,
+    windowSystem, shutterSystem, interiorDoors, furniturePackage, curtainsPackage, decorPackage
+  ]);
 
   function chooseUnit(nextId) {
     const next = UNITS.find((item) => item.id === nextId) || UNITS[0];
@@ -442,6 +499,81 @@ export function CalculatorPage({ar}) {
   function resetSpaces() {
     setSpaces(clonePreset(unit.kind));
     setReport(null);
+  }
+
+  // One tap replaces editing 3 dropdowns in every room.
+  function applyToAll() {
+    setSpaces((current) => current.map((space) => ({
+      ...space,
+      floor: quickFloor,
+      wall: isWetSpace(space) ? 'porcelain' : quickWall,
+      ceiling: quickCeiling
+    })));
+    setReport(null);
+  }
+
+  function resetAll() {
+    const first = UNITS[0];
+    setGovId('delta');
+    setCityIndex(0);
+    setUnitId(first.id);
+    setConditionId('semi');
+    setFloorId('typical');
+    setArea(160);
+    setTierId('balanced');
+    setBimValue(0);
+    setSpaces(clonePreset(first.kind));
+    setKitchenMaterial(9800);
+    setKitchenHinges(900);
+    setKitchenMeters('');
+    setKitchenCeiling(0);
+    setCounterMaterial('galaxy');
+    setBuiltIn(false);
+    setWindowSystem(0);
+    setShutterSystem(0);
+    setInteriorDoors(0);
+    setFurniturePackage(0);
+    setCurtainsPackage(0);
+    setDecorPackage(false);
+    setName('');
+    setPhone('');
+    setPhoneCountry('+20');
+    setFieldErrors({name: '', phone: ''});
+    setReport(null);
+    setCalculated(false);
+    setHasDraft(false);
+    skipDraftRef.current = true;
+    try { localStorage.removeItem(DRAFT_KEY); } catch {}
+    goTo(1);
+  }
+
+  // Contact Picker API (Chrome on Android): fill name + phone in one tap.
+  async function fillFromContacts() {
+    try {
+      const [contact] = await navigator.contacts.select(['name', 'tel'], {multiple: false});
+      if (!contact) return;
+      const fullName = contact.name?.[0];
+      const number = contact.tel?.[0];
+      if (fullName) setName(fullName);
+      if (number) {
+        const raw = String(number).trim();
+        if (raw.startsWith('+')) {
+          const match = PHONE_COUNTRIES
+            .map((country) => country.code)
+            .sort((a, b) => b.length - a.length)
+            .find((code) => raw.startsWith(code));
+          if (match) {
+            setPhoneCountry(match);
+            setPhone(raw.slice(match.length).replace(/[\s().-]/g, ''));
+          } else {
+            setPhone(raw);
+          }
+        } else {
+          setPhone(raw.replace(/[\s().-]/g, ''));
+        }
+      }
+      setFieldErrors({name: '', phone: ''});
+    } catch {}
   }
 
   const activeCounter = COUNTER_MATERIALS.find((item) => item.value === counterMaterial) || COUNTER_MATERIALS[0];
@@ -565,7 +697,7 @@ export function CalculatorPage({ar}) {
   }
 
   function goTo(next) {
-    const target = Math.min(6, Math.max(1, next));
+    const target = Math.min(STEP_COUNT, Math.max(1, next));
     setStep(target);
     window.setTimeout(() => {
       const panel = document.getElementById('calculator-wizard')?.querySelector('.calc-panel');
@@ -589,7 +721,7 @@ export function CalculatorPage({ar}) {
     goTo(step + 1);
   }
 
-  const progress = Math.round((step / 6) * 100);
+  const progress = Math.round((step / STEP_COUNT) * 100);
   const activeBim = BIM_LEVELS.find((item) => item.value === bimValue) || BIM_LEVELS[0];
   const visitMessage = [
     ar ? 'أرغب في حجز معاينة مجانية — JEDAR' : 'I would like to book a free inspection — JEDAR',
@@ -609,15 +741,15 @@ export function CalculatorPage({ar}) {
           <div className="calc-hero-copy">
             <span className="kicker kicker-light">{ar ? 'أداة جدار التفاعلية' : 'Jedar interactive tool'}</span>
             <h1>{ar ? <>احسب تكلفة التشطيب <em>بنفسك</em></> : <>Estimate your finishing cost <em>yourself</em></>}</h1>
-            <p>{ar ? 'ستة خطوات سريعة تحوّل اختياراتك في الخامات والفراغات والمطبخ إلى مقايسة تقديرية واضحة — بدون التزام وبدون أسعار مخفية.' : 'Six quick steps turn your choices for finishes, spaces and kitchen into a clear indicative estimate — no obligation, no hidden pricing.'}</p>
+            <p>{ar ? 'أربع خطوات قصيرة، والتقدير جاهز بالاختيارات الافتراضية. عدّل بس اللي يهمك — بدون التزام وبدون أسعار مخفية.' : 'Four short steps, and the estimate is ready with sensible defaults. Change only what matters to you — no obligation, no hidden pricing.'}</p>
             <ul className="calc-hero-points">
               <li><FiCheck aria-hidden="true" />{ar ? 'تقدير فوري بعد إدخال الاسم والهاتف' : 'Instant estimate after your name and phone'}</li>
+              <li><FiCheck aria-hidden="true" />{ar ? 'التفاصيل المتقدمة اختيارية — تقدر تتخطاها' : 'Advanced details are optional — skip them'}</li>
               <li><FiCheck aria-hidden="true" />{ar ? 'مقايسة قابلة للطباعة أو الإرسال' : 'Printable and shareable breakdown'}</li>
-              <li><FiCheck aria-hidden="true" />{ar ? 'فريق جدار يراجع التفاصيل معك' : 'The Jedar team reviews the details with you'}</li>
             </ul>
           </div>
           <div className="calc-hero-badge" aria-hidden="true">
-            <span>6</span>
+            <span>4</span>
             <strong>{ar ? 'خطوات' : 'steps'}</strong>
             <small>{ar ? 'تقدير تشطيب' : 'finishing estimate'}</small>
           </div>
@@ -628,8 +760,8 @@ export function CalculatorPage({ar}) {
         <div className="wrap calc-shell">
         <div className="calc-progress">
           <div className="calc-progress-meta">
-            <span>{ar ? 'إنجاز الخطوات' : 'Progress'} <strong>{progress}%</strong></span>
-            <span>{ar ? 'الخطوة الحالية' : 'Current step'} <strong>{step} / 6 — {STEPS[step - 1].name[i]}</strong></span>
+            <span>{ar ? 'خطوتك' : 'Step'} <strong>{ar ? `${step} من ${STEP_COUNT}` : `${step} / ${STEP_COUNT}`} — {STEPS[step - 1].name[i]}</strong></span>
+            <span>{ar ? 'إنجاز' : 'Progress'} <strong>{progress}%</strong></span>
           </div>
           <div className="calc-progress-track"><i style={{width: `${progress}%`}} /></div>
           <nav className="calc-stepper" aria-label={ar ? 'خطوات الحاسبة' : 'Calculator steps'}>
@@ -652,9 +784,9 @@ export function CalculatorPage({ar}) {
           {step === 1 && (
             <div className="calc-section">
               <header className="calc-head">
-                <span>{ar ? 'الخطوة 1 من 6' : 'Step 1 of 6'}</span>
+                <span>{ar ? `الخطوة 1 من ${STEP_COUNT}` : `Step 1 of ${STEP_COUNT}`}</span>
                 <h2>{ar ? 'بيانات الموقع والوحدة والمساحة' : 'Location, unit and area'}</h2>
-                <p>{ar ? 'حدد المحافظة والمدينة ونوع الوحدة وحالة التسليم والدور والمساحة التقريبية.' : 'Choose the governorate, city, unit type, handover condition, floor and approximate area.'}</p>
+                <p>{ar ? 'حدد المحافظة والمدينة ونوع الوحدة والمساحة. حالة التسليم والدور لهما قيمة افتراضية مناسبة — غيّرهما فقط لو مختلفين.' : 'Choose the governorate, city, unit type and area. Handover condition and floor have sensible defaults — change them only if yours differ.'}</p>
               </header>
               <div className="calc-grid-3">
                 <label className="calc-field">
@@ -691,31 +823,39 @@ export function CalculatorPage({ar}) {
                     aria-describedby="calc-area-hint"
                     onChange={(event) => {setArea(event.target.value); setReport(null);}}
                   />
-                  <small id="calc-area-hint">{ar ? 'اكتب رقمًا صحيحًا، خانتان على الأقل (10 م² فأكثر) — بدون بار متحرك.' : 'Enter a valid whole number, at least two digits (10 m² or more) — no slider.'}</small>
+                  <small id="calc-area-hint">{ar ? 'مثال: 120 — أدخل رقمًا صحيحًا (10 م² فأكثر).' : 'e.g. 120 — enter a whole number (10 m² or more).'}</small>
                 </label>
               </div>
               <div className="calc-note"><FiInfo aria-hidden="true" />{ar ? 'المساحة تُستخدم لتقدير التشطيب والفرش؛ يمكنك توزيعها على الفراغات في الخطوة الثالثة.' : 'The area is used for finishes and furniture; you can distribute it across rooms in step three.'}</div>
+              {hasDraft && (
+                <div className="calc-note calc-draft-note">
+                  <FiInfo aria-hidden="true" />
+                  <span>{ar ? 'استعدنا اختياراتك السابقة لتوفير وقتك.' : 'We restored your previous choices to save you time.'}</span>
+                  <button type="button" className="calc-link" onClick={resetAll}>{ar ? 'ابدأ من جديد' : 'Start over'}</button>
+                </div>
+              )}
             </div>
           )}
 
           {step === 2 && (
             <div className="calc-section">
               <header className="calc-head">
-                <span>{ar ? 'الخطوة 2 من 6' : 'Step 2 of 6'}</span>
+                <span>{ar ? `الخطوة 2 من ${STEP_COUNT}` : `Step 2 of ${STEP_COUNT}`}</span>
                 <h2>{ar ? 'الباقة' : 'Package'}</h2>
-                <p>{ar ? 'اختر مستوى التشطيب، ثم BIM / LOD.' : 'Choose the finish level, then BIM / LOD.'}</p>
+                <p>{ar ? 'اختر مستوى التشطيب. BIM / LOD اختياري — أضفه فقط لو محتاج تصميم أو نموذج.' : 'Choose the finish level. BIM / LOD is optional — add it only if you need design or a model.'}</p>
               </header>
               <div className="calc-subhead"><b>{ar ? 'مستوى التشطيب' : 'Finish level'}</b><small>{ar ? 'السعر لكل م² شامل الخامات والتركيب.' : 'Price per m² including materials and installation.'}</small></div>
               <div className="calc-tier-grid">
                 {TIERS.map((item) => (
                   <button key={item.id} type="button" className={`calc-choice${tierId === item.id ? ' is-active' : ''}`} onClick={() => {setTierId(item.id); setReport(null);}}>
                     <span className="calc-choice-top"><b>{item.name[i]}</b><em>{item.tag[i]}</em></span>
+                    <span className="calc-tier-rate">≈ {money(item.rate, ar)} <small>{ar ? 'ج.م / م²' : 'EGP / m²'}</small></span>
                     <span>{item.desc[i]}</span>
                     <i className="calc-choice-check" aria-hidden="true">{tierId === item.id && <FiCheck />}</i>
                   </button>
                 ))}
               </div>
-              <div className="calc-subhead"><b>BIM / LOD</b><small>{ar ? 'اختيار BIM و LOD منفصل عن الباقة.' : 'BIM & LOD choice is separate from the package.'}</small></div>
+              <div className="calc-subhead"><b>BIM / LOD {ar ? '(اختياري)' : '(optional)'}</b><small>{ar ? 'اتركه على «تنفيذ وإشراف فقط» لو مش محتاج تصميم.' : 'Leave it on “Execution & supervision only” if you do not need design.'}</small></div>
               <div className="calc-bim-grid">
                 {BIM_LEVELS.map((item) => (
                   <button key={item.value} type="button" className={`calc-bim${bimValue === item.value ? ' is-active' : ''}`} onClick={() => {setBimValue(item.value); setReport(null);}}>
@@ -732,10 +872,30 @@ export function CalculatorPage({ar}) {
           {step === 3 && (
             <div className="calc-section">
               <header className="calc-head">
-                <span>{ar ? 'الخطوة 3 من 6' : 'Step 3 of 6'}</span>
-                <h2>{ar ? 'تشطيبات كل فراغ' : 'Finishes for every room'}</h2>
-                <p>{ar ? 'اختر الأرضيات والحوائط والسقف لكل فراغ. المساحات محسوبة من إجمالي مساحة الوحدة في الخطوة الأولى، فلا حاجة لإدخالها مرة أخرى.' : 'Choose the floor, walls and ceiling for each room. Areas come from the unit total in step one, so there is nothing to re-enter.'}</p>
+                <span>{ar ? `الخطوة 3 من ${STEP_COUNT}` : `Step 3 of ${STEP_COUNT}`}</span>
+                <h2>{ar ? 'تفاصيل إضافية (اختياري)' : 'Extra details (optional)'}</h2>
+                <p>{ar ? 'التقدير جاهز بالاختيارات الافتراضية. افتح أي قسم فقط لو تحب تظبّط الفراغات أو المطبخ أو الإضافات — أو اضغط «التالي» مباشرة.' : 'The estimate is ready with sensible defaults. Open a section only if you want to tune rooms, kitchen or extras — otherwise just press Next.'}</p>
               </header>
+
+              <details className="calc-accordion">
+                <summary>
+                  <div><b>{ar ? 'تشطيبات الفراغات' : 'Room finishes'}</b><small>{ar ? 'أرضيات وحوائط وسقف لكل غرفة — القيم الافتراضية جاهزة' : 'Floor, walls and ceiling per room — defaults already set'}</small></div>
+                  <span className="calc-accordion-count">{spaces.length}</span>
+                  <FiChevronRight className="calc-accordion-chevron" aria-hidden="true" />
+                </summary>
+                <div className="calc-accordion-body">
+                  <div className="calc-quick-apply">
+                    <div className="calc-quick-apply-head">
+                      <b>{ar ? 'تطبيق سريع على كل الفراغات' : 'Apply to all rooms'}</b>
+                      <small>{ar ? 'اختَر مرة واحدة بدل تعديل كل غرفة — الفراغات الرطبة تأخذ بورسلين للحوائط تلقائيًا.' : 'Pick once instead of editing every room — wet rooms get porcelain walls automatically.'}</small>
+                    </div>
+                    <div className="calc-quick-apply-controls">
+                      <label className="calc-field"><span>{ar ? 'الأرضيات' : 'Floor'}</span><select value={quickFloor} onChange={(event) => setQuickFloor(event.target.value)} aria-label={ar ? 'أرضيات كل الفراغات' : 'Floor for all rooms'}>{FLOOR_FINISHES.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select></label>
+                      <label className="calc-field"><span>{ar ? 'الحوائط' : 'Walls'}</span><select value={quickWall} onChange={(event) => setQuickWall(event.target.value)} aria-label={ar ? 'حوائط كل الفراغات' : 'Walls for all rooms'}>{WALL_FINISHES.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select></label>
+                      <label className="calc-field"><span>{ar ? 'السقف والإضاءة' : 'Ceiling & lighting'}</span><select value={quickCeiling} onChange={(event) => setQuickCeiling(event.target.value)} aria-label={ar ? 'سقف كل الفراغات' : 'Ceiling for all rooms'}>{CEILING_FINISHES.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select></label>
+                      <button type="button" className="calc-btn ghost calc-quick-apply-btn" onClick={applyToAll}><FiCheck aria-hidden="true" />{ar ? 'طبّق على الكل' : 'Apply to all'}</button>
+                    </div>
+                  </div>
               <div className="calc-spaces-bar">
                 <div><span>{ar ? 'الفراغات المختارة' : 'Selected rooms'}</span><strong>{spaces.length}</strong><small>{ar ? 'عدّل الأسماء أو أضف فراغًا خاصًا' : 'Rename rooms or add a custom space'}</small></div>
                 <div className="calc-spaces-actions">
@@ -752,22 +912,22 @@ export function CalculatorPage({ar}) {
                     </div>
                     <div className="calc-space-grid">
                       <label className="calc-field"><span>{ar ? 'الأرضيات' : 'Floor'}</span><select value={space.floor} onChange={(event) => updateSpace(space.id, 'floor', event.target.value)} aria-label={ar ? 'أرضيات الفراغ' : 'Room floor'}>{FLOOR_FINISHES.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select></label>
-                      <label className="calc-field"><span>{ar ? 'الحوائط' : 'Walls'}</span><select value={space.wall} onChange={(event) => updateSpace(space.id, 'wall', event.target.value)} aria-label={ar ? 'حوائط الفراغ' : 'Room walls'}>{(isWetSpace(space) ? WET_WALL_FINISHES : WALL_FINISHES).map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select><small>{ar ? (isWetSpace(space) ? 'مطبخ/حمام: بورسلين أو رخام أو سيراميك — بدون دهانات.' : 'دهانات فقط.') : (isWetSpace(space) ? 'Kitchen/bath: porcelain, marble or ceramic — no paint.' : 'Paint only.')}</small></label>
-                      <label className="calc-field"><span>{ar ? 'السقف والإضاءة' : 'Ceiling & lighting'}</span><select value={space.ceiling} onChange={(event) => updateSpace(space.id, 'ceiling', event.target.value)} aria-label={ar ? 'سقف وإضاءة الفراغ' : 'Room ceiling and lighting'}>{CEILING_FINISHES.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select><small>{CEILING_FINISHES.find((item) => item.id === space.ceiling)?.hint?.[i]}</small></label>
+                      <label className="calc-field"><span>{ar ? 'الحوائط' : 'Walls'}</span><select value={space.wall} onChange={(event) => updateSpace(space.id, 'wall', event.target.value)} aria-label={ar ? 'حوائط الفراغ' : 'Room walls'}>{(isWetSpace(space) ? WET_WALL_FINISHES : WALL_FINISHES).map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select>{isWetSpace(space) && <small>{ar ? 'مطبخ/حمام: بورسلين أو رخام أو سيراميك.' : 'Kitchen/bath: porcelain, marble or ceramic.'}</small>}</label>
+                      <label className="calc-field"><span>{ar ? 'السقف والإضاءة' : 'Ceiling & lighting'}</span><select value={space.ceiling} onChange={(event) => updateSpace(space.id, 'ceiling', event.target.value)} aria-label={ar ? 'سقف وإضاءة الفراغ' : 'Room ceiling and lighting'}>{CEILING_FINISHES.map((item) => <option key={item.id} value={item.id}>{item.name[i]}</option>)}</select></label>
                     </div>
                   </article>
                 ))}
               </div>
-            </div>
-          )}
+                </div>
+              </details>
 
-          {step === 4 && (
-            <div className="calc-section">
-              <header className="calc-head">
-                <span>{ar ? 'الخطوة 4 من 6' : 'Step 4 of 6'}</span>
-                <h2>{ar ? 'المطبخ والأحجار' : 'Kitchen & stone'}</h2>
-                <p>{ar ? 'حدد خامة وحدات المطبخ والمفصلات وعدد الأمتار الطولية، ثم اختر سطح العمل وسقف المطبخ.' : 'Choose the kitchen units, hinges and the linear metres, then pick the countertop and kitchen ceiling.'}</p>
-              </header>
+              <details className="calc-accordion">
+                <summary>
+                  <div><b>{ar ? 'المطبخ وأسطح العمل' : 'Kitchen & countertops'}</b><small>{ar ? 'اترك الأمتار فارغة لو المطبخ مش ضمن المقايسة' : 'Leave metres empty if kitchen units are not included'}</small></div>
+                  <span className="calc-accordion-count">{kitchenMeters ? `${kitchenMeters} ${ar ? 'م.ط' : 'lm'}` : (ar ? 'بدون' : 'None')}</span>
+                  <FiChevronRight className="calc-accordion-chevron" aria-hidden="true" />
+                </summary>
+                <div className="calc-accordion-body">
               <div className="calc-grid-2">
                 <div className="calc-subcard">
                   <h3>{ar ? 'وحدات المطبخ' : 'Kitchen units'}</h3>
@@ -810,16 +970,16 @@ export function CalculatorPage({ar}) {
                 </div>
               </div>
               <div className="calc-note"><FiInfo aria-hidden="true" />{ar ? 'أسعار المتر الطولي والمتر المربع تقديرية ومحدثة على السوق المصري، وتشمل التركيب بدون أجهزة كهربائية. تُعتمد بعد المعاينة وحصر الكميات.' : 'Per-metre and per-m² prices are indicative, updated for the Egyptian market, and include installation without appliances. Confirmed after a site survey and quantity take-off.'}</div>
-            </div>
-          )}
+                </div>
+              </details>
 
-          {step === 5 && (
-            <div className="calc-section">
-              <header className="calc-head">
-                <span>{ar ? 'الخطوة 5 من 6' : 'Step 5 of 6'}</span>
-                <h2>{ar ? 'الأبواب والشبابيك والشاتر والفرش' : 'Doors, windows, shutters, furniture & curtains'}</h2>
-                <p>{ar ? 'اختر أنظمة الألوميتال أو UPVC والشاتر والأبواب الداخلية وباقة الفرش والستائر.' : 'Choose aluminium or UPVC systems, shutters, interior doors, furniture and curtains.'}</p>
-              </header>
+              <details className="calc-accordion">
+                <summary>
+                  <div><b>{ar ? 'الأبواب والشبابيك والفرش' : 'Doors, windows, furniture & curtains'}</b><small>{ar ? 'كلها اختيارية — اتركها زي ما هي لو مش محتاجها' : 'All optional — leave them as they are if not needed'}</small></div>
+                  <span className="calc-accordion-count">{ar ? 'اختياري' : 'Optional'}</span>
+                  <FiChevronRight className="calc-accordion-chevron" aria-hidden="true" />
+                </summary>
+                <div className="calc-accordion-body">
               <div className="calc-grid-2">
                 <div className="calc-subcard">
                   <h3>{ar ? 'الأبواب والشبابيك' : 'Doors & windows'}</h3>
@@ -838,15 +998,19 @@ export function CalculatorPage({ar}) {
                   <label className="calc-check"><input type="checkbox" checked={decorPackage} onChange={(event) => {setDecorPackage(event.target.checked); setReport(null);}} /><span>{ar ? 'إضافة إكسسوارات ديكور ولوحات فنية وسجاد' : 'Add decor accessories, artwork and rugs'}</span></label>
                 </div>
               </div>
+                </div>
+              </details>
+
+              <div className="calc-note"><FiShield aria-hidden="true" />{ar ? 'مش متأكد من أي اختيار؟ سيبه زي ما هو — كل القيم لها افتراضي واضح وتقدر تعدّلها بعدين.' : 'Not sure about a choice? Leave it as it is — every value has a clear default you can change later.'}</div>
             </div>
           )}
 
-          {step === 6 && (
+          {step === 4 && (
             <div className="calc-section">
               <header className="calc-head">
-                <span>{ar ? 'الخطوة 6 من 6' : 'Step 6 of 6'}</span>
+                <span>{ar ? `الخطوة ${STEP_COUNT} من ${STEP_COUNT}` : `Step ${STEP_COUNT} of ${STEP_COUNT}`}</span>
                 <h2>{ar ? 'احصل على تقديرك الآن' : 'Get your estimate now'}</h2>
-                <p>{ar ? 'الاسم ورقم الهاتف مطلوبان. اضغط «احسب التكلفة» لعرض المقايسة وتسجيل الطلب.' : 'Name and phone number are required. Press “Calculate” to reveal the breakdown and record the request.'}</p>
+                <p>{ar ? 'الاسم ورقم الهاتف مطلوبان فقط. اضغط «احسب التكلفة» لعرض المقايسة وتسجيل الطلب.' : 'Just your name and phone. Press “Calculate” to reveal the breakdown and record the request.'}</p>
               </header>
               <div className="calc-summary">
                 <div><span>{ar ? 'الموقع' : 'Location'}</span><strong>{gov.cities[cityIndex]?.[i]}</strong></div>
@@ -855,10 +1019,16 @@ export function CalculatorPage({ar}) {
                 <div><span>{ar ? 'BIM' : 'BIM'}</span><strong>{activeBim.tag[i]}</strong></div>
               </div>
               <form className="calc-lead" onSubmit={calculate} noValidate>
+                {contactsSupported && (
+                  <div className="calc-contact-fill">
+                    <button type="button" className="calc-btn ghost" onClick={fillFromContacts}><FiUser aria-hidden="true" />{ar ? 'تعبئة الاسم والهاتف من جهات الاتصال' : 'Fill name & phone from contacts'}</button>
+                  </div>
+                )}
                 <label className={`calc-field${fieldErrors.name ? ' is-invalid' : ''}`}>
                   <span>{ar ? 'الاسم بالكامل *' : 'Full name *'}</span>
                   <input
                     type="text" name="name" id="calc-name" autoComplete="name" maxLength={80} minLength={3}
+                    autoCapitalize="words" autoCorrect="off" spellCheck={false} enterKeyHint="next" autoFocus
                     aria-label={ar ? 'الاسم بالكامل' : 'Full name'}
                     value={name} placeholder={ar ? 'مثال: م. أحمد محمود' : 'e.g. Ahmed Mahmoud'} required
                     aria-invalid={fieldErrors.name ? 'true' : 'false'}
@@ -872,6 +1042,7 @@ export function CalculatorPage({ar}) {
                   <div className="calc-phone-row">
                     <select
                       name="phone-country" id="calc-phone-country"
+                      autoComplete="tel-country-code"
                       aria-label={ar ? 'كود البلد' : 'Country code'}
                       value={phoneCountry}
                       onChange={(event) => {setPhoneCountry(event.target.value); if (fieldErrors.phone) setFieldErrors((current) => ({...current, phone: ''}));}}
@@ -884,6 +1055,7 @@ export function CalculatorPage({ar}) {
                     </select>
                     <input
                       type="tel" name="phone" id="calc-phone" autoComplete="tel" inputMode="tel" dir="ltr" maxLength={20}
+                      enterKeyHint="done"
                       aria-label={ar ? 'رقم الهاتف أو واتساب' : 'Phone or WhatsApp'}
                       value={phone} placeholder={selectedPhoneCountry.placeholder} required
                       aria-invalid={fieldErrors.phone ? 'true' : 'false'}
@@ -893,6 +1065,7 @@ export function CalculatorPage({ar}) {
                   </div>
                   {fieldErrors.phone && <small className="calc-field-error" id="calc-phone-error" role="alert">{fieldErrors.phone}</small>}
                 </label>
+                <div className="calc-privacy"><FiShield aria-hidden="true" /><span>{ar ? 'رقمك يُستخدم للتواصل بخصوص هذا التقدير فقط — بدون رسائل إعلانية.' : 'Your number is only used to contact you about this estimate — no marketing messages.'}</span></div>
                 <button type="submit" className="calc-btn primary" disabled={status.state === 'saving'}>
                   {status.state === 'saving' ? <FiRefreshCw className="calc-spin" aria-hidden="true" /> : <FiSend aria-hidden="true" />}
                   {status.state === 'saving' ? (ar ? 'جارٍ الحساب…' : 'Calculating…') : (ar ? 'احسب التكلفة الآن' : 'Calculate my estimate')}
@@ -905,13 +1078,13 @@ export function CalculatorPage({ar}) {
 
         <div className="calc-dock">
           <div className="calc-dock-meta">
-            <span>{ar ? 'الخطوة' : 'Step'} <strong>{step} / 6</strong></span>
+            <span>{ar ? 'الخطوة' : 'Step'} <strong>{ar ? `${step} من ${STEP_COUNT}` : `${step} / ${STEP_COUNT}`}</strong></span>
             <span><FiMapPin aria-hidden="true" />{gov.cities[cityIndex]?.[i]}</span>
             <span>{area} {ar ? 'م²' : 'm²'}</span>
           </div>
           <div className="calc-dock-actions">
             <button type="button" className="calc-btn ghost" onClick={() => goTo(step - 1)} disabled={step === 1}><FiArrowLeft className="flip-rtl" aria-hidden="true" />{ar ? 'السابق' : 'Back'}</button>
-            {step < 6 ? <button type="button" className="calc-btn primary" onClick={next}>{ar ? 'التالي' : 'Next'}<FiArrowRight className="flip-rtl" aria-hidden="true" /></button> : <button type="button" className="calc-btn primary" onClick={() => document.querySelector('.calc-lead')?.requestSubmit()}><FiCheck aria-hidden="true" />{ar ? 'احسب التكلفة' : 'Calculate'}</button>}
+            {step < STEP_COUNT ? <button type="button" className="calc-btn primary" onClick={next}>{ar ? 'التالي' : 'Next'}<FiArrowRight className="flip-rtl" aria-hidden="true" /></button> : <button type="button" className="calc-btn primary" onClick={() => document.querySelector('.calc-lead')?.requestSubmit()}><FiCheck aria-hidden="true" />{ar ? 'احسب التكلفة' : 'Calculate'}</button>}
           </div>
         </div>
         </div>
@@ -927,6 +1100,7 @@ export function CalculatorPage({ar}) {
               <p className="calc-per-sqm">{ar ? 'سعر المتر المربع التقريبي للتشطيب الكامل' : 'Approx. rate per m² for the full finishing scope'}: <bdi dir="ltr">≈ {money(report.grand / (Number(area) || 1), ar)} {ar ? 'ج.م / م²' : 'EGP / m²'}</bdi></p>
             </div>
             <div className="calc-report-actions">
+              <button type="button" className="calc-btn ghost" onClick={() => goTo(1)}><FiEdit3 aria-hidden="true" />{ar ? 'تعديل الاختيارات' : 'Edit choices'}</button>
               <button type="button" className="calc-btn ghost" onClick={() => window.print()}><FiPrinter aria-hidden="true" />{ar ? 'طباعة / PDF' : 'Print / PDF'}</button>
               <button type="button" className="calc-btn whatsapp" onClick={sendWhatsApp}><FaWhatsapp aria-hidden="true" />{ar ? 'إرسال واتساب' : 'Send on WhatsApp'}</button>
             </div>

@@ -225,7 +225,7 @@ const COUNTER_MATERIALS = [
 // Backsplash fills the space between kitchen units.
 // These options choose which material covers that gap; area is taken from the kitchen run.
 const BACKSPLASH = [
-  {value: 'walls', height: 0.25, rate: 0, name: ['من نفس خامة حوائط المطبخ — مشمول ضمن الباقة', 'Matching kitchen wall finish — included in the package'], detail: ['المسافة بين الوحدتين مغطاة بنفس خامة حوائط المطبخ، والتجهيز مشمول ضمن الباقة من غير خامة إضافية.', 'The space between kitchen units is covered in the same finish as the kitchen walls, included in the package with no extra material.']},
+  {value: 'walls', height: 0.25, rate: 0, name: ['من نفس خامة حوائط المطبخ ومشمول ضمن الباقة', 'Matching kitchen wall finish — included in the package'], detail: ['المسافة بين الوحدتين مغطاة بنفس خامة حوائط المطبخ، والتجهيز مشمول ضمن الباقة من غير خامة إضافية.', 'The space between kitchen units is covered in the same finish as the kitchen walls, included in the package with no extra material.']},
   {value: 'counter', height: 0.25, rate: 1, name: ['من نفس خامة الكاونتر توب', 'Matching countertop material'], detail: ['المسافة بين الوحدتين مغطاة بنفس خامة الكاونتر توب المختارة، بنفس اللون والتشطيب لشكل أرقى.', 'The space between kitchen units is covered in the selected countertop material, matching colour and finish.']},
   {value: 'porcelain-120x60', height: 0.6, rate: 2200, name: ['بورسلين 120×60', 'Porcelain 120×60'], detail: ['لوح بورسلين كبير 120×60 يغطي المسافة بين الوحدتين، مقاوم للمياه والبقع وسهل التنظيف.', 'A large-format 120×60 porcelain panel covering the space between kitchen units; water- and stain-resistant and easy to clean.']}
 ];

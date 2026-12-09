@@ -201,23 +201,23 @@ const KITCHEN_CEILINGS = [
 const COUNTER_MATERIALS = [
   {value: 'none', rate: 0, name: ['بدون كونترتوب إضافي', 'No extra countertop'], detail: ['بدون سطح عمل إضافي في المقايسة.', 'No extra worktop in the estimate.']},
   {value: 'hpl', rate: 3040, name: ['HPL عالي الضغط (اقتصادي)', 'High-pressure HPL (budget)'], detail: ['سطح HPL مضغوط 12 مم على قلب مقاوم للرطوبة، مقاوم للخدش والحرارة المعتدلة، بدون فواصل ظاهرة، سعر اقتصادي لكن الحواف تحتاج عناية.', '12 mm compact HPL on a moisture-resistant core, scratch- and moderate-heat resistant, no visible seams; budget price but the edges need care.']},
-  {value: 'granite-eg', rate: 3440, name: ['جرانيت مصري (بلاك أسوان / رمادي)', 'Egyptian granite (Black Aswan / grey)'], detail: ['جرانيت طبيعي مصري (أسود أسوان / بلاك أسوان أو رمادي), سماكة 2–3 سم، حواف مشطوفة أو مقوسة، مقاوم للحرارة والخدش جدًا، امتصاص مياه منخفض (~0.2–0.4%) لكنه مسامي شوية ويحتاج عزل وتلميع كل فترة.', 'Egyptian natural granite (Black Aswan or grey), 2–3 cm, chamfered or bullnose edges; very heat- and scratch-resistant, low water absorption (~0.2–0.4%) but still porous, so it needs sealing and periodic polishing.']},
-  {value: 'granite-white', rate: 3440, name: ['جرانيت أبيض', 'White granite'], detail: ['جرانيت أبيض طبيعي مسامي، مش رخام الكالسيت، سماكة 2–3 سم، مصقول، يحتاج عزل لحماية البقع.', 'Natural porous white granite (not calcitic marble), 2–3 cm, polished; needs sealing to protect against stains.']},
+  {value: 'granite-eg', rate: 3400, name: ['جرانيت مصري (بلاك أسوان / رمادي)', 'Egyptian granite (Black Aswan / grey)'], detail: ['جرانيت طبيعي مصري (أسود أسوان / بلاك أسوان أو رمادي), سماكة 2–3 سم، حواف مشطوفة أو مقوسة، مقاوم للحرارة والخدش جدًا، امتصاص مياه منخفض (~0.2–0.4%) لكنه مسامي شوية ويحتاج عزل وتلميع كل فترة.', 'Egyptian natural granite (Black Aswan or grey), 2–3 cm, chamfered or bullnose edges; very heat- and scratch-resistant, low water absorption (~0.2–0.4%) but still porous, so it needs sealing and periodic polishing.']},
+  {value: 'granite-white', rate: 3400, name: ['جرانيت أبيض', 'White granite'], detail: ['جرانيت أبيض طبيعي مسامي، مش رخام الكالسيت، سماكة 2–3 سم، مصقول، يحتاج عزل لحماية البقع.', 'Natural porous white granite (not calcitic marble), 2–3 cm, polished; needs sealing to protect against stains.']},
   {value: 'granite-red', rate: 3600, name: ['جرانيت أحمر (ريد جرانيت)', 'Red granite'], detail: ['جرانيت أحمر طبيعي من درجات الأحمر الغامق والفاتح، سماكة 2–3 سم، مصقول، مسامي ويحتاج عزل.', 'Natural red granite in dark and light shades, 2–3 cm, polished; porous and needs sealing.']},
-  {value: 'granite-green', rate: 3680, name: ['جرانيت أخضر (جرين جرانيت)', 'Green granite'], detail: ['جرانيت أخضر طبيعي (أوبالا / سيرا سوفينا) بعروق ملونة، سماكة 2–3 سم، مصقول، يحتاج عزل.', 'Natural green granite (Opala / Serra Sovereign styles) with coloured veining, 2–3 cm, polished; needs sealing.']},
-  {value: 'granite-blue', rate: 3840, name: ['جرانيت أزرق (بلو جرانيت)', 'Blue granite'], detail: ['جرانيت أزرق طبيعي بعروق بيضاء أو سوداء، سماكة 2–3 سم، مصقول، يحتاج عزل وتلميع.', 'Natural blue granite with white or black veining, 2–3 cm, polished; needs sealing and polishing.']},
-  {value: 'marble-eg', rate: 4160, name: ['رخام مصري (جلالة / قاش / سيلفيا)', 'Egyptian marble (Galala / Qash / Sylvia)'], detail: ['رخام طبيعي مصري، سماكة 2 سم، تشطيب مصقول أو هوند كاشيفو، حواف مشطوفة، امتصاص مياه أعلى من الجرانيت (~0.5–1%)، بيتأثر بالليمون والخل، ويحتاج عزل ضد البقع ومسح فوري.', 'Egyptian natural marble, 2 cm, polished or honed finish, chamfered edge; higher water absorption than granite (~0.5–1%), sensitive to lemon and vinegar, needs stain sealing and immediate wiping.']},
-  {value: 'marble-sahel-salem', rate: 4320, name: ['ساحل سالم (Sahel Salem)', 'Sahel Salem'], detail: ['رخام مصري بقاعدة أبيض بيج وعروق ذهبية/بنية، سماكة 2 سم، مصقول، يحتاج عزل ضد البقع.', 'Egyptian marble with a beige-white base and golden/brown veining, 2 cm, polished; needs stain sealing.']},
+  {value: 'granite-green', rate: 3700, name: ['أوبالا (Opala)', 'Opala granite'], detail: ['جرانيت أخضر طبيعي بخلطات بيضاء وسوداء وبنية أو خطوط ملونة (أوبالا), سماكة 2–3 سم، مصقول، يحتاج عزل.', 'Natural green granite with white, black, brown or coloured markings (Opala), 2–3 cm, polished; needs sealing.']},
+  {value: 'granite-blue', rate: 3800, name: ['بهاما (Bahama)', 'Bahama granite'], detail: ['جرانيت أزرق طبيعي بخلطات بيضاء أو سوداء أو بقع ملونة، سماكة 2–3 سم، مصقول، يحتاج عزل وتلميع.', 'Natural blue granite with white, black or coloured markings, 2–3 cm, polished; needs sealing and polishing.']},
+  {value: 'marble-eg', rate: 4200, name: ['رخام مصري (جلالة / قاش / سيلفيا)', 'Egyptian marble (Galala / Qash / Sylvia)'], detail: ['رخام طبيعي مصري، سماكة 2 سم، تشطيب مصقول أو هوند كاشيفو، حواف مشطوفة، امتصاص مياه أعلى من الجرانيت (~0.5–1%)، بيتأثر بالليمون والخل، ويحتاج عزل ضد البقع ومسح فوري.', 'Egyptian natural marble, 2 cm, polished or honed finish, chamfered edge; higher water absorption than granite (~0.5–1%), sensitive to lemon and vinegar, needs stain sealing and immediate wiping.']},
+  {value: 'marble-sahel-salem', rate: 4300, name: ['ساحل سالم (Sahel Salem)', 'Sahel Salem'], detail: ['رخام مصري بقاعدة أبيض بيج وعروق ذهبية/بنية، سماكة 2 سم، مصقول، يحتاج عزل ضد البقع.', 'Egyptian marble with a beige-white base and golden/brown veining, 2 cm, polished; needs stain sealing.']},
   {value: 'marble-bianco', rate: 4400, name: ['بيانكو (Bianco)', 'Bianco'], detail: ['رخام أبيض فاخر بخطوط خفيفة، سماكة 2 سم، مصقول أو هوند، بيتأثر بالليمون والخل، يحتاج عزل وصيانة.', 'Luxury white marble with fine veining, 2 cm, polished or honed; sensitive to acids, needs sealing and care.']},
-  {value: 'granite-black-aba', rate: 4480, name: ['بلاك أبا (أسود أبا)', 'Black Aba granite'], detail: ['جرانيت أسود مصري شهير من أبا بحبيبات غامقة ولمعان قوي، سماكة 2–3 سم، مصقول، يحتاج عزل وتلميع.', 'Popular Egyptian black granite from Aba with dark flecks and a strong polish, 2–3 cm; needs sealing and polishing.']},
-  {value: 'granite-black-galala', rate: 4480, name: ['بلاك جلالة (أسود الجلالة)', 'Black Galala granite'], detail: ['جرانيت أسود مصري من الجلالة بحبيبات كثيفة، سماكة 2–3 سم، مصقول، مقاوم جدًا للخدش، يحتاج عزل.', 'Egyptian black granite from Galala with dense grain, 2–3 cm, polished; very scratch-resistant, needs sealing.']},
-  {value: 'marble-maximus', rate: 4480, name: ['ماكسيموس (Maximus)', 'Maximus'], detail: ['رخام مصري جلالة، شكل أبيض بعروق ذهبية/بنية ناعمة، سماكة 2 سم، مصقول أو هوند، يحتاج عزل ضد البقع.', 'Egyptian Galala marble, white with soft golden or brown veining, 2 cm, polished or honed; needs stain sealing.']},
-  {value: 'granite-black-tiger', rate: 4720, name: ['بلاك تايجر (أسود تايجر)', 'Black Tiger granite'], detail: ['جرانيت أسود بعروق بيضاء أو رمادية متتاندفة بشكل خطوط (تايجر), سماكة 2–3 سم، مصقول، مسامي ويحتاج عزل، كثير الطلب في المطابخ.', 'Black granite with white or grey veining in a tiger-stripe pattern, 2–3 cm, polished, porous and needing sealing; popular for kitchens.']},
-  {value: 'marble-jura', rate: 4720, name: ['جورا (Jura)', 'Jura'], detail: ['رخام مصري بقاعدة أبيض/كريمي وعروق رمادية وبنية، سماكة 2 سم، تشطيب مصقول، يحتاج عزل.', 'Egyptian marble with a white/cream base and grey and brown veining, 2 cm, polished; needs sealing.']},
-  {value: 'granite-imported', rate: 5440, name: ['جرانيت مستورد (دابل بلاك / تان براون)', 'Imported granite (Double Black / Tan Brown)'], detail: ['جرانيت مستورد بألوان ثابتة وحبيبات كثيفة، سماكة 2–3 سم، مصقول، مقاوم للحرارة والخدش والبكتيريا، امتصاص منخفض، ويحتاج عزل دوري. دابل بلاك (Double Black) لون أسود كامل وحبيبات غامقة خفيفة.', 'Imported granite with consistent colour and dense grain, 2–3 cm, polished; heat-, scratch- and bacteria-resistant, low absorption, needs periodic sealing. Double Black is a solid black with subtle dark flecks.']},
-  {value: 'galaxy', rate: 5760, name: ['جرانيت جلاكسي', 'Galaxy granite'], detail: ['جرانيت طبيعي جلاكسي، حبيبات داكنة في قاعدة فاتحة، سماكة 2–3 سم، مصقول، من أقوى الخامات للحرارة والخدش، يحتاج عزل وتلميع.', 'Natural Galaxy granite with dark flecks in a light base, 2–3 cm, polished; one of the strongest options for heat and scratches, needs sealing and polishing.']},
+  {value: 'granite-black-aba', rate: 4500, name: ['بلاك أبا (أسود أبا)', 'Black Aba granite'], detail: ['جرانيت أسود مصري شهير من أبا بحبيبات غامقة ولمعان قوي، سماكة 2–3 سم، مصقول، يحتاج عزل وتلميع.', 'Popular Egyptian black granite from Aba with dark flecks and a strong polish, 2–3 cm; needs sealing and polishing.']},
+  {value: 'granite-black-galala', rate: 4500, name: ['بلاك جلالة (أسود الجلالة)', 'Black Galala granite'], detail: ['جرانيت أسود مصري من الجلالة بحبيبات كثيفة، سماكة 2–3 سم، مصقول، مقاوم جدًا للخدش، يحتاج عزل.', 'Egyptian black granite from Galala with dense grain, 2–3 cm, polished; very scratch-resistant, needs sealing.']},
+  {value: 'marble-maximus', rate: 4500, name: ['ماكسيموس (Maximus)', 'Maximus'], detail: ['رخام مصري جلالة، شكل أبيض بعروق ذهبية/بنية ناعمة، سماكة 2 سم، مصقول أو هوند، يحتاج عزل ضد البقع.', 'Egyptian Galala marble, white with soft golden or brown veining, 2 cm, polished or honed; needs stain sealing.']},
+  {value: 'granite-black-tiger', rate: 4700, name: ['بلاك تايجر (أسود تايجر)', 'Black Tiger granite'], detail: ['جرانيت أسود بعروق بيضاء أو رمادية متتاندفة بشكل خطوط (تايجر), سماكة 2–3 سم، مصقول، مسامي ويحتاج عزل، كثير الطلب في المطابخ.', 'Black granite with white or grey veining in a tiger-stripe pattern, 2–3 cm, polished, porous and needing sealing; popular for kitchens.']},
+  {value: 'marble-jura', rate: 4700, name: ['جورا (Jura)', 'Jura'], detail: ['رخام مصري بقاعدة أبيض/كريمي وعروق رمادية وبنية، سماكة 2 سم، تشطيب مصقول، يحتاج عزل.', 'Egyptian marble with a white/cream base and grey and brown veining, 2 cm, polished; needs sealing.']},
+  {value: 'granite-imported', rate: 5400, name: ['جرانيت مستورد (دابل بلاك / تان براون)', 'Imported granite (Double Black / Tan Brown)'], detail: ['جرانيت مستورد بألوان ثابتة وحبيبات كثيفة، سماكة 2–3 سم، مصقول، مقاوم للحرارة والخدش والبكتيريا، امتصاص منخفض، ويحتاج عزل دوري. دابل بلاك (Double Black) لون أسود كامل وحبيبات غامقة خفيفة.', 'Imported granite with consistent colour and dense grain, 2–3 cm, polished; heat-, scratch- and bacteria-resistant, low absorption, needs periodic sealing. Double Black is a solid black with subtle dark flecks.']},
+  {value: 'galaxy', rate: 5800, name: ['جرانيت جلاكسي', 'Galaxy granite'], detail: ['جرانيت طبيعي جلاكسي، حبيبات داكنة في قاعدة فاتحة، سماكة 2–3 سم، مصقول، من أقوى الخامات للحرارة والخدش، يحتاج عزل وتلميع.', 'Natural Galaxy granite with dark flecks in a light base, 2–3 cm, polished; one of the strongest options for heat and scratches, needs sealing and polishing.']},
   {value: 'corian', rate: 7360, name: ['كوريان صناعي (Solid Surface)', 'Corian solid surface'], detail: ['سطح متصل صناعي (أكريليك + ملء) بدون فواصل، سماكة ~12 مم، قابل للتجليخ وإصلاح الخدوش، مقاوم للبكتيريا، لكنه بيتأثر بالحرارة العالية (حط قاعدة تحت الحلل).', 'Seamless solid surface (acrylic + filler), ~12 mm, sandable with repairable scratches, bacteria-resistant; sensitive to high heat, so use trivets under hot pots.']},
-  {value: 'marble-imported', rate: 7840, name: ['رخام مستورد (كارارا / كريما مرمريت)', 'Imported marble (Carrara / Crema Marfil)'], detail: ['رخام طبيعي مستورد، سماكة 2 سم، مصقول أو هوند، عروق وشكل فاخر، امتصاص أعلى من الجرانيت، بيتأثر بالأحماض وبيحتاج عزل قوي وصيانة منتظمة.', 'Imported natural marble, 2 cm, polished or honed; luxurious veining, higher absorption than granite, affected by acids and needs strong sealing and regular care.']},
+  {value: 'marble-imported', rate: 7800, name: ['رخام مستورد (كارارا / كريما مرمريت)', 'Imported marble (Carrara / Crema Marfil)'], detail: ['رخام طبيعي مستورد، سماكة 2 سم، مصقول أو هوند، عروق وشكل فاخر، امتصاص أعلى من الجرانيت، بيتأثر بالأحماض وبيحتاج عزل قوي وصيانة منتظمة.', 'Imported natural marble, 2 cm, polished or honed; luxurious veining, higher absorption than granite, affected by acids and needs strong sealing and regular care.']},
   {value: 'quartz', rate: 9200, name: ['كوارتز هندسي', 'Engineered quartz'], detail: ['كوارتز معدني ~93% + راتنج، سماكة 2–3 سم، مقاوم للخدش والبقع والحرارة، امتصاص شبه معدوم، تشطيب موحد وألوان ثابتة، من أغلى الخامات الصناعية.', 'Engineered quartz ~93% mineral + resin, 2–3 cm, scratch-, stain- and heat-resistant with near-zero absorption; uniform finish and consistent colour — among the priciest engineered surfaces.']},
   {value: 'onyx', rate: 10800, name: ['أونيكس / ترافرتين طبيعي', 'Onyx / travertine'], detail: ['أونيكس أو ترافرتين طبيعي بشكل شفاف/عروق مميزة، سماكة 2 سم، الأغلى والأفخم، مسامي جدًا وبيحتاج عزل قوي، مناسب أكثر لكونترتوب ديكوري أو حمامات ضيوف مش للاستخدام اليومي العنيف.', 'Natural onyx or travertine with translucency and statement veining, 2 cm; the most expensive and luxurious, but highly porous and needs heavy sealing — best for a decorative counter or guest bathroom, not heavy daily use.']}
 ];
@@ -459,6 +459,7 @@ export function CalculatorPage({ar}) {
   const [kitchenMaterial, setKitchenMaterial] = useState(() => KITCHEN_MATERIALS.some((item) => item.value === draft.kitchenMaterial) ? draft.kitchenMaterial : 5200);
   const [kitchenHinges, setKitchenHinges] = useState(typeof draft.kitchenHinges === 'number' ? draft.kitchenHinges : 900);
   const [kitchenMeters, setKitchenMeters] = useState(draft.kitchenMeters ?? '');
+  const [counterMeters, setCounterMeters] = useState(draft.counterMeters ?? '');
   const [kitchenCeiling, setKitchenCeiling] = useState(draft.kitchenCeiling ?? 0);
   const [counterMaterial, setCounterMaterial] = useState(() => COUNTER_MATERIALS.some((item) => item.value === draft.counterMaterial) ? draft.counterMaterial : 'hpl');
   const [backsplash, setBacksplash] = useState(() => BACKSPLASH.some((item) => item.value === draft.backsplash) ? draft.backsplash : 'walls');
@@ -519,13 +520,13 @@ export function CalculatorPage({ar}) {
     try {
       localStorage.setItem(DRAFT_KEY, JSON.stringify({
         govId, cityIndex, unitId, conditionId, floorId, area, tierId, bimValue, spaces,
-        kitchenMaterial, kitchenHinges, kitchenMeters, kitchenCeiling, counterMaterial, backsplash, builtIn,
+        kitchenMaterial, kitchenHinges, kitchenMeters, counterMeters, kitchenCeiling, counterMaterial, backsplash, builtIn,
         windowSystem, interiorDoors, furniturePackage, curtainsPackage, decorPackage
       }));
     } catch {}
   }, [
     govId, cityIndex, unitId, conditionId, floorId, area, tierId, bimValue, spaces,
-    kitchenMaterial, kitchenHinges, kitchenMeters, kitchenCeiling, counterMaterial, backsplash, builtIn,
+    kitchenMaterial, kitchenHinges, kitchenMeters, counterMeters, kitchenCeiling, counterMaterial, backsplash, builtIn,
     windowSystem, interiorDoors, furniturePackage, curtainsPackage, decorPackage
   ]);
 
@@ -591,6 +592,7 @@ export function CalculatorPage({ar}) {
     setKitchenMaterial(5200);
     setKitchenHinges(900);
     setKitchenMeters('');
+    setCounterMeters('');
     setKitchenCeiling(0);
     setCounterMaterial('hpl');
     setBacksplash('walls');
@@ -652,12 +654,16 @@ export function CalculatorPage({ar}) {
     const meters = Math.max(0, Number(kitchenMeters) || 0);
     const kitchenSpace = spaces.find((space) => /مطبخ|kitchen/i.test(space.name.join(' ')));
     const kitchenArea = Number(kitchenSpace?.area) || Math.max(10, meters * 1.8);
-    const counterLengthCost = activeCounter.rate * 0.7;
     const kitchenCeilingCost = meters > 0 ? activeKitchenCeiling.rate * kitchenArea : 0;
+    const marbleMeters = Math.max(0, Number(counterMeters) || 0);
+    const counterRun = marbleMeters > 0 ? marbleMeters : meters;
+    const counterArea = counterRun * 0.7;
+    const counterCost = activeCounter.rate * counterArea;
+    const kitchenUnitsCost = (kitchenMaterial + kitchenHinges) * meters;
     const backsplashArea = meters * (activeBacksplash.height || 0);
     const backsplashRate = activeBacksplash.rate === 1 ? activeCounter.rate : (activeBacksplash.rate || 0);
     const backsplashCost = backsplashArea * backsplashRate;
-    const kitchen = ((kitchenMaterial + kitchenHinges + counterLengthCost) * meters + backsplashCost + (builtIn ? 28000 : 0) + kitchenCeilingCost) * PRICE_MARKUP;
+    const kitchen = (kitchenUnitsCost + counterCost + backsplashCost + (builtIn ? 28000 : 0) + kitchenCeilingCost) * PRICE_MARKUP;
     const openings = (windowSystem + interiorDoors) * PRICE_MARKUP;
     const acUnits = spaces
       .map((space) => AC_OPTIONS.find((item) => item.value === Number(space.ac)) || AC_OPTIONS[0])
@@ -673,7 +679,9 @@ export function CalculatorPage({ar}) {
       kitchenArea,
       kitchenMeters: meters,
       kitchenCeilingCost,
-      counterLengthCost,
+      marbleMeters,
+      counterArea,
+      counterCost,
       backsplashArea,
       backsplashRate,
       backsplashCost: backsplashCost * PRICE_MARKUP,
@@ -685,11 +693,11 @@ export function CalculatorPage({ar}) {
       min: Math.round((grand * 0.92) / 1000) * 1000,
       max: Math.round((grand * 1.08) / 1000) * 1000
     };
-  }, [area, tier, condition, floor, spaces, bimValue, kitchenMaterial, kitchenHinges, counterMaterial, backsplash, kitchenMeters, kitchenCeiling, builtIn, windowSystem, interiorDoors, furniturePackage, curtainsPackage, decorPackage, activeCounter.rate, activeBacksplash.height, activeBacksplash.rate, activeKitchenCeiling.rate]);
+  }, [area, tier, condition, floor, spaces, bimValue, kitchenMaterial, kitchenHinges, counterMaterial, backsplash, kitchenMeters, counterMeters, kitchenCeiling, builtIn, windowSystem, interiorDoors, furniturePackage, curtainsPackage, decorPackage, activeCounter.rate, activeBacksplash.height, activeBacksplash.rate, activeKitchenCeiling.rate]);
 
   // Hide every price until the user presses "احسب التكلفة"; any change re-hides it.
   useEffect(() => { setCalculated(false); setReport(null); }, [
-    area, tierId, conditionId, floorId, spaces, bimValue, kitchenMaterial, kitchenHinges, kitchenMeters, kitchenCeiling,
+    area, tierId, conditionId, floorId, spaces, bimValue, kitchenMaterial, kitchenHinges, kitchenMeters, counterMeters, kitchenCeiling,
     counterMaterial, backsplash, builtIn, windowSystem, interiorDoors,
     furniturePackage, curtainsPackage, decorPackage
   ]);
@@ -708,7 +716,8 @@ export function CalculatorPage({ar}) {
       `${ar ? 'BIM / LOD' : 'BIM / LOD'}: ${BIM_LEVELS.find((item) => item.value === bimValue)?.name[i] || '—'}`,
       `${ar ? 'المطبخ' : 'Kitchen'}: ${KITCHEN_MATERIALS.find((item) => item.value === kitchenMaterial)?.name[i] || '—'} · ${KITCHEN_HINGES.find((item) => item.value === kitchenHinges)?.name[i] || '—'}${totals.kitchenMeters > 0 ? ` — ${totals.kitchenMeters} ${ar ? 'م.ط' : 'lm'}` : ''}`,
       `${ar ? 'سقف المطبخ' : 'Kitchen ceiling'}: ${activeKitchenCeiling.name[i]}`,
-      `${ar ? 'الكونترتوب' : 'Countertop'}: ${activeCounter.name[i]}${totals.kitchenMeters > 0 ? ` — ≈ ${money(activeCounter.rate * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'} (${money(totals.kitchenMeters * 0.7, ar)} ${ar ? 'م² تقريبًا' : 'approx. m²'})` : ''}${builtIn ? (ar ? ' + تجهيز أجهزة Built-in' : ' + built-in appliances') : ''}`,
+      `${ar ? 'الكونترتوب' : 'Countertop'}: ${activeCounter.name[i]}${totals.counterArea > 0 ? ` — ≈ ${money(activeCounter.rate * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'} (${money(totals.counterArea, ar)} ${ar ? 'م² تقريبًا' : 'approx. m²'})` : ''}${builtIn ? (ar ? ' + تجهيز أجهزة Built-in' : ' + built-in appliances') : ''}`,
+      `${ar ? 'كام متر رخام' : 'Marble metres'}: ${totals.marbleMeters > 0 ? `${totals.marbleMeters} ${ar ? 'م.ط' : 'lm'}` : (ar ? 'حسب متر المطبخ' : 'From kitchen run')}`,
       `${ar ? 'الباك سبلاش (المسافة بين الوحدتين)' : 'Backsplash (space between kitchen units)'}: ${activeBacksplash.name[i]}${totals.backsplashRate > 0 ? ` — ≈ ${money(totals.backsplashRate * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'} (${money(totals.backsplashArea, ar)} ${ar ? 'م² تقريبًا' : 'approx. m²'})` : (ar ? ' — مشمول ضمن الباقة' : ' — included in the package')}`,
       `${ar ? 'الشبابيك' : 'Windows'}: ${WINDOWS.find((item) => item.value === windowSystem)?.name[i] || '—'}`,
       `${ar ? 'الأبواب' : 'Doors'}: ${DOORS.find((item) => item.value === interiorDoors)?.name[i] || '—'}`,
@@ -1025,6 +1034,20 @@ export function CalculatorPage({ar}) {
                     </div>
                     <small>{ar ? 'اكتب عدد الأمتار الطولية لوحدات المطبخ يدويًا. اتركه فارغًا إذا لم تكن هناك وحدات مطبخ في المقايسة.' : 'Type the kitchen run in linear metres. Leave it empty if kitchen units are not part of the estimate.'}</small>
                   </label>
+                  <label className="calc-field">
+                    <span>{ar ? 'كام متر رخام' : 'How many marble metres'}</span>
+                    <div className="calc-number-row">
+                      <input
+                        type="number" inputMode="decimal" name="counter-meters" min={0} step={0.1}
+                        aria-label={ar ? 'كام متر رخام' : 'Marble metres'}
+                        value={counterMeters}
+                        placeholder={ar ? 'مثال: 4.5 — اتركه فارغ يستخدم متر المطبخ' : 'e.g. 4.5 — empty uses kitchen run'}
+                        onChange={(event) => {setCounterMeters(event.target.value); setReport(null);}}
+                      />
+                      <b>{ar ? 'م.ط' : 'lm'}</b>
+                    </div>
+                    <small>{ar ? 'عدد أمتار الرخام/الجرانيت/الكاونتر توب الطولية. لو تركته فارغ، نستخدم متر المطبخ. السعر للمتر المربع، ونحسب المساحة بمتوسط 0.7 م² لكل متر طولي.' : 'Linear metres of marble/granite/countertop. Empty uses kitchen run. Priced per m²; area is estimated at 0.7 m² per linear metre.'}</small>
+                  </label>
                   <OptionSelect ar={ar} label={ar ? 'سقف المطبخ' : 'Kitchen ceiling'} value={kitchenCeiling} onChange={(value) => {setKitchenCeiling(value); setReport(null);}} options={KITCHEN_CEILINGS} />
                   <small className="calc-detail">{activeKitchenCeiling.detail[i]}{calculated && activeKitchenCeiling.rate > 0 ? ` · ≈ ${money(activeKitchenCeiling.rate * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'}` : ''}</small>
                 </div>
@@ -1035,11 +1058,11 @@ export function CalculatorPage({ar}) {
                     <select value={counterMaterial} onChange={(event) => {setCounterMaterial(event.target.value); setReport(null);}} aria-label={ar ? 'خامة الكونترتوب' : 'Countertop material'}>{COUNTER_MATERIALS.map((item) => <option key={item.value} value={item.value}>{item.name[i]}{item.rate > 0 ? ` — ≈ ${money(item.rate * PRICE_MARKUP, ar)} ${ar ? 'ج.م/م²' : 'EGP/m²'}` : ''}</option>)}</select>
                     <small>{activeCounter.detail[i]}</small>
                   </label>
-                  {activeCounter.rate > 0 && <div className="calc-price-line"><b>≈ {money(activeCounter.rate * PRICE_MARKUP, ar)}</b> {ar ? 'ج.م / م² تقريبي' : 'EGP / m² approx.'} <span>· {money(totals.kitchenMeters * 0.7, ar)} {ar ? 'م²' : 'm²'}</span></div>}
+                  {activeCounter.rate > 0 && <div className="calc-price-line"><b>≈ {money(activeCounter.rate * PRICE_MARKUP, ar)}</b> {ar ? 'ج.م / م² تقريبي' : 'EGP / m² approx.'} <span>· {money(totals.counterArea, ar)} {ar ? 'م²' : 'm²'}</span></div>}
                   <OptionSelect ar={ar} label={ar ? 'الباك سبلاش (المسافة بين الوحدتين)' : 'Backsplash (space between kitchen units)'} value={backsplash} onChange={(value) => {setBacksplash(value); setReport(null);}} options={BACKSPLASH} />
                   <small className="calc-detail">{activeBacksplash.detail[i]}</small>
                   {activeBacksplash.rate !== 0 && <div className="calc-price-line"><b>≈ {money(totals.backsplashRate * PRICE_MARKUP, ar)}</b> {ar ? 'ج.م / م² تقريبي' : 'EGP / m² approx.'} <span>· {money(totals.backsplashArea, ar)} {ar ? 'م²' : 'm²'}</span></div>}
-                  {calculated && (totals.kitchenMeters > 0 || builtIn) && <div className="calc-price-line total"><span>{ar ? 'إجمالي المطبخ والكونترتوب' : 'Kitchen & countertop total'}</span><b>{money(totals.kitchen, ar)} {ar ? 'ج.م' : 'EGP'}</b></div>}
+                  {calculated && (totals.kitchenMeters > 0 || totals.marbleMeters > 0 || builtIn) && <div className="calc-price-line total"><span>{ar ? 'إجمالي المطبخ والكونترتوب' : 'Kitchen & countertop total'}</span><b>{money(totals.kitchen, ar)} {ar ? 'ج.م' : 'EGP'}</b></div>}
                   {!calculated && <div className="calc-note"><FiInfo aria-hidden="true" />{ar ? 'أدخل الأمتار الطولية أعلاه ثم اضغط «احسب التكلفة» لعرض تقدير المطبخ.' : 'Enter the linear metres above, then press “Calculate” to see the kitchen estimate.'}</div>}
                   <label className="calc-check"><input type="checkbox" checked={builtIn} onChange={(event) => {setBuiltIn(event.target.checked); setReport(null);}} /><span>{ar ? 'تجهيز أجهزة Built-in (فرن، مسطح، شفاط، ميكروويف، غسالة أطباق)' : 'Built-in appliance preparation (oven, hob, hood, microwave, dishwasher)'}</span></label>
                 </div>
@@ -1183,7 +1206,7 @@ export function CalculatorPage({ar}) {
               <tbody>
                 <tr><td><strong>{ar ? 'التشطيب المعماري' : 'Architectural finishes'}</strong></td><td>{tier.name[i]} · {condition.name[i]} · {floor.name[i]}</td><td>{money(report.finishing, ar)}</td></tr>
                 <tr><td><strong>{ar ? 'BIM / التصميم' : 'BIM / design'}</strong></td><td>{activeBim.name[i]}</td><td>{report.bim ? money(report.bim, ar) : (ar ? 'غير مضاف' : 'Not included')}</td></tr>
-                <tr><td><strong>{ar ? 'المطبخ والكونترتوب' : 'Kitchen & countertop'}</strong></td><td>{KITCHEN_MATERIALS.find((item) => item.value === kitchenMaterial)?.name[i]} · {KITCHEN_HINGES.find((item) => item.value === kitchenHinges)?.name[i]}{report.kitchenMeters > 0 ? ` · ${report.kitchenMeters} ${ar ? 'م.ط' : 'lm'}` : ''} · {activeCounter.name[i]} · {activeBacksplash.name[i]} · {activeKitchenCeiling.name[i]}</td><td>{report.kitchen ? money(report.kitchen, ar) : (ar ? 'غير مضاف' : 'Not included')}</td></tr>
+                <tr><td><strong>{ar ? 'المطبخ والكونترتوب' : 'Kitchen & countertop'}</strong></td><td>{KITCHEN_MATERIALS.find((item) => item.value === kitchenMaterial)?.name[i]} · {KITCHEN_HINGES.find((item) => item.value === kitchenHinges)?.name[i]}{report.kitchenMeters > 0 ? ` · ${report.kitchenMeters} ${ar ? 'م.ط' : 'lm'}` : ''}{report.marbleMeters > 0 ? ` · ${ar ? 'كام متر رخام' : 'marble metres'} ${report.marbleMeters}` : ''} · {activeCounter.name[i]} · {activeBacksplash.name[i]} · {activeKitchenCeiling.name[i]}</td><td>{report.kitchen ? money(report.kitchen, ar) : (ar ? 'غير مضاف' : 'Not included')}</td></tr>
                 <tr><td><strong>{ar ? 'الأبواب والشبابيك' : 'Doors & windows'}</strong></td><td>{WINDOWS.find((item) => item.value === windowSystem)?.name[i]} · {DOORS.find((item) => item.value === interiorDoors)?.name[i]}</td><td>{report.openings ? money(report.openings, ar) : (ar ? 'ضمن الباقة' : 'Included')}</td></tr>
                 <tr><td><strong>{ar ? 'التكييف' : 'Air conditioning'}</strong></td><td>{report.acUnits?.length ? Object.entries(report.acUnits.reduce((map, item) => { map[item.name[i]] = (map[item.name[i]] || 0) + 1; return map; }, {})).map(([name, count]) => count > 1 ? `${name} × ${count}` : name).join(' · ') : (ar ? 'غير مضاف' : 'Not included')}</td><td>{report.ac ? money(report.ac, ar) : (ar ? 'غير مضاف' : 'Not included')}</td></tr>
                 <tr><td><strong>{ar ? 'الفرش والستائر' : 'Furniture & curtains'}</strong></td><td>{FURNITURE.find((item) => item.value === furniturePackage)?.name[i]} · {CURTAINS.find((item) => item.value === curtainsPackage)?.name[i]}</td><td>{report.ffe ? money(report.ffe, ar) : (ar ? 'غير مضاف' : 'Not included')}</td></tr>

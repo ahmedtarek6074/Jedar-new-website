@@ -149,7 +149,7 @@
 
 .calc-stepper {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 8px;
 }
 
@@ -651,7 +651,7 @@
 
 .calc-space-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 10px;
 }
 
@@ -1111,7 +1111,7 @@
 
 .calc-quick-apply-controls {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
   gap: 10px;
   align-items: end;
 }
@@ -1304,7 +1304,7 @@
 .calc-print-footer-phones a { color: #f2efe8; }
 
 @media (max-width: 1000px) {
-  .calc-stepper { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .calc-stepper { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .calc-tier-grid, .calc-bim-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .calc-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .calc-lead { grid-template-columns: 1fr 1fr; }

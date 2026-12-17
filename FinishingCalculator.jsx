@@ -1,3 +1,4 @@
+import {measure} from './analytics.js';
 import React, {useEffect, useMemo, useRef, useState} from 'react';
 import {
   FiArrowLeft, FiArrowRight, FiCheck, FiChevronRight, FiEdit3, FiInfo, FiMapPin,
@@ -499,6 +500,7 @@ export function CalculatorPage({ar, footerT, footerAr, onNavigate}) {
   const [report, setReport] = useState(null);
   const [calculated, setCalculated] = useState(false);
   const reportRef = useRef(null);
+  const started = useRef(false);
   const leadIdRef = useRef('');
   const skipDraftRef = useRef(false);
   const firstSaveRef = useRef(true);
@@ -750,6 +752,7 @@ export function CalculatorPage({ar, footerT, footerAr, onNavigate}) {
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok || data.id !== id) throw new Error('save failed');
+      measure('generate_lead',id);
       setStatus({state: 'saved', message: ''});
       return true;
     } catch {
@@ -775,11 +778,13 @@ export function CalculatorPage({ar, footerT, footerAr, onNavigate}) {
     leadIdRef.current = crypto.randomUUID();
     setReport({...totals, name: name.trim(), phone: composePhone(phone, phoneCountry)});
     setCalculated(true);
+    measure('calculator_completed');
     await saveLead();
     window.setTimeout(() => reportRef.current?.scrollIntoView({behavior: 'smooth', block: 'start'}), 80);
   }
 
   async function sendWhatsApp() {
+    measure('whatsapp_click');
     const text = buildText();
     const url = `https://wa.me/${company.offices[0].waNumber}?text=${encodeURIComponent(text)}`;
     if (status.state === 'saved') {
@@ -792,6 +797,7 @@ export function CalculatorPage({ar, footerT, footerAr, onNavigate}) {
 
   function goTo(next) {
     const target = Math.min(STEP_COUNT, Math.max(1, next));
+    if(target>1 && !started.current){ started.current=true; measure('calculator_started'); }
     setStep(target);
     window.setTimeout(() => {
       const panel = document.getElementById('calculator-wizard')?.querySelector('.calc-panel');

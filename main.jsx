@@ -18,7 +18,8 @@ import {
 } from 'react-icons/fi';
 import {FaWhatsapp} from 'react-icons/fa';
 import {Analytics} from '@vercel/analytics/react';
-import {initAnalytics, trackPageView} from './analytics';
+import MeasurementChoice from './MeasurementChoice';
+import {initAnalytics, trackPageView, measure} from './analytics';
 import './style.css';
 import './portfolio.css';
 import './refinements.css';
@@ -1337,6 +1338,7 @@ function App() {
   });
   const [page, setPage] = useState(readPageFromLocation);
   const [selectedProject, setSelectedProject] = useState(null);
+  useEffect(()=>{ if(selectedProject) measure('project_view'); },[selectedProject]);
   const [selectedService, setSelectedService] = useState(null);
   const [selectedRole, setSelectedRole] = useState(null);
 
@@ -1454,6 +1456,7 @@ function App() {
         {[[0,FiArrowUp,ar?'أعلى الصفحة':'Top of page'],[1,FiArrowDown,ar?'أسفل الصفحة':'Bottom of page']].map(([end,Icon,label])=><button key={end} type="button" aria-label={label} title={label} onClick={()=>window.scrollTo({top:end?document.documentElement.scrollHeight:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}><Icon aria-hidden="true"/></button>)}
       </nav>
       <Footer ar={ar} t={t} onNavigate={navigate} />
+      <MeasurementChoice ar={ar}/>
       {page !== 'calculator' && <FloatingWhatsApp ar={ar} />}
       <ProjectModal
         project={selectedProject}

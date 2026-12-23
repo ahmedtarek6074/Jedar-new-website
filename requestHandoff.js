@@ -1,4 +1,4 @@
-import {measure} from './analytics.js';
+import {measure,paidEntry} from './analytics.js';
 const attempts=new WeakMap();
 
 function openDestination(destination){
@@ -17,7 +17,7 @@ export async function recordThenOpen(form,type,text,destination,ar){
   const buttons=[...form.querySelectorAll('button[type=submit]')];
   buttons.forEach(b=>b.disabled=true);
   try{
-    const response=await fetch('/api/requests',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,type,text}),signal:AbortSignal.timeout(12000)});
+    const response=await fetch('/api/requests',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,type,text,attribution:type==='client'?paidEntry():undefined}),signal:AbortSignal.timeout(12000)});
     if(!response.ok || (await response.json()).id!==id)throw Error();
     if(type==='client'){
       measure('generate_lead',id);

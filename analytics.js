@@ -1,4 +1,10 @@
 const key = 'jedar.measurement.v1';
+import {paidSource} from './paidLead.js';
+const entry = typeof window !== 'undefined' ? paidSource(window.location?.search || '') : undefined;
+export function paidEntry() {
+  if (!live || !window.jedarMarketingConsent || navigator.globalPrivacyControl) return;
+  return paidSource(window.location.search) || entry;
+}
 const recorded = new Set();
 let live = false;
 export function choice() {

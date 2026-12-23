@@ -1,4 +1,4 @@
-import {measure} from './analytics.js';
+import {measure,paidEntry} from './analytics.js';
 import React, {useEffect, useMemo, useRef, useState} from 'react';
 import {
   FiArrowLeft, FiArrowRight, FiCheck, FiChevronRight, FiEdit3, FiInfo, FiMapPin,
@@ -747,7 +747,7 @@ export function CalculatorPage({ar, footerT, footerAr, onNavigate}) {
       const response = await fetch('/api/requests', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({id, type: 'client', text}),
+        body: JSON.stringify({id, type: 'client', text, attribution: paidEntry()}),
         signal: AbortSignal.timeout(15000)
       });
       const data = await response.json().catch(() => ({}));
